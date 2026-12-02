@@ -1,0 +1,32 @@
+# Candidato preparado, NO desplegado. Requiere autorización y cuentas propias.
+services:
+  - type: web
+    name: la-merced-predial-academico
+    runtime: python
+    plan: free
+    buildCommand: pip install -r aplicacion/requirements.lock.txt
+    startCommand: python -m aplicacion
+    autoDeployTrigger: off
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.14.0
+      - key: APP_HOST
+        value: 0.0.0.0
+      - key: APP_COOKIE_SECURE
+        value: "1"
+      - key: APP_SECRET_KEY
+        generateValue: true
+      - key: APP_TRUSTED_HOSTS
+        value: .onrender.com,localhost,127.0.0.1
+      - key: WEB_PGSSLMODE
+        value: require
+      - key: PGHOST
+        sync: false
+      - key: PGPORT
+        value: "5432"
+      - key: PGDATABASE
+        value: la_merced
+      - key: WEB_PGUSER
+        value: merced_web
+      - key: WEB_PGPASSWORD
+        sync: false

@@ -1,0 +1,9 @@
+.env.local
+.env.web.local
+.env
+/.env.deploy
+/.env.deploy.*
+tmp/
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,3 @@
+{% extends 'base.html' %}
+{% block titulo %}{{ titulo }} · La Merced{% endblock %}
+{% block contenido %}<section class="panel pagina-error" role="alert"><p class="etiqueta">Solicitud {{ codigo }}</p><h1>{{ titulo }}</h1><p class="descripcion">{{ mensaje }}</p><div class="acciones"><a class="boton primario" href="{{ url_for('predios') }}">Volver a la consulta</a><a class="boton secundario" href="{{ url_for('nuevo_predio') }}">Abrir formulario</a></div></section>{% endblock %}

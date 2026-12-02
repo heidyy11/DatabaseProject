@@ -1,0 +1,41 @@
+FUENTES Y CONDICIONES DEL CONTEXTO TERRITORIAL
+Sistema de información predial académico de La Merced, Bogotá D. C.
+
+Los predios, direcciones, construcciones académicas y avalúos de esta muestra
+son sintéticos. No identifican inmuebles reales ni valores oficiales. Las altas
+del formulario se identifican como registro académico manual. No incluir datos
+personales o direcciones de inmuebles reales.
+
+Autoría de la cartografía de contexto: Unidad Administrativa Especial de
+Catastro Distrital (UAECD), Bogotá D. C.; publicación mediante Datos Abiertos
+Bogotá e IDECA. Captura utilizada: 2026-12-01, sector catastral 008103.
+El uso académico no implica aprobación ni respaldo de UAECD o IDECA.
+
+Fuentes oficiales:
+https://datosabiertos.bogota.gov.co/dataset/sector-catastral
+https://datosabiertos.bogota.gov.co/dataset/manzana
+https://datosabiertos.bogota.gov.co/dataset/lote
+https://datosabiertos.bogota.gov.co/dataset/construccion
+https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/
+
+Los catálogos consultados indican CC BY 4.0:
+https://creativecommons.org/licenses/by/4.0/
+
+Para manzana existe una discrepancia de metadatos: el catálogo indica CC BY
+4.0 y la ficha IDECA indica CC BY-SA 4.0:
+https://ideca.gov.co/mapas/mapas-tematicos/manzana
+https://creativecommons.org/licenses/by-sa/4.0/
+Se conserva esa diferencia, sin afirmar que una entidad haya confirmado
+la prevalencia de una etiqueta. Como política de uso, se reconoce la autoría,
+se enlazan ambas condiciones y se aplica CompartirIgual a las contribuciones
+cartográficas derivadas de manzana que se redistribuyan. Esa condición se
+refiere al material cartográfico correspondiente, no a todo el código Python.
+
+Tratamientos: selección del sector por código, consulta REST con salida EPSG
+4326, promoción Polygon a MultiPolygon 2D y almacenamiento en PostGIS.
+Se conservan identificadores y geometrías de origen, sin recorte o reparación
+de diferencias de borde. No se asignan avalúos sintéticos a lotes reales.
+
+La web muestra datos académicos y códigos de contexto. No ofrece descarga
+de geometrías. El mapa de pgAdmin usa un fondo contextual externo de
+OpenStreetMap, con atribución de su propio visor; no se almacena toda Bogotá.

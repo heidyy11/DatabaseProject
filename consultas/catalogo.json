@@ -1,0 +1,109 @@
+{
+  "fecha": "2026-12-01",
+  "naturaleza": "Consultas sobre muestra académica sintética; contexto territorial oficial",
+  "consultas": [
+    {
+      "id": "SQL-01", "archivo": "01_predios_barrio.sql",
+      "titulo": "Predios del barrio y sus direcciones",
+      "objetivo": "Listar los predios académicos pertenecientes al sector elegido, con dirección, manzana, área y procedencia.",
+      "requisitos": ["SQL-01", "P-22", "P-23", "U-11", "D-10"],
+      "origen": "PDF oficial, página 2, sección 4, fila 1",
+      "parametros": [{"nombre": "codigo_sector", "tipo": "sector", "cast": "text", "defecto": "008103", "descripcion": "Código de seis dígitos del barrio/sector."}],
+      "explicacion": "JOIN recorre barrio → manzana → predio; cada predio tiene una sola manzana y fuente. La ordenación por manzana y código es estable. No intervienen lotes, huellas ni construcciones que multipliquen filas.",
+      "aceptacion": "Quince predios distintos y direcciones iguales a la muestra; sector inexistente devuelve cero filas."
+    },
+    {
+      "id": "SQL-02", "archivo": "02_buscar_predio.sql",
+      "titulo": "Búsqueda por código o dirección",
+      "objetivo": "Buscar un código exacto o un fragmento literal de dirección dentro del barrio.",
+      "requisitos": ["SQL-02", "P-22", "P-23", "U-11", "D-06"],
+      "origen": "PDF oficial, página 2, sección 4, fila 2",
+      "parametros": [
+        {"nombre": "codigo_sector", "tipo": "sector", "cast": "text", "defecto": "008103", "descripcion": "Código del barrio/sector."},
+        {"nombre": "criterio", "tipo": "criterio", "cast": "text", "defecto": "codigo", "descripcion": "codigo o direccion, criterios excluyentes."},
+        {"nombre": "termino", "tipo": "termino", "cast": "text", "defecto": "ACAD-P-0001", "descripcion": "Texto requerido, de 1 a 180 caracteres tras quitar espacios exteriores."}
+      ],
+      "explicacion": "Código: igualdad con upper(btrim(termino)). Dirección: strpos(lower(direccion), lower(btrim(termino))) > 0. La subcadena es literal: %, _ y barra inversa no son comodines. Se conservan las tildes; no se promete búsqueda sin acentos. El ejecutor transmite valores separados del SQL.",
+      "aceptacion": "Código canónico/minúsculas y dirección con varias coincidencias correctos; ausencia y cadenas con comillas no amplían resultados; caracteres especiales son literales."
+    },
+    {
+      "id": "SQL-03", "archivo": "03_contar_predios_manzana.sql",
+      "titulo": "Cantidad de predios por manzana",
+      "objetivo": "Contar predios académicos en cada manzana del sector, incluidas las que no tienen muestra.",
+      "requisitos": ["SQL-03", "P-22", "P-23", "U-11", "U-27", "D-05"],
+      "origen": "PDF oficial, página 2, sección 4, fila 3",
+      "parametros": [{"nombre": "codigo_sector", "tipo": "sector", "cast": "text", "defecto": "008103", "descripcion": "Código del barrio/sector."}],
+      "explicacion": "LEFT JOIN conserva las nueve manzanas. COUNT(p.predio_id) ignora la fila sin correspondencia; COUNT(*) daría incorrectamente uno en manzanas vacías. GROUP BY define el grano de manzana.",
+      "aceptacion": "Nueve filas: tres conteos de cinco y seis de cero; suma de conteos igual a quince."
+    },
+    {
+      "id": "SQL-04", "archivo": "04_construcciones_filtradas.sql",
+      "titulo": "Construcciones por predio, uso o área",
+      "objetivo": "Listar construcciones académicas usando filtros independientes o combinados.",
+      "requisitos": ["SQL-04", "P-22", "P-23", "U-11", "D-05"],
+      "origen": "PDF oficial, página 2, sección 4, fila 4",
+      "parametros": [
+        {"nombre": "codigo_sector", "tipo": "sector", "cast": "text", "defecto": "008103", "descripcion": "Código del barrio/sector."},
+        {"nombre": "predio_id", "tipo": "id_bigint", "cast": "bigint", "defecto": null, "descripcion": "Identidad interna positiva; NULL desactiva el filtro. Consultar SQL-01/02 para conocerla."},
+        {"nombre": "uso_id", "tipo": "id_smallint", "cast": "smallint", "defecto": null, "descripcion": "Identidad de uso positiva; NULL desactiva. SQL-04 sin filtros muestra los IDs vigentes."},
+        {"nombre": "area_min_m2", "tipo": "area", "cast": "numeric", "defecto": null, "descripcion": "Límite inferior inclusivo en m²; finito y no negativo; NULL desactiva."},
+        {"nombre": "area_max_m2", "tipo": "area", "cast": "numeric", "defecto": null, "descripcion": "Límite superior inclusivo en m²; finito y no negativo; mínimo ≤ máximo; NULL desactiva."}
+      ],
+      "explicacion": "Cada filtro usa parametro IS NULL OR comparación. Los filtros activos se combinan con AND. Las uniones son de construcción académica hacia sus padres, sin vincular huellas oficiales. El rango es cerrado y se mide sobre área construida, no área de terreno.",
+      "aceptacion": "Ocho filas sin filtros; predio/uso/límites individualmente, rango cerrado, combinación y ausencia contrastados con la muestra."
+    },
+    {
+      "id": "SQL-05", "archivo": "05_areas_predios.sql",
+      "titulo": "Área total y promedio de predios",
+      "objetivo": "Calcular área de terreno total y promedio para el barrio o una manzana, en m².",
+      "requisitos": ["SQL-05", "P-22", "P-23", "U-11", "D-08"],
+      "origen": "PDF oficial, página 2, sección 4, fila 5",
+      "parametros": [
+        {"nombre": "codigo_sector", "tipo": "sector", "cast": "text", "defecto": "008103", "descripcion": "Código del barrio/sector."},
+        {"nombre": "codigo_manzana", "tipo": "manzana", "cast": "text", "defecto": null, "descripcion": "Código de nueve dígitos; NULL toma todo el barrio."}
+      ],
+      "explicacion": "SUM y AVG agregan una sola vez cada predio. Se elige la alternativa predios permitida por el taller; no son áreas geométricas oficiales de lotes. La CTE es el punto de partida y el agregado siempre devuelve una fila: con ámbito vacío, cantidad cero y total/promedio NULL. Promedio redondeado a dos decimales solo en la presentación final.",
+      "aceptacion": "Total/promedio conciliados con Decimal sobre la muestra, por barrio/manzana; predio con dos construcciones contado una sola vez; ámbito vacío conserva NULL."
+    },
+    {
+      "id": "SQL-06", "archivo": "06_avaluos_vigencia.sql",
+      "titulo": "Avalúo de cada predio por vigencia",
+      "objetivo": "Consultar el valor sintético total COP y su fuente para un año, conservando predios sin avalúo.",
+      "requisitos": ["SQL-06", "P-10", "P-22", "P-23", "U-11", "U-12", "D-01"],
+      "origen": "PDF oficial, página 2, sección 4, fila 6",
+      "parametros": [
+        {"nombre": "codigo_sector", "tipo": "sector", "cast": "text", "defecto": "008103", "descripcion": "Código del barrio/sector."},
+        {"nombre": "vigencia", "tipo": "vigencia", "cast": "integer", "defecto": 2026, "descripcion": "Año obligatorio, entero 1900–9999; ejemplo explícito 2026, NULL rechazado por el ejecutor."},
+        {"nombre": "predio_id", "tipo": "id_bigint", "cast": "bigint", "defecto": null, "descripcion": "Predio interno opcional; NULL incluye todos los predios del ámbito."}
+      ],
+      "explicacion": "Predio es la población base. El filtro a.vigencia=q.vigencia está en ON del LEFT JOIN, no en WHERE. Fuente y valor son NULL si no existe avalúo de ese año; estado_avaluo indica SIN_AVALUO. UNIQUE(predio_id,vigencia) evita multiplicaciones. Fecha de consulta de la fuente no sustituye la vigencia económica.",
+      "aceptacion": "Quince valores 2026 y fuentes sintéticas correctos; en año sin datos siguen quince predios con NULL; otra vigencia no altera el año elegido."
+    },
+    {
+      "id": "SQL-07", "archivo": "07_avaluos_manzana.sql",
+      "titulo": "Suma y avalúo promedio por manzana",
+      "objetivo": "Agregar avalúos del mismo año por manzana e informar cobertura y ausencias.",
+      "requisitos": ["SQL-07", "P-22", "P-23", "U-11", "U-12", "D-08"],
+      "origen": "PDF oficial, página 2, sección 4, fila 7",
+      "parametros": [
+        {"nombre": "codigo_sector", "tipo": "sector", "cast": "text", "defecto": "008103", "descripcion": "Código del barrio/sector."},
+        {"nombre": "vigencia", "tipo": "vigencia", "cast": "integer", "defecto": 2026, "descripcion": "Año obligatorio, entero 1900–9999; NULL rechazado por el ejecutor."}
+      ],
+      "explicacion": "LEFT JOIN conserva manzanas y predios sin valor. COUNT sobre identidades da totales/con valor/sin valor; cobertura divide por NULLIF(total,0). SUM y AVG usan únicamente valores no nulos del año solicitado; no se une construcción. Sin valores, suma/promedio son NULL. Sin predios, cobertura también es NULL; con predios pero sin avalúos es 0 %. El promedio de una manzana se calcula sobre predios con valor, no sobre todos sus predios ni sobre promedios de otras manzanas.",
+      "aceptacion": "Nueve manzanas, sumas/promedios por vigencia conciliados; seis manzanas sin predios mantienen NULL económico; cobertura parcial y otro año comprobados con transacciones revertidas."
+    },
+    {
+      "id": "SQL-08", "archivo": "08_manzanas_umbral.sql",
+      "titulo": "Manzanas con más de cierto número de predios",
+      "objetivo": "Seleccionar manzanas cuya cantidad de predios académicos supera estrictamente el umbral.",
+      "requisitos": ["SQL-08", "P-22", "P-23", "U-11", "D-05"],
+      "origen": "PDF oficial, página 2, sección 4, fila 8",
+      "parametros": [
+        {"nombre": "codigo_sector", "tipo": "sector", "cast": "text", "defecto": "008103", "descripcion": "Código del barrio/sector."},
+        {"nombre": "umbral", "tipo": "umbral", "cast": "integer", "defecto": 4, "descripcion": "Entero no negativo; la comparación es cantidad > umbral, no ≥."}
+      ],
+      "explicacion": "GROUP BY forma grupos por manzana y HAVING COUNT(p.predio_id)>q.umbral filtra después del conteo. Se cuentan predios académicos, no lotes/huellas. Umbral 4 incluye las tres manzanas de cinco; umbral 5 las excluye.",
+      "aceptacion": "Con umbral 0 y 4, tres filas; con 5 o superior, cero filas en esta muestra; parámetro negativo/no entero rechazado por el ejecutor."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Consulta y registro académico de predios del barrio La Merced, Bogotá.">
+  <title>{% block titulo %}La Merced · Sistema predial{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+<body>
+  <a class="salto" href="#contenido">Ir al contenido</a>
+  <header class="cabecera">
+    <div class="contenedor barra">
+      <a class="marca" href="{{ url_for('predios') }}"><span class="simbolo" aria-hidden="true">▦</span><span>LA MERCED<small>Sistema de información predial</small></span></a>
+      <nav aria-label="Navegación principal">
+        <a href="{{ url_for('predios') }}" {% if request.endpoint == 'predios' %}aria-current="page"{% endif %}>Consultar predios</a>
+        <a href="{{ url_for('nuevo_predio') }}" {% if request.endpoint == 'nuevo_predio' %}aria-current="page"{% endif %}>Registrar predio</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido" class="contenedor">
+    <div class="contexto"><span>Bogotá D. C.</span><span>Santa Fe</span><span>La Merced</span></div>
+    <aside class="aviso" aria-label="Naturaleza de la información"><strong>Muestra académica</strong><span>Los predios y sus direcciones son ficticios. No identifican inmuebles reales ni información catastral oficial.</span></aside>
+    {% for categoria, mensaje in get_flashed_messages(with_categories=true) %}<div class="mensaje exito" role="status">{{ mensaje }}</div>{% endfor %}
+    {% block contenido %}{% endblock %}
+  </main>
+  <footer class="contenedor pie"><span>Proyecto integrador · Bases de Datos</span><span>Contexto territorial: sector 008103 · <a href="{{ url_for('static', filename='FUENTES_Y_LICENCIAS.txt') }}">Fuentes y licencias</a></span></footer>
+</body>
+</html>

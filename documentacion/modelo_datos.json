@@ -1,0 +1,191 @@
+{
+  "version": "2.0-diseno",
+  "fecha": "2026-11-29",
+  "fase": "02",
+  "estado": "Diseño; sin DDL ni datos de muestra",
+  "convenciones": {
+    "srid": 4326,
+    "moneda_avaluos": "COP",
+    "unidad_areas_academicas": "m2",
+    "naturalezas_fuente": ["OFICIAL", "SINTETICA"],
+    "politica_borrado_fk": "RESTRICT",
+    "politica_actualizacion_claves": "RESTRICT",
+    "tipos_identidad": "bigint generado por PostgreSQL, salvo uso_id smallint y clave natural de construcción cartográfica",
+    "alcance_geografico": "Un barrio operativo: sector 008103, Santa Fe, Bogotá D. C., Colombia; contexto documentado sin duplicar localidad/ciudad/país en cada entidad"
+  },
+  "tablas": [
+    {
+      "nombre": "predial.fuente_informacion",
+      "titulo": "Fuente de información",
+      "clase": "procedencia",
+      "descripcion": "Recurso/versionado de origen o procedimiento sintético reproducible. Una nueva captura o cambio de método crea otra fuente; no se reescribe la procedencia usada.",
+      "pk": ["fuente_id"],
+      "unicas": [["codigo"]],
+      "campos": [
+        ["fuente_id", "bigint", false, "Identificador interno de la fuente/captura.", "Identidad positiva"],
+        ["codigo", "varchar(60)", false, "Identificador interno único y estable de la fuente/captura.", "Texto no vacío, canónico en mayúsculas"],
+        ["nombre", "varchar(180)", false, "Nombre descriptivo del recurso o generador.", "Texto no vacío"],
+        ["entidad_responsable", "varchar(180)", false, "Institución productora o responsable académico del generador.", "Texto no vacío; nunca nombres de propietarios"],
+        ["url", "text", true, "URL pública del recurso cuando existe; puede faltar en generador local.", "HTTP/HTTPS si no nula; obligatoria para naturaleza OFICIAL"],
+        ["fecha_consulta", "date", false, "Fecha local documentada de consulta o preparación de la fuente.", "Fecha conocida; no se usa como vigencia económica"],
+        ["fecha_datos", "date", true, "Fecha del dato declarada por el productor, si puede establecerse.", "NULL cuando no está informada; no inventar"],
+        ["version_datos", "varchar(100)", false, "Versión, fecha de captura o versión del procedimiento que fija la procedencia.", "Texto no vacío"],
+        ["naturaleza", "varchar(9)", false, "Clasificación del origen; se consulta por FK y no se copia en cada registro.", "OFICIAL o SINTETICA"],
+        ["licencia_codigo", "varchar(40)", false, "Código del aviso de uso publicado o estado PENDIENTE para discrepancia.", "Texto no vacío; no suponer licencia por dominio web"],
+        ["condiciones_uso", "text", false, "Aviso específico, atribución, limitaciones y discrepancias del recurso.", "Texto documental no vacío; sin inferir apoyo del productor"],
+        ["metodo_obtencion", "text", false, "Filtro/transformación y referencia al manifiesto, o método/semilla/versionado del generador.", "Texto no vacío; suficiente para reproducibilidad con archivos asociados"]
+      ]
+    },
+    {
+      "nombre": "predial.barrio",
+      "titulo": "Barrio / sector operativo",
+      "clase": "oficial",
+      "descripcion": "Unidad territorial operativa del proyecto, identificada por sector catastral; geometría oficial de contexto.",
+      "pk": ["barrio_id"],
+      "unicas": [["codigo_sector"]],
+      "campos": [
+        ["barrio_id", "bigint", false, "Identificador interno del barrio operativo.", "Identidad positiva"],
+        ["codigo_sector", "varchar(6)", false, "SCACODIGO de la fuente; conserva ceros iniciales.", "Exactamente seis dígitos; 008103 para esta entrega"],
+        ["nombre", "varchar(100)", false, "Nombre del sector/barrio según fuente.", "Texto no vacío; no único por sí solo"],
+        ["geom", "geometry(MultiPolygon,4326)", false, "Polígono o multipolígono oficial convertido sin alterar el ámbito.", "2D, SRID 4326, no vacío, válido"],
+        ["fuente_id", "bigint", false, "Fuente/versionado de la geometría y atributos de este registro.", "FK a fuente de naturaleza OFICIAL"]
+      ]
+    },
+    {
+      "nombre": "predial.manzana",
+      "titulo": "Manzana",
+      "clase": "oficial",
+      "descripcion": "Manzana oficial dentro del barrio; compartida como contexto territorial por cartografía y predios académicos.",
+      "pk": ["manzana_id"],
+      "unicas": [["codigo_manzana"]],
+      "campos": [
+        ["manzana_id", "bigint", false, "Identificador interno de la manzana.", "Identidad positiva"],
+        ["barrio_id", "bigint", false, "Barrio/sector al que pertenece.", "FK obligatoria; no duplicar nombre del barrio"],
+        ["codigo_manzana", "varchar(9)", false, "MANCODIGO de nueve caracteres.", "Nueve dígitos y correspondencia con el sector relacionado"],
+        ["geom", "geometry(MultiPolygon,4326)", false, "Geometría oficial de la manzana.", "2D, SRID 4326, no vacía, válida"],
+        ["fuente_id", "bigint", false, "Fuente/versionado de la manzana.", "FK a fuente OFICIAL"]
+      ]
+    },
+    {
+      "nombre": "cartografia.lote",
+      "titulo": "Lote de referencia",
+      "clase": "oficial",
+      "descripcion": "Lote oficial de referencia cartográfica. No equivale a un predio académico ni recibe avalúos sintéticos.",
+      "pk": ["lote_id"],
+      "unicas": [["codigo_lote"]],
+      "campos": [
+        ["lote_id", "bigint", false, "Identificador interno del lote oficial.", "Identidad positiva"],
+        ["manzana_id", "bigint", false, "Manzana a la que remite MANZCODIGO.", "FK obligatoria; validar código de origen"],
+        ["codigo_lote", "varchar(12)", false, "LOTCODIGO oficial.", "Doce dígitos; conserva ceros y corresponde a su manzana"],
+        ["geom", "geometry(MultiPolygon,4326)", false, "Geometría oficial del lote.", "2D, SRID 4326, no vacía, válida"],
+        ["fuente_id", "bigint", false, "Fuente/versionado del lote.", "FK a fuente OFICIAL"]
+      ]
+    },
+    {
+      "nombre": "cartografia.construccion_cartografica",
+      "titulo": "Código de construcción cartográfica",
+      "clase": "agrupacion",
+      "descripcion": "Agrupación por código de construcción de la fuente y su lote. El nombre no certifica un edificio físico único. Se obtiene de huellas de la instantánea seleccionada.",
+      "pk": ["codigo_construccion_origen"],
+      "unicas": [],
+      "campos": [
+        ["codigo_construccion_origen", "varchar(25)", false, "Código CONCODIGO compartido por una o más huellas de origen.", "Veinticinco dígitos; clave del grupo, no de cada geometría"],
+        ["lote_id", "bigint", false, "Único lote que corresponde al código de construcción en el ámbito seleccionado.", "FK obligatoria; si un código remite a varios lotes, detener carga y revisar regla"]
+      ]
+    },
+    {
+      "nombre": "cartografia.huella_construccion",
+      "titulo": "Huella de construcción de referencia",
+      "clase": "oficial",
+      "descripcion": "Una fila geométrica del servicio de construcción, sin fusionar filas por código. Procedencia inequívoca por fuente y OBJECTID.",
+      "pk": ["huella_id"],
+      "unicas": [["fuente_id", "objectid_origen"]],
+      "campos": [
+        ["huella_id", "bigint", false, "Identificador interno de la fila geométrica.", "Identidad positiva"],
+        ["codigo_construccion_origen", "varchar(25)", false, "Grupo de código oficial al que corresponde la huella.", "FK obligatoria a construccion_cartografica"],
+        ["fuente_id", "bigint", false, "Captura del servicio que aporta la fila.", "FK a fuente OFICIAL"],
+        ["objectid_origen", "bigint", false, "OBJECTID de esa captura; no identidad universal entre versiones.", "Entero positivo; único junto con fuente_id"],
+        ["pisos_origen", "smallint", true, "Valor reportado por la fuente; se preserva sin inferir significado físico de valores especiales.", "Entero original o NULL; cero/negativos no se convierten en área válida"],
+        ["altura_origen", "double precision", true, "Valor de altura reportado; unidad y valores especiales no resueltos.", "Valor finito o NULL; conservar negativos como dato de origen, no como altura física válida"],
+        ["geom", "geometry(MultiPolygon,4326)", false, "Polígono/multipolígono de esta fila de origen.", "2D, SRID 4326, no vacío, válido"]
+      ]
+    },
+    {
+      "nombre": "predial.uso",
+      "titulo": "Uso académico de construcción",
+      "clase": "catalogo",
+      "descripcion": "Catálogo controlado por el proyecto para la muestra académica; no se presenta como código oficial de uso catastral.",
+      "pk": ["uso_id"],
+      "unicas": [["codigo"], ["nombre"]],
+      "campos": [
+        ["uso_id", "smallint", false, "Identificador del uso académico.", "Identidad positiva"],
+        ["codigo", "varchar(30)", false, "Código interno canónico del uso.", "Mayúsculas, letras y guion bajo; texto no vacío"],
+        ["nombre", "varchar(80)", false, "Nombre legible del uso para formularios y filtros.", "Texto no vacío, único en el catálogo; no duplicado en construcción"]
+      ]
+    },
+    {
+      "nombre": "predial.predio",
+      "titulo": "Predio académico",
+      "clase": "academica",
+      "descripcion": "Predio sintético de muestra dentro de una manzana real de contexto; no identifica un inmueble real ni enlaza a lote oficial.",
+      "pk": ["predio_id"],
+      "unicas": [["codigo_predio"]],
+      "campos": [
+        ["predio_id", "bigint", false, "Identificador interno del predio académico.", "Identidad positiva"],
+        ["codigo_predio", "varchar(32)", false, "Código académico explícito para registro y búsqueda.", "Patrón ACAD-P- seguido de al menos cuatro dígitos; no CHIP/código oficial"],
+        ["direccion", "varchar(160)", false, "Dirección ficticia rotulada para uso académico.", "Texto no vacío con prefijo DIRECCIÓN ACADÉMICA; no único ni copiado de inmueble real"],
+        ["manzana_id", "bigint", false, "Contexto territorial del predio académico.", "FK obligatoria; no implica ubicación predial oficial ni lote real"],
+        ["area_terreno_m2", "numeric(12,2)", false, "Área de terreno académica en metros cuadrados.", "Valor finito y estrictamente positivo"],
+        ["fuente_id", "bigint", false, "Procedimiento sintético que produjo el registro.", "FK a fuente SINTETICA"]
+      ]
+    },
+    {
+      "nombre": "predial.construccion",
+      "titulo": "Construcción académica",
+      "clase": "academica",
+      "descripcion": "Construcción sintética ligada a un solo predio académico para cumplir el taller. No se confunde con huella oficial.",
+      "pk": ["construccion_id"],
+      "unicas": [["codigo_construccion"]],
+      "campos": [
+        ["construccion_id", "bigint", false, "Identificador interno de construcción académica.", "Identidad positiva"],
+        ["codigo_construccion", "varchar(32)", false, "Código académico único de construcción.", "Patrón ACAD-C- seguido de al menos cuatro dígitos"],
+        ["predio_id", "bigint", false, "Predio académico al que pertenece.", "FK obligatoria"],
+        ["uso_id", "smallint", false, "Uso de catálogo académico.", "FK obligatoria"],
+        ["area_construida_m2", "numeric(12,2)", false, "Área construida académica del registro, no huella oficial por pisos.", "Valor finito y estrictamente positivo; puede exceder área de terreno por varios pisos"],
+        ["fuente_id", "bigint", false, "Procedimiento que generó la construcción.", "FK a fuente SINTETICA"]
+      ]
+    },
+    {
+      "nombre": "predial.avaluo_predial",
+      "titulo": "Avalúo predial académico",
+      "clase": "academica",
+      "descripcion": "Valor sintético total en COP de un predio académico para una vigencia anual; un valor seleccionado por predio/año, con fuente propia.",
+      "pk": ["avaluo_id"],
+      "unicas": [["predio_id", "vigencia"]],
+      "campos": [
+        ["avaluo_id", "bigint", false, "Identificador interno del avalúo académico.", "Identidad positiva"],
+        ["predio_id", "bigint", false, "Predio académico valorado.", "FK obligatoria; nunca lote o predio real de referencia"],
+        ["vigencia", "smallint", false, "Año al que corresponde el valor, no fecha de consulta.", "Entero de 1900 a 9999; una vigencia común 2026 para muestra inicial"],
+        ["valor_cop", "numeric(16,2)", false, "Valor total académico en pesos colombianos, no mediana ni valor por m².", "Valor finito y estrictamente positivo"],
+        ["fuente_id", "bigint", false, "Fuente SINTETICA que documenta método del valor.", "FK obligatoria; no atribuir el valor a fuente OFICIAL"]
+      ]
+    }
+  ],
+  "relaciones": [
+    {"id":"REL-01","padre":"predial.barrio","hija":"predial.manzana","campos_hija":["barrio_id"],"campos_padre":["barrio_id"],"rol":"contiene","min_hijas":0,"max_hijas":"N","min_padres":1,"max_padres":1},
+    {"id":"REL-02","padre":"predial.manzana","hija":"cartografia.lote","campos_hija":["manzana_id"],"campos_padre":["manzana_id"],"rol":"agrupa_lotes","min_hijas":0,"max_hijas":"N","min_padres":1,"max_padres":1},
+    {"id":"REL-03","padre":"cartografia.lote","hija":"cartografia.construccion_cartografica","campos_hija":["lote_id"],"campos_padre":["lote_id"],"rol":"referencia_codigos","min_hijas":0,"max_hijas":"N","min_padres":1,"max_padres":1},
+    {"id":"REL-04","padre":"cartografia.construccion_cartografica","hija":"cartografia.huella_construccion","campos_hija":["codigo_construccion_origen"],"campos_padre":["codigo_construccion_origen"],"rol":"agrupa_huellas","min_hijas":0,"max_hijas":"N","min_padres":1,"max_padres":1},
+    {"id":"REL-05","padre":"predial.manzana","hija":"predial.predio","campos_hija":["manzana_id"],"campos_padre":["manzana_id"],"rol":"contexto_territorial","min_hijas":0,"max_hijas":"N","min_padres":1,"max_padres":1},
+    {"id":"REL-06","padre":"predial.predio","hija":"predial.construccion","campos_hija":["predio_id"],"campos_padre":["predio_id"],"rol":"tiene_construcciones","min_hijas":0,"max_hijas":"N","min_padres":1,"max_padres":1},
+    {"id":"REL-07","padre":"predial.predio","hija":"predial.avaluo_predial","campos_hija":["predio_id"],"campos_padre":["predio_id"],"rol":"tiene_avaluos_anuales","min_hijas":0,"max_hijas":"N","min_padres":1,"max_padres":1},
+    {"id":"REL-08","padre":"predial.uso","hija":"predial.construccion","campos_hija":["uso_id"],"campos_padre":["uso_id"],"rol":"clasifica","min_hijas":0,"max_hijas":"N","min_padres":1,"max_padres":1},
+    {"id":"REL-09","padre":"predial.fuente_informacion","hija":"predial.barrio","campos_hija":["fuente_id"],"campos_padre":["fuente_id"],"rol":"documenta_barrio","naturaleza":"OFICIAL","min_hijas":0,"max_hijas":"N","min_padres":1,"max_padres":1},
+    {"id":"REL-10","padre":"predial.fuente_informacion","hija":"predial.manzana","campos_hija":["fuente_id"],"campos_padre":["fuente_id"],"rol":"documenta_manzana","naturaleza":"OFICIAL","min_hijas":0,"max_hijas":"N","min_padres":1,"max_padres":1},
+    {"id":"REL-11","padre":"predial.fuente_informacion","hija":"cartografia.lote","campos_hija":["fuente_id"],"campos_padre":["fuente_id"],"rol":"documenta_lote","naturaleza":"OFICIAL","min_hijas":0,"max_hijas":"N","min_padres":1,"max_padres":1},
+    {"id":"REL-12","padre":"predial.fuente_informacion","hija":"cartografia.huella_construccion","campos_hija":["fuente_id"],"campos_padre":["fuente_id"],"rol":"documenta_huella","naturaleza":"OFICIAL","min_hijas":0,"max_hijas":"N","min_padres":1,"max_padres":1},
+    {"id":"REL-13","padre":"predial.fuente_informacion","hija":"predial.predio","campos_hija":["fuente_id"],"campos_padre":["fuente_id"],"rol":"genera_predio_academico","naturaleza":"SINTETICA","min_hijas":0,"max_hijas":"N","min_padres":1,"max_padres":1},
+    {"id":"REL-14","padre":"predial.fuente_informacion","hija":"predial.construccion","campos_hija":["fuente_id"],"campos_padre":["fuente_id"],"rol":"genera_construccion_academica","naturaleza":"SINTETICA","min_hijas":0,"max_hijas":"N","min_padres":1,"max_padres":1},
+    {"id":"REL-15","padre":"predial.fuente_informacion","hija":"predial.avaluo_predial","campos_hija":["fuente_id"],"campos_padre":["fuente_id"],"rol":"genera_avaluo_academico","naturaleza":"SINTETICA","min_hijas":0,"max_hijas":"N","min_padres":1,"max_padres":1}
+  ]
+}

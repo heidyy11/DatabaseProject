@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block titulo %}Registrar predio · La Merced{% endblock %}
+{% block contenido %}
+<section class="introduccion"><div><p class="etiqueta">Ingreso de información</p><h1>Registrar un predio académico</h1><p class="descripcion">Añade un registro ficticio dentro de una manzana de La Merced.</p></div><a href="{{ url_for('predios') }}" class="enlace">Volver a la consulta</a></section>
+<div class="distribucion-formulario">
+  <section class="panel formulario-panel" aria-label="Formulario de registro">
+    {% if errores %}<div class="mensaje error" role="alert"><strong>Revisa los campos señalados.</strong>{% if errores.formulario %}<p>{{ errores.formulario }}</p>{% endif %}</div>{% endif %}
+    <p class="nota-obligatorios">Todos los campos son obligatorios.</p>
+    <form method="post" action="{{ url_for('nuevo_predio') }}" class="formulario-registro">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <div class="campo"><label for="codigo_predio">Código del predio</label><input id="codigo_predio" name="codigo_predio" value="{{ valores.codigo_predio }}" maxlength="32" required placeholder="ACAD-P-0016" aria-describedby="ayuda-codigo{% if errores.codigo_predio %} error-codigo{% endif %}" {% if errores.codigo_predio %}aria-invalid="true"{% endif %}><small id="ayuda-codigo">ACAD-P- seguido de entre 4 y 25 dígitos. Cada código debe ser único.</small>{% if errores.codigo_predio %}<span class="error-campo" id="error-codigo">{{ errores.codigo_predio }}</span>{% endif %}</div>
+      <div class="campo"><label for="direccion">Dirección académica</label><input id="direccion" name="direccion" value="{{ valores.direccion }}" maxlength="160" required aria-describedby="ayuda-direccion{% if errores.direccion %} error-direccion{% endif %}" {% if errores.direccion %}aria-invalid="true"{% endif %}><small id="ayuda-direccion">Conserva DIRECCIÓN ACADÉMICA y añade una referencia ficticia de una sola línea.</small>{% if errores.direccion %}<span class="error-campo" id="error-direccion">{{ errores.direccion }}</span>{% endif %}</div>
+      <div class="dos-columnas">
+        <div class="campo"><label for="manzana_id">Manzana</label><select id="manzana_id" name="manzana_id" required {% if errores.manzana_id %}aria-invalid="true" aria-describedby="error-manzana"{% endif %}><option value="">Selecciona una manzana</option>{% for manzana in manzanas %}<option value="{{ manzana.manzana_id }}" {% if valores.manzana_id == manzana.manzana_id|string %}selected{% endif %}>{{ manzana.codigo_manzana }}</option>{% endfor %}</select>{% if errores.manzana_id %}<span class="error-campo" id="error-manzana">{{ errores.manzana_id }}</span>{% endif %}</div>
+        <div class="campo"><label for="area_terreno_m2">Área de terreno (m²)</label><input id="area_terreno_m2" name="area_terreno_m2" value="{{ valores.area_terreno_m2 }}" inputmode="decimal" maxlength="24" required placeholder="125,50" aria-describedby="ayuda-area{% if errores.area_terreno_m2 %} error-area{% endif %}" {% if errores.area_terreno_m2 %}aria-invalid="true"{% endif %}><small id="ayuda-area">Valor positivo, hasta dos decimales y sin separador de miles.</small>{% if errores.area_terreno_m2 %}<span class="error-campo" id="error-area">{{ errores.area_terreno_m2 }}</span>{% endif %}</div>
+      </div>
+      <div class="acciones"><button class="boton primario" type="submit">Guardar predio</button><a class="boton secundario" href="{{ url_for('predios') }}">Cancelar</a></div>
+    </form>
+  </section>
+  <aside class="nota-lateral"><h2>Un registro académico</h2><p>La manzana aporta el contexto territorial. El predio registrado no se asocia con un inmueble real.</p><p>Puedes guardarlo sin avalúo ni construcciones. Su origen se identifica como registro académico manual.</p><div class="linea-nota"></div><p>No incluyas nombres de propietarios, identificadores personales ni direcciones reales.</p></aside>
+</div>
+{% endblock %}

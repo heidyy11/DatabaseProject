@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block contenido %}
+<section class="introduccion">
+  <div><p class="etiqueta">Consulta de información</p><h1>Predios de La Merced</h1><p class="descripcion">Encuentra un registro por su código o por una parte de su dirección académica.</p></div>
+  <a class="boton primario" href="{{ url_for('nuevo_predio') }}">Registrar predio</a>
+</section>
+<section class="panel busqueda" aria-labelledby="titulo-busqueda">
+  <h2 id="titulo-busqueda">Buscar un predio</h2>
+  <form method="get" action="{{ url_for('predios') }}" class="formulario-busqueda">
+    <div class="campo"><label for="criterio">Buscar por</label><select id="criterio" name="criterio"><option value="codigo" {% if criterio == 'codigo' %}selected{% endif %}>Código del predio</option><option value="direccion" {% if criterio == 'direccion' %}selected{% endif %}>Dirección académica</option></select></div>
+    <div class="campo flexible"><label for="termino">Código o fragmento de dirección</label><input id="termino" name="termino" value="{{ termino }}" maxlength="180" required placeholder="Ejemplo: ACAD-P-0001 o M001" {% if errores %}aria-invalid="true" aria-describedby="error-busqueda"{% endif %}></div>
+    <button class="boton primario" type="submit">Buscar</button><a class="boton secundario" href="{{ url_for('predios') }}">Ver todos</a>
+    {% if errores %}<p id="error-busqueda" class="error-campo" role="alert">{{ errores.termino }}</p>{% endif %}
+  </form>
+  <p class="ayuda">El código se busca completo. La dirección admite fragmentos y conserva la diferencia entre letras con y sin tilde.</p>
+</section>
+<section class="panel resultados" aria-labelledby="titulo-resultados">
+  <div class="titulo-resultados"><div><h2 id="titulo-resultados">{% if buscando %}Resultados de búsqueda{% else %}Registros disponibles{% endif %}</h2><p>{% if not errores %}{{ filas|length }} {% if filas|length == 1 %}predio encontrado{% else %}predios encontrados{% endif %}{% else %}Revisa los datos de búsqueda para continuar.{% endif %}</p></div><span class="distintivo">Datos sintéticos</span></div>
+  {% if filas %}
+  <div class="tabla-desplazable" tabindex="0" role="region" aria-label="Tabla de predios, desplazable horizontalmente">
+    <table><caption class="solo-lectores">Predios académicos de La Merced y su procedencia</caption><thead><tr><th scope="col">Código del predio</th><th scope="col">Dirección académica</th><th scope="col">Manzana</th><th scope="col" class="numero">Área de terreno (m²)</th><th scope="col">Origen</th></tr></thead>
+      <tbody>{% for fila in filas %}<tr><th scope="row" class="codigo">{{ fila.codigo_predio }}</th><td>{{ fila.direccion }}</td><td class="codigo">{{ fila.codigo_manzana }}</td><td class="numero">{{ fila.area_terreno_m2|numero_es }}</td><td title="{{ fila.codigo_fuente }}">{% if fila.codigo_fuente == 'ACAD_REGISTRO_MANUAL_V1' %}Registro académico manual{% else %}Generador académico{% endif %}</td></tr>{% endfor %}</tbody>
+    </table>
+  </div>
+  {% elif not errores %}<div class="vacio"><h3>No encontramos coincidencias</h3><p>Revisa el código completo o prueba con otro fragmento de dirección.</p><a href="{{ url_for('predios') }}">Consultar todos los predios</a></div>{% endif %}
+</section>
+{% endblock %}
