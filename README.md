@@ -32,6 +32,4 @@ Empezar por el **[índice PDF](entregables/00_INDICE_ENTREGA.pdf)**. El informe 
 
 Render puede necesitar aproximadamente un minuto para reactivar la aplicación tras inactividad. Los datos se conservan en PostgreSQL de Neon. La muestra individual es sintética: 15 predios, ocho construcciones y 15 avalúos iniciales de 2026. Las geometrías oficiales de contexto se muestran en PostGIS/Geometry Viewer, con las atribuciones recogidas en el PDF de fuentes y en el ZIP.
 
-La página de presentación del video se abrió sin credenciales; la reproducción completa y la duración no se verificaron. Las nuevas capturas de las consolas Neon/Render siguen pendientes y se distinguen de los registros SQL/API existentes.
-
-Las carpetas de código fuera de entregables/ se conservan para mantener el funcionamiento del despliegue. No es necesario recorrerlas para encontrar la entrega académica.
+El paquete de recursos contiene los archivos originales de creación, carga, consultas y aplicación. Las evidencias documentan el mapa en pgAdmin, el registro y la búsqueda de predios y la persistencia de información.
