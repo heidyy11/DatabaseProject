@@ -1,0 +1,77 @@
+{
+  "estado": "VALIDADO",
+  "casos": [
+    {
+      "id": "HTTPS-LISTADO-15",
+      "aprobado": true
+    },
+    {
+      "id": "HTTPS-CABECERAS",
+      "aprobado": true
+    },
+    {
+      "id": "HTTPS-ATRIBUCION-PUBLICADA",
+      "aprobado": true
+    },
+    {
+      "id": "HTTPS-FORMULARIO-CSRF",
+      "aprobado": true
+    },
+    {
+      "id": "HTTPS-COOKIE-SECURE-HTTPONLY",
+      "aprobado": true
+    },
+    {
+      "id": "HTTPS-VALIDACION-AREA-CERO",
+      "aprobado": true
+    },
+    {
+      "id": "HTTPS-RECHAZO-SIN-CSRF",
+      "aprobado": true
+    },
+    {
+      "id": "HTTPS-POST-303-CONFIRMADO",
+      "aprobado": true
+    },
+    {
+      "id": "NEON-COMMIT-CONEXION-INDEPENDIENTE",
+      "aprobado": true
+    },
+    {
+      "id": "HTTPS-BUSQUEDA-CODIGO",
+      "aprobado": true
+    },
+    {
+      "id": "HTTPS-BUSQUEDA-DIRECCION",
+      "aprobado": true
+    },
+    {
+      "id": "HTTPS-SOLICITUD-SOSPECHOSA-RECHAZADA-403",
+      "aprobado": true,
+      "detalle": "La capa HTTP rechaza la solicitud. No acredita que alcance Flask ni demuestra su parametrización; ésta se valida en las suites contra Neon."
+    },
+    {
+      "id": "HTTPS-PERSISTE-TRAS-REINICIO",
+      "aprobado": true
+    },
+    {
+      "id": "NEON-LECTURA-TRAS-REINICIO",
+      "aprobado": true
+    },
+    {
+      "id": "HTTPS-MUESTRA-15-RESTAURADA",
+      "aprobado": true
+    }
+  ],
+  "url": "https://la-merced-predial-academico.onrender.com",
+  "fecha_utc": "2026-12-02T12:58:41.830378+00:00",
+  "incidencia_controlador": "La solicitud con sintaxis SQL devuelve 403 en la capa HTTP, sin atribuirlo a Flask. Se corrigió ese alcance del oráculo. El reinicio se acredita por evento server_restarted del proveedor, sin exigir cambio de deploy ID. No se modificó la aplicación.",
+  "metodo": "HTTPS real, certificado validado y consulta independiente a Neon",
+  "publicacion_real": true,
+  "ensayo_codigo": "ACAD-P-990006002",
+  "deploy_reinicio_verificado": "dep-dc81am7c4a7c73eahss0",
+  "ensayo_retirado": true,
+  "fecha_fin_utc": "2026-12-02T13:03:39.446874+00:00",
+  "todos_aprobados": true,
+  "reinicio_render_verificado": true
+}

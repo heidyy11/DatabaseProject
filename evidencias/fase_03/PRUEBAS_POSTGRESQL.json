@@ -1,0 +1,447 @@
+{
+  "fecha_utc": "2026-12-01T11:37:30.217958+00:00",
+  "alcance": "Pruebas reales en PostgreSQL/PostGIS; escrituras de prueba revertidas. VAL-13 se documenta separadamente con evidencia de pgAdmin.",
+  "casos": [
+    {
+      "id": "VAL-01-COLUMNAS",
+      "resultado": "APROBADO",
+      "detalle": {
+        "esperadas": 56,
+        "reales": 56
+      }
+    },
+    {
+      "id": "VAL-01-CLAVES",
+      "resultado": "APROBADO",
+      "detalle": {
+        "c": 51,
+        "n": 52,
+        "f": 15,
+        "p": 10,
+        "u": 10
+      }
+    },
+    {
+      "id": "VAL-01-TRIGGERS",
+      "resultado": "APROBADO",
+      "detalle": {
+        "disparadores": 20
+      }
+    },
+    {
+      "id": "VAL-11-12-CONTEOS",
+      "resultado": "APROBADO",
+      "detalle": {
+        "predial.barrio": 1,
+        "predial.manzana": 9,
+        "cartografia.lote": 125,
+        "cartografia.construccion_cartografica": 123,
+        "cartografia.huella_construccion": 516,
+        "predial.predio": 15,
+        "predial.construccion": 8,
+        "predial.avaluo_predial": 15,
+        "predial.uso": 4,
+        "predial.fuente_informacion": 6
+      }
+    },
+    {
+      "id": "VAL-12-COBERTURA",
+      "resultado": "APROBADO",
+      "detalle": {
+        "manzanas_con_muestra": 3,
+        "predios_sin_avaluo_2026": 0
+      }
+    },
+    {
+      "id": "VAL-02-PREDIO-DUPLICADO",
+      "resultado": "APROBADO",
+      "sqlstate": "23505",
+      "restriccion": "uq_predio_01",
+      "esperados": [
+        "23505"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-02-LOTE-DUPLICADO",
+      "resultado": "APROBADO",
+      "sqlstate": "23505",
+      "restriccion": "uq_lote_01",
+      "esperados": [
+        "23505"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-05-FUENTE-OFICIAL-EN-PREDIO",
+      "resultado": "APROBADO",
+      "sqlstate": "23514",
+      "restriccion": "ck_naturaleza_fuente",
+      "esperados": [
+        "23514"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-05-FUENTE-SINTETICA-EN-BARRIO",
+      "resultado": "APROBADO",
+      "sqlstate": "23514",
+      "restriccion": "ck_naturaleza_fuente",
+      "esperados": [
+        "23514"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-05-CAMBIO-NATURALEZA",
+      "resultado": "APROBADO",
+      "sqlstate": "23514",
+      "restriccion": "ck_fuente_inmutable",
+      "esperados": [
+        "23514"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-05-METADATOS-INMUTABLES",
+      "resultado": "APROBADO",
+      "sqlstate": "23514",
+      "restriccion": "ck_fuente_inmutable",
+      "esperados": [
+        "23514"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-01-FK-HUERFANA",
+      "resultado": "APROBADO",
+      "sqlstate": "23503",
+      "restriccion": "fk_rel_05",
+      "esperados": [
+        "23503"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-01-BORRADO-PADRE",
+      "resultado": "APROBADO",
+      "sqlstate": "23001",
+      "restriccion": "fk_rel_02",
+      "esperados": [
+        "23001",
+        "23503"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-06-MANZANA-PREFIJO",
+      "resultado": "APROBADO",
+      "sqlstate": "23514",
+      "restriccion": "ck_pertenencia_codigo",
+      "esperados": [
+        "23514"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-06-LOTE-PREFIJO",
+      "resultado": "APROBADO",
+      "sqlstate": "23514",
+      "restriccion": "ck_pertenencia_codigo",
+      "esperados": [
+        "23514"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-04-GRUPO-LOTE",
+      "resultado": "APROBADO",
+      "sqlstate": "23514",
+      "restriccion": "ck_pertenencia_codigo",
+      "esperados": [
+        "23514"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-06-CODIGO-PADRE-INMUTABLE",
+      "resultado": "APROBADO",
+      "sqlstate": "23514",
+      "restriccion": "ck_clave_inmutable",
+      "esperados": [
+        "23514"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-07-AREA-CERO",
+      "resultado": "APROBADO",
+      "sqlstate": "23514",
+      "restriccion": "ck_area_terreno",
+      "esperados": [
+        "23514"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-07-AREA-NEGATIVO",
+      "resultado": "APROBADO",
+      "sqlstate": "23514",
+      "restriccion": "ck_area_terreno",
+      "esperados": [
+        "23514"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-07-AREA-NULO",
+      "resultado": "APROBADO",
+      "sqlstate": "23502",
+      "restriccion": null,
+      "esperados": [
+        "23502"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-07-AREA-NAN",
+      "resultado": "APROBADO",
+      "sqlstate": "23514",
+      "restriccion": "ck_area_terreno",
+      "esperados": [
+        "23514"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-07-AREA-INFINITO",
+      "resultado": "APROBADO",
+      "sqlstate": "22003",
+      "restriccion": null,
+      "esperados": [
+        "22003",
+        "23514"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-07-AREA-DESBORDE",
+      "resultado": "APROBADO",
+      "sqlstate": "22003",
+      "restriccion": null,
+      "esperados": [
+        "22003"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-07-AVALUO-CERO",
+      "resultado": "APROBADO",
+      "sqlstate": "23514",
+      "restriccion": "ck_valor_cop",
+      "esperados": [
+        "23514"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-07-AVALUO-NEGATIVO",
+      "resultado": "APROBADO",
+      "sqlstate": "23514",
+      "restriccion": "ck_valor_cop",
+      "esperados": [
+        "23514"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-07-AVALUO-NULO",
+      "resultado": "APROBADO",
+      "sqlstate": "23502",
+      "restriccion": null,
+      "esperados": [
+        "23502"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-07-AVALUO-NAN",
+      "resultado": "APROBADO",
+      "sqlstate": "23514",
+      "restriccion": "ck_valor_cop",
+      "esperados": [
+        "23514"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-07-AVALUO-INFINITO",
+      "resultado": "APROBADO",
+      "sqlstate": "22003",
+      "restriccion": null,
+      "esperados": [
+        "22003",
+        "23514"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-07-CONSTRUCCION-NAN",
+      "resultado": "APROBADO",
+      "sqlstate": "23514",
+      "restriccion": "ck_area_construida",
+      "esperados": [
+        "23514"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-07-VIGENCIA",
+      "resultado": "APROBADO",
+      "sqlstate": "23514",
+      "restriccion": "ck_vigencia",
+      "esperados": [
+        "23514"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-08-DUPLICADO-ANUAL",
+      "resultado": "APROBADO",
+      "sqlstate": "23505",
+      "restriccion": "uq_avaluo_predial_01",
+      "esperados": [
+        "23505"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-08-OTRO-ANO",
+      "resultado": "APROBADO",
+      "detalle": "Otro año admitido; el valor 2026 permanece igual. Inserción revertida.",
+      "revertido": true
+    },
+    {
+      "id": "VAL-09-PREDIO-SIN-HIJOS",
+      "resultado": "APROBADO",
+      "detalle": "Predio válido sin hijos, recuperado desde PostgreSQL; prueba revertida.",
+      "revertido": true
+    },
+    {
+      "id": "VAL-03-CODIGO-REPETIDO",
+      "resultado": "APROBADO",
+      "detalle": "Código repetido con otro OBJECTID admitido; no se fusionaron filas. Prueba revertida.",
+      "revertido": true
+    },
+    {
+      "id": "VAL-03-OBJECTID-DUPLICADO",
+      "resultado": "APROBADO",
+      "sqlstate": "23505",
+      "restriccion": "uq_huella_construccion_01",
+      "esperados": [
+        "23505"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-10-GEOMETRIA-VACIA",
+      "resultado": "APROBADO",
+      "sqlstate": "23514",
+      "restriccion": "ck_geometria",
+      "esperados": [
+        "23514"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-10-GEOMETRIA-INVALIDA",
+      "resultado": "APROBADO",
+      "sqlstate": "23514",
+      "restriccion": "ck_geometria",
+      "esperados": [
+        "23514"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-10-SRID",
+      "resultado": "APROBADO",
+      "sqlstate": "22023",
+      "restriccion": null,
+      "esperados": [
+        "22023"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-10-TIPO",
+      "resultado": "APROBADO",
+      "sqlstate": "22023",
+      "restriccion": null,
+      "esperados": [
+        "22023"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-10-DIMENSION",
+      "resultado": "APROBADO",
+      "sqlstate": "22023",
+      "restriccion": null,
+      "esperados": [
+        "22023"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-10-ALTURA-NAN",
+      "resultado": "APROBADO",
+      "sqlstate": "23514",
+      "restriccion": "ck_altura_finita",
+      "esperados": [
+        "23514"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-14-SQL-NO-SOBRESCRIBE",
+      "resultado": "APROBADO",
+      "sqlstate": "P0001",
+      "restriccion": null,
+      "esperados": [
+        "P0001"
+      ],
+      "revertido": true
+    },
+    {
+      "id": "VAL-10-11-GEOMETRIAS",
+      "resultado": "APROBADO",
+      "detalle": {
+        "geometrias": 651,
+        "invalidas_vacias_otro_srid_dimension": 0,
+        "identificadores_distintos": 651
+      }
+    },
+    {
+      "id": "VAL-14-PRUEBAS-SIN-CAMBIOS",
+      "resultado": "APROBADO",
+      "detalle": "Contenido y estructura iguales antes/después. Las secuencias pueden consumir valores durante pruebas revertidas."
+    },
+    {
+      "id": "VAL-01-PERSISTENCIA-OTRA-CONEXION",
+      "resultado": "APROBADO",
+      "detalle": {
+        "predios_recuperados": 15
+      }
+    }
+  ],
+  "diagnostico_topologico": {
+    "lotes_no_cubiertos_exactamente_por_manzana": 30,
+    "huellas_no_cubiertas_exactamente_por_lote": 5,
+    "tratamiento": "Diagnóstico topológico; bordes/voladizos no se reparan ni se eliminan silenciosamente. No es conteo de registros inválidos."
+  },
+  "todos_aprobados": true,
+  "resumen": {
+    "APROBADO": 45
+  }
+}

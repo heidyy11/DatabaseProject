@@ -1,0 +1,21 @@
+{
+  "id": "SQL-08",
+  "fecha_utc": "2026-12-01T13:11:35.042571+00:00",
+  "naturaleza": "Consultas sobre muestra académica sintética; contexto territorial oficial",
+  "parametros": {
+    "codigo_sector": "008103",
+    "umbral": 5
+  },
+  "archivo_sql": "consultas/08_manzanas_umbral.sql",
+  "sql_sha256": "e6a7690ba6e28a4542516a56995b6ca0cca2e16dcebe22512a30a80e95533f2f",
+  "equivalencia_literal_parametrizada": null,
+  "cantidad_filas": 0,
+  "columnas": [
+    "codigo_sector",
+    "codigo_manzana",
+    "cantidad_predios",
+    "umbral_consultado",
+    "naturaleza_predios"
+  ],
+  "filas": []
+}

@@ -1,0 +1,31 @@
+{
+  "id": "SQL-05",
+  "fecha_utc": "2026-12-01T13:08:26.385752+00:00",
+  "naturaleza": "Consultas sobre muestra académica sintética; contexto territorial oficial",
+  "parametros": {
+    "codigo_sector": "008103",
+    "codigo_manzana": null
+  },
+  "archivo_sql": "consultas/05_areas_predios.sql",
+  "sql_sha256": "8e9290c4d61bd3244883a194987a050a93219b6edd5f679feda9ef4eab4db380",
+  "equivalencia_literal_parametrizada": true,
+  "cantidad_filas": 1,
+  "columnas": [
+    "codigo_sector",
+    "filtro_manzana",
+    "cantidad_predios",
+    "area_total_m2",
+    "area_promedio_m2",
+    "naturaleza_areas"
+  ],
+  "filas": [
+    {
+      "codigo_sector": "008103",
+      "filtro_manzana": null,
+      "cantidad_predios": 15,
+      "area_total_m2": "3786.28",
+      "area_promedio_m2": "252.42",
+      "naturaleza_areas": "SINTETICA"
+    }
+  ]
+}

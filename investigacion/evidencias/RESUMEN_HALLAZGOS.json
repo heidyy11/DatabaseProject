@@ -1,0 +1,22 @@
+{
+  "fecha_consulta": "2026-11-29",
+  "sector": "008103",
+  "nombre": "LA MERCED",
+  "localidad_codigo": "03",
+  "localidad_nombre": "SANTA FE",
+  "manzanas": 9,
+  "lotes_registros": 125,
+  "lotes_codigos_distintos": 125,
+  "construcciones_registros_geometricos": 516,
+  "construcciones_codigos_distintos": 123,
+  "construcciones_objectid_distintos": 516,
+  "construcciones_altura_negativa": 77,
+  "construcciones_pisos_cero": 14,
+  "construcciones_sin_lote_en_conjunto": 0,
+  "conteo_predios_individuales": "No obtenido; lotes y construcciones no sustituyen predios. Tabla predio del respaldo identificada en estructura, filas no leídas.",
+  "paginacion_excedida": {
+    "lote": false,
+    "construccion": false
+  },
+  "alcance": "Diagnóstico de las capas REST, sin carga PostgreSQL y sin validar geometrías completas de lote/construcción."
+}

@@ -1,0 +1,160 @@
+{
+  "fecha_utc": "2026-12-02T14:33:59.904492+00:00",
+  "resultado": "EXTRACCION_VALIDADA",
+  "zip_probado_sha256": "dd7415453ab0d433dc61ed389c34df52317a2ae826c47f766744a8e99a0875ea",
+  "alcance": "Carpeta, entorno virtual y cluster/volumen nuevos, en el mismo equipo Windows; no acredita otro equipo físico",
+  "contenedor": "la-merced-entrega-07",
+  "volumen": "la-merced-entrega-07-datos",
+  "puerto_base": 55436,
+  "puerto_http": 5057,
+  "accesos_autor_utilizados": false,
+  "servicios_originales_y_remotos_sin_escrituras": true,
+  "pasos": [
+    {
+      "paso": "Instalación nueva, carga, ocho SQL y tres suites completadas antes de recuperar controlador HTTP",
+      "codigo_salida": 0,
+      "evidencia": "logs privados 01 a 12 y reportes de la extracción"
+    }
+  ],
+  "pruebas": {
+    "base": {
+      "APROBADO": 45
+    },
+    "consultas": {
+      "APROBADO": 102,
+      "FALLIDO": 0
+    },
+    "aplicacion": {
+      "APROBADO": 55,
+      "FALLIDO": 0
+    }
+  },
+  "http": [
+    {
+      "caso": "POST HTTP real y confirmación",
+      "aprobado": true
+    },
+    {
+      "caso": "Commit recuperado desde conexión independiente",
+      "aprobado": true
+    },
+    {
+      "caso": "Búsqueda conserva alta tras reiniciar la aplicación de prueba",
+      "aprobado": true
+    }
+  ],
+  "controlador_http_reanudado": true,
+  "motivo_reanudacion": "Se corrigió una variable local que ocultaba el módulo http; no se modificó la aplicación ni se simularon resultados",
+  "ensayo_retirado_por_identidad": true,
+  "servidor_http_detenido": true,
+  "ocho_consultas_ejecutadas": [
+    {
+      "id": "SQL-01",
+      "filas": 15,
+      "sql_sha256": "15a087e3b16b829472e11863adb6679d5ccd29665ab88e23df1edb16563e3114",
+      "json_sha256": "a7e387cc1630b302461f3816b6bfe1c94627c050ea613adbc8034175feb53e42",
+      "csv_sha256": "141379e3ce36e64ade2e4ca167a3bea45b836a2643ce0299c94882a6a606534e",
+      "equivalencia_literal_parametrizada": true
+    },
+    {
+      "id": "SQL-02",
+      "filas": 1,
+      "sql_sha256": "dda498db42e7513a61a228391ddfa5c47da4b854c57f7bdbcc023beeb63582cc",
+      "json_sha256": "c62decf34b46f97233b23d97b45952f538864c5100a96e7c6f3e7dea57629d6b",
+      "csv_sha256": "d6ee2011aec2a1e9ef7737610463a4a0e23fa2c410621fb0b1bf183043fdc513",
+      "equivalencia_literal_parametrizada": true
+    },
+    {
+      "id": "SQL-03",
+      "filas": 9,
+      "sql_sha256": "2b3671ac5e7187239affe2f8d09cb3ba601f9d38cf829b5ea56bc0bc4860ca85",
+      "json_sha256": "cbddbcfcb6dc1a1df74eb54fae86ce55aa8f5e56929a0ffaf1c02efbcddb9a0c",
+      "csv_sha256": "fee1f622b53bc79330bb90b22f46d7a047cad305a9085677de2789a944dac497",
+      "equivalencia_literal_parametrizada": true
+    },
+    {
+      "id": "SQL-04",
+      "filas": 8,
+      "sql_sha256": "f8a9264712dd1284042234d1ef3ed444c75e5649df92845640bf0bd71f99704f",
+      "json_sha256": "b12bf80df03a1f2c444cd76c10b52f46fa8273f01c6d523cf3b6bf9f2b6fcec5",
+      "csv_sha256": "0dcaf650cf1b4ac636f98bc8d1a2bbba8439fb004ccd0f02075d12c991403d90",
+      "equivalencia_literal_parametrizada": true
+    },
+    {
+      "id": "SQL-05",
+      "filas": 1,
+      "sql_sha256": "8e9290c4d61bd3244883a194987a050a93219b6edd5f679feda9ef4eab4db380",
+      "json_sha256": "0b635e55c411ada13d9488a5b7671830c41e897aa74fafcfddcedc7823fa6097",
+      "csv_sha256": "c880e00b91955afc86264a1c1a1c3cac8a5554280b2a37316e15833d589e9a8e",
+      "equivalencia_literal_parametrizada": true
+    },
+    {
+      "id": "SQL-06",
+      "filas": 15,
+      "sql_sha256": "27c7085383c5874b20bc57c6fe9fd6e5f7e5bec6ef4b918a5e8d1cb2cc700660",
+      "json_sha256": "90830a846f83e8b31a7cb49aca96e6f860bd00faeba5e1ebe30c92a5995e7c08",
+      "csv_sha256": "aefbbb83894ae7a4353e6ed36bc4623dce5df20819def6219cf1ba75b3dfcafe",
+      "equivalencia_literal_parametrizada": true
+    },
+    {
+      "id": "SQL-07",
+      "filas": 9,
+      "sql_sha256": "965e75db59a3cb7cc81a9e5a59be0e80255b300fa56aaeea9229542face9945d",
+      "json_sha256": "291ad4231818ee62bda8c807a1c628961bffbea121877cdd62c41d03e36be5e9",
+      "csv_sha256": "af5c51ce1156324554b334af48277b1e08421649625c188788890261b76303ad",
+      "equivalencia_literal_parametrizada": true
+    },
+    {
+      "id": "SQL-08",
+      "filas": 3,
+      "sql_sha256": "e6a7690ba6e28a4542516a56995b6ca0cca2e16dcebe22512a30a80e95533f2f",
+      "json_sha256": "ea0f940d37111b38d02d6a0920dbf18e62f727fa5278c3022ee2107a1befeee6",
+      "csv_sha256": "bd0e17f1ba73bca1f9270716f6b492a9c724d146c2a24a3bdbd4f6c3e0baa780",
+      "equivalencia_literal_parametrizada": true
+    }
+  ],
+  "contenidos": {
+    "predial.fuente_informacion": {
+      "filas": 6,
+      "sha256": "1ed4eb26ff71085adbfe36d834331a577e5d0414da7070c6c43e81d606417258"
+    },
+    "predial.barrio": {
+      "filas": 1,
+      "sha256": "39590b9dd5db160878218a43306f45adc3f2f6b757429abe412b93b7f4c7616b"
+    },
+    "predial.manzana": {
+      "filas": 9,
+      "sha256": "84265de24d0ed2be562ad51131eeeb2e5dcde6a623a977338e81776fe7387f4d"
+    },
+    "cartografia.lote": {
+      "filas": 125,
+      "sha256": "a6cc355548d571b27371af718871661e47f773ffe14c62d28c5ef833800c98d1"
+    },
+    "cartografia.construccion_cartografica": {
+      "filas": 123,
+      "sha256": "028f72a9cacf27b9468909ba8071d275133057a0b64d3bf04169c86e388c2ca6"
+    },
+    "cartografia.huella_construccion": {
+      "filas": 516,
+      "sha256": "51cc1c161c1ffcf42fb4fc59bcb3a15d35800d5a9dcb365038aeda294fc22037"
+    },
+    "predial.uso": {
+      "filas": 4,
+      "sha256": "7003bf81c916804409b122dbe62e1a55df309a672ad656d6d48465eda738a696"
+    },
+    "predial.predio": {
+      "filas": 15,
+      "sha256": "58d6958d0076e3bdaa7b84fc8ac3ac74c3504eea85c62e4c15362a3e4c9a08a7"
+    },
+    "predial.construccion": {
+      "filas": 8,
+      "sha256": "58bc76b98872a1c30d2622ceba8981b131c4fb4488f03d54c7cc4ce6b71b6d68"
+    },
+    "predial.avaluo_predial": {
+      "filas": 15,
+      "sha256": "98e4c6f07d741cad87caf9506acc79937f79a5b8fe9153490d2f80e7b0cdae6e"
+    }
+  },
+  "esquema_sha256": "b2b7ab9c54fd70ab2f56e9c7b4dd1343146cd9134f8c1f69f530e4cfdca992e5",
+  "nota_version": "La consolidación posterior añade documentos/resultados de verificación; comparar hashes de código, modelo, SQL y datos del ZIP final con esta extracción."
+}

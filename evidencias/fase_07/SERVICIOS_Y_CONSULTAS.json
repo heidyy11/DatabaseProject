@@ -1,0 +1,124 @@
+{
+  "fecha_utc": "2026-12-02T14:21:10.933396+00:00",
+  "modo": "SOLO_LECTURA",
+  "capturas_consolas": "PENDIENTES: control de ventanas interrumpido al no poder verificar la URL",
+  "neon": {
+    "base": "la_merced",
+    "postgresql": "18.7 (3190d2f)",
+    "postgis": "3.6.4",
+    "bytes_base": 17629184,
+    "tls_cliente": true,
+    "plan_cuenta": "NO_ACREDITADO_POR_SQL",
+    "conteos": {
+      "predial.fuente_informacion": 6,
+      "predial.barrio": 1,
+      "predial.manzana": 9,
+      "cartografia.lote": 125,
+      "cartografia.construccion_cartografica": 123,
+      "cartografia.huella_construccion": 516,
+      "predial.uso": 4,
+      "predial.predio": 15,
+      "predial.construccion": 8,
+      "predial.avaluo_predial": 15
+    },
+    "geometrias": {
+      "total": 651,
+      "validas": 651,
+      "srid_4326": 651,
+      "dimension_2": 651
+    },
+    "integridad_economica": {
+      "avaluos_2026": 15,
+      "suma_cop": "8232542000.00",
+      "predios_con_avaluo": 15
+    }
+  },
+  "consultas": [
+    {
+      "id": "SQL-01",
+      "filas": 15,
+      "resultado": "SQL-01.json",
+      "sql": "01_predios_barrio.sql",
+      "sql_sha256": "15a087e3b16b829472e11863adb6679d5ccd29665ab88e23df1edb16563e3114"
+    },
+    {
+      "id": "SQL-02",
+      "filas": 1,
+      "resultado": "SQL-02.json",
+      "sql": "02_buscar_predio.sql",
+      "sql_sha256": "dda498db42e7513a61a228391ddfa5c47da4b854c57f7bdbcc023beeb63582cc"
+    },
+    {
+      "id": "SQL-03",
+      "filas": 9,
+      "resultado": "SQL-03.json",
+      "sql": "03_contar_predios_manzana.sql",
+      "sql_sha256": "2b3671ac5e7187239affe2f8d09cb3ba601f9d38cf829b5ea56bc0bc4860ca85"
+    },
+    {
+      "id": "SQL-04",
+      "filas": 8,
+      "resultado": "SQL-04.json",
+      "sql": "04_construcciones_filtradas.sql",
+      "sql_sha256": "f8a9264712dd1284042234d1ef3ed444c75e5649df92845640bf0bd71f99704f"
+    },
+    {
+      "id": "SQL-05",
+      "filas": 1,
+      "resultado": "SQL-05.json",
+      "sql": "05_areas_predios.sql",
+      "sql_sha256": "8e9290c4d61bd3244883a194987a050a93219b6edd5f679feda9ef4eab4db380"
+    },
+    {
+      "id": "SQL-06",
+      "filas": 15,
+      "resultado": "SQL-06.json",
+      "sql": "06_avaluos_vigencia.sql",
+      "sql_sha256": "27c7085383c5874b20bc57c6fe9fd6e5f7e5bec6ef4b918a5e8d1cb2cc700660"
+    },
+    {
+      "id": "SQL-07",
+      "filas": 9,
+      "resultado": "SQL-07.json",
+      "sql": "07_avaluos_manzana.sql",
+      "sql_sha256": "965e75db59a3cb7cc81a9e5a59be0e80255b300fa56aaeea9229542face9945d"
+    },
+    {
+      "id": "SQL-08",
+      "filas": 3,
+      "resultado": "SQL-08.json",
+      "sql": "08_manzanas_umbral.sql",
+      "sql_sha256": "e6a7690ba6e28a4542516a56995b6ca0cca2e16dcebe22512a30a80e95533f2f"
+    }
+  ],
+  "render": {
+    "servicio_id": "srv-dc81alec6qcc73du4adg",
+    "nombre": "la-merced-predial-academico",
+    "workspace_id": "tea-dc80rmuq1p3s73euifl0",
+    "plan": "free",
+    "region": "ohio",
+    "url": "https://la-merced-predial-academico.onrender.com",
+    "suspendido": "not_suspended",
+    "runtime": "python",
+    "deploys": [
+      {
+        "id": "dep-dc81am7c4a7c73eahss0",
+        "estado": "live",
+        "commit": "9bf18197d5f24534bb6e50398e68abc3cae697b7"
+      },
+      {
+        "id": "dep-dc81aluc6qcc73du4c9g",
+        "estado": "deactivated",
+        "commit": "9bf18197d5f24534bb6e50398e68abc3cae697b7"
+      }
+    ]
+  },
+  "web": {
+    "url": "https://la-merced-predial-academico.onrender.com/",
+    "http": 200,
+    "segundos": 0.232,
+    "bytes": 6869,
+    "sha256": "869cb7e7eab18df1f2fc29b629a5d4e6587baf643c04cf83df1fccbe5ab61214",
+    "nota": "Respuesta HTTP real; no captura gráfica. La duración sola no demuestra suspensión previa."
+  }
+}

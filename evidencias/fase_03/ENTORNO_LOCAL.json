@@ -1,0 +1,16 @@
+{
+  "contenedor": "la-merced-postgis",
+  "volumen": "la-merced-pg18-datos",
+  "imagen_solicitada": "docker.io/postgis/postgis@sha256:324d407ed74cdd21902734dcd4ff635c3e448bd349d7f87e1e0f930291fa154a",
+  "image_id": "b410d50f5ee52f2c5aea70d53560b6f87ec36266ee9cc23078ca59b55d301c83",
+  "digests": [
+    "docker.io/postgis/postgis@sha256:324d407ed74cdd21902734dcd4ff635c3e448bd349d7f87e1e0f930291fa154a",
+    "docker.io/postgis/postgis@sha256:6c3614d782094a536017671547fa94db99ab02b6df28ca8a50eaaacffe9bfdcf"
+  ],
+  "host": "127.0.0.1",
+  "puerto": 55433,
+  "base": "la_merced",
+  "usuario": "merced_admin",
+  "credenciales": ".env.local y tmp/local/pgpass.conf (no versionados)",
+  "servidores_existentes": "No modificados"
+}

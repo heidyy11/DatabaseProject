@@ -1,0 +1,36 @@
+{
+  "id": "SQL-02",
+  "fecha_utc": "2026-12-02T14:21:13.203768+00:00",
+  "entorno": "Neon la_merced",
+  "parametros": {
+    "codigo_sector": "008103",
+    "criterio": "codigo",
+    "termino": "ACAD-P-0001"
+  },
+  "columnas": [
+    "predio_id",
+    "codigo_predio",
+    "direccion",
+    "area_terreno_m2",
+    "codigo_manzana",
+    "codigo_sector",
+    "barrio",
+    "codigo_fuente",
+    "naturaleza"
+  ],
+  "cantidad_filas": 1,
+  "filas": [
+    {
+      "predio_id": 1,
+      "codigo_predio": "ACAD-P-0001",
+      "direccion": "DIRECCIÓN ACADÉMICA M001-P01 (FICTICIA)",
+      "area_terreno_m2": "301.79",
+      "codigo_manzana": "008103001",
+      "codigo_sector": "008103",
+      "barrio": "LA MERCED",
+      "codigo_fuente": "ACAD_GENERADOR_V1_8103",
+      "naturaleza": "SINTETICA"
+    }
+  ],
+  "naturaleza": "Muestra académica sintética y contexto oficial"
+}

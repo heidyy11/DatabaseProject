@@ -1,0 +1,192 @@
+;
+; Archive created at 2026-02-19 11:56:04
+;     dbname: bd_catastral
+;     TOC Entries: 181
+;     Compression: gzip
+;     Dump Version: 1.15-0
+;     Format: CUSTOM
+;     Integer: 4 bytes
+;     Offset: 8 bytes
+;     Dumped from database version: 15.7
+;     Dumped by pg_dump version: 16.3
+;
+;
+; Selected TOC Entries:
+;
+2; 3079 16384 EXTENSION - adminpack 
+4487; 0 0 COMMENT - EXTENSION adminpack 
+3; 3079 340976 EXTENSION - postgis 
+4488; 0 0 COMMENT - EXTENSION postgis 
+222; 1259 342060 TABLE public avcatbod postgres
+221; 1259 342059 SEQUENCE public avcatbod_gid_seq postgres
+4489; 0 0 SEQUENCE OWNED BY public avcatbod_gid_seq postgres
+224; 1259 342081 TABLE public avcatcom postgres
+223; 1259 342080 SEQUENCE public avcatcom_gid_seq postgres
+4490; 0 0 SEQUENCE OWNED BY public avcatcom_gid_seq postgres
+226; 1259 342147 TABLE public avcatdep postgres
+225; 1259 342146 SEQUENCE public avcatdep_gid_seq postgres
+4491; 0 0 SEQUENCE OWNED BY public avcatdep_gid_seq postgres
+228; 1259 342166 TABLE public avcatdot postgres
+227; 1259 342165 SEQUENCE public avcatdot_gid_seq postgres
+4492; 0 0 SEQUENCE OWNED BY public avcatdot_gid_seq postgres
+230; 1259 342184 TABLE public avcatind postgres
+229; 1259 342183 SEQUENCE public avcatind_gid_seq postgres
+4493; 0 0 SEQUENCE OWNED BY public avcatind_gid_seq postgres
+232; 1259 342197 TABLE public avcatres postgres
+231; 1259 342196 SEQUENCE public avcatres_gid_seq postgres
+4494; 0 0 SEQUENCE OWNED BY public avcatres_gid_seq postgres
+258; 1259 347800 TABLE public calificacion postgres
+257; 1259 347799 SEQUENCE public calificacion_gid_seq postgres
+4495; 0 0 SEQUENCE OWNED BY public calificacion_gid_seq postgres
+260; 1259 347809 TABLE public caratula postgres
+259; 1259 347808 SEQUENCE public caratula_gid_seq postgres
+4496; 0 0 SEQUENCE OWNED BY public caratula_gid_seq postgres
+234; 1259 342336 TABLE public cons postgres
+233; 1259 342335 SEQUENCE public cons_gid_seq postgres
+4497; 0 0 SEQUENCE OWNED BY public cons_gid_seq postgres
+262; 1259 347819 TABLE public direccionessecundarias postgres
+261; 1259 347818 SEQUENCE public direccionessecundarias_gid_seq postgres
+4498; 0 0 SEQUENCE OWNED BY public direccionessecundarias_gid_seq postgres
+236; 1259 346127 TABLE public lote postgres
+235; 1259 346126 SEQUENCE public lote_gid_seq postgres
+4499; 0 0 SEQUENCE OWNED BY public lote_gid_seq postgres
+238; 1259 347051 TABLE public manz postgres
+237; 1259 347050 SEQUENCE public manz_gid_seq postgres
+4500; 0 0 SEQUENCE OWNED BY public manz_gid_seq postgres
+240; 1259 347270 TABLE public pdom postgres
+239; 1259 347269 SEQUENCE public pdom_gid_seq postgres
+4501; 0 0 SEQUENCE OWNED BY public pdom_gid_seq postgres
+264; 1259 347826 TABLE public predio postgres
+263; 1259 347825 SEQUENCE public predio_gid_seq postgres
+4502; 0 0 SEQUENCE OWNED BY public predio_gid_seq postgres
+242; 1259 347283 TABLE public scat postgres
+241; 1259 347282 SEQUENCE public scat_gid_seq postgres
+4503; 0 0 SEQUENCE OWNED BY public scat_gid_seq postgres
+244; 1259 347431 TABLE public valref postgres
+243; 1259 347430 SEQUENCE public valref_gid_seq postgres
+4504; 0 0 SEQUENCE OWNED BY public valref_gid_seq postgres
+246; 1259 347615 TABLE public vintbod postgres
+245; 1259 347614 SEQUENCE public vintbod_gid_seq postgres
+4505; 0 0 SEQUENCE OWNED BY public vintbod_gid_seq postgres
+248; 1259 347630 TABLE public vintcom postgres
+247; 1259 347629 SEQUENCE public vintcom_gid_seq postgres
+4506; 0 0 SEQUENCE OWNED BY public vintcom_gid_seq postgres
+250; 1259 347675 TABLE public vintdep postgres
+249; 1259 347674 SEQUENCE public vintdep_gid_seq postgres
+4507; 0 0 SEQUENCE OWNED BY public vintdep_gid_seq postgres
+252; 1259 347686 TABLE public vintdot postgres
+251; 1259 347685 SEQUENCE public vintdot_gid_seq postgres
+4508; 0 0 SEQUENCE OWNED BY public vintdot_gid_seq postgres
+254; 1259 347697 TABLE public vintind postgres
+253; 1259 347696 SEQUENCE public vintind_gid_seq postgres
+4509; 0 0 SEQUENCE OWNED BY public vintind_gid_seq postgres
+256; 1259 347708 TABLE public vintres postgres
+255; 1259 347707 SEQUENCE public vintres_gid_seq postgres
+4510; 0 0 SEQUENCE OWNED BY public vintres_gid_seq postgres
+4203; 2604 342063 DEFAULT public avcatbod gid postgres
+4204; 2604 342084 DEFAULT public avcatcom gid postgres
+4205; 2604 342150 DEFAULT public avcatdep gid postgres
+4206; 2604 342169 DEFAULT public avcatdot gid postgres
+4207; 2604 342187 DEFAULT public avcatind gid postgres
+4208; 2604 342200 DEFAULT public avcatres gid postgres
+4221; 2604 347803 DEFAULT public calificacion gid postgres
+4222; 2604 347812 DEFAULT public caratula gid postgres
+4209; 2604 342339 DEFAULT public cons gid postgres
+4223; 2604 347822 DEFAULT public direccionessecundarias gid postgres
+4210; 2604 346130 DEFAULT public lote gid postgres
+4211; 2604 347054 DEFAULT public manz gid postgres
+4212; 2604 347273 DEFAULT public pdom gid postgres
+4224; 2604 347829 DEFAULT public predio gid postgres
+4213; 2604 347286 DEFAULT public scat gid postgres
+4214; 2604 347434 DEFAULT public valref gid postgres
+4215; 2604 347618 DEFAULT public vintbod gid postgres
+4216; 2604 347633 DEFAULT public vintcom gid postgres
+4217; 2604 347678 DEFAULT public vintdep gid postgres
+4218; 2604 347689 DEFAULT public vintdot gid postgres
+4219; 2604 347700 DEFAULT public vintind gid postgres
+4220; 2604 347711 DEFAULT public vintres gid postgres
+4438; 0 342060 TABLE DATA public avcatbod postgres
+4440; 0 342081 TABLE DATA public avcatcom postgres
+4442; 0 342147 TABLE DATA public avcatdep postgres
+4444; 0 342166 TABLE DATA public avcatdot postgres
+4446; 0 342184 TABLE DATA public avcatind postgres
+4448; 0 342197 TABLE DATA public avcatres postgres
+4474; 0 347800 TABLE DATA public calificacion postgres
+4476; 0 347809 TABLE DATA public caratula postgres
+4450; 0 342336 TABLE DATA public cons postgres
+4478; 0 347819 TABLE DATA public direccionessecundarias postgres
+4452; 0 346127 TABLE DATA public lote postgres
+4454; 0 347051 TABLE DATA public manz postgres
+4456; 0 347270 TABLE DATA public pdom postgres
+4480; 0 347826 TABLE DATA public predio postgres
+4458; 0 347283 TABLE DATA public scat postgres
+4202; 0 341294 TABLE DATA public spatial_ref_sys postgres
+4460; 0 347431 TABLE DATA public valref postgres
+4462; 0 347615 TABLE DATA public vintbod postgres
+4464; 0 347630 TABLE DATA public vintcom postgres
+4466; 0 347675 TABLE DATA public vintdep postgres
+4468; 0 347686 TABLE DATA public vintdot postgres
+4470; 0 347697 TABLE DATA public vintind postgres
+4472; 0 347708 TABLE DATA public vintres postgres
+4511; 0 0 SEQUENCE SET public avcatbod_gid_seq postgres
+4512; 0 0 SEQUENCE SET public avcatcom_gid_seq postgres
+4513; 0 0 SEQUENCE SET public avcatdep_gid_seq postgres
+4514; 0 0 SEQUENCE SET public avcatdot_gid_seq postgres
+4515; 0 0 SEQUENCE SET public avcatind_gid_seq postgres
+4516; 0 0 SEQUENCE SET public avcatres_gid_seq postgres
+4517; 0 0 SEQUENCE SET public calificacion_gid_seq postgres
+4518; 0 0 SEQUENCE SET public caratula_gid_seq postgres
+4519; 0 0 SEQUENCE SET public cons_gid_seq postgres
+4520; 0 0 SEQUENCE SET public direccionessecundarias_gid_seq postgres
+4521; 0 0 SEQUENCE SET public lote_gid_seq postgres
+4522; 0 0 SEQUENCE SET public manz_gid_seq postgres
+4523; 0 0 SEQUENCE SET public pdom_gid_seq postgres
+4524; 0 0 SEQUENCE SET public predio_gid_seq postgres
+4525; 0 0 SEQUENCE SET public scat_gid_seq postgres
+4526; 0 0 SEQUENCE SET public valref_gid_seq postgres
+4527; 0 0 SEQUENCE SET public vintbod_gid_seq postgres
+4528; 0 0 SEQUENCE SET public vintcom_gid_seq postgres
+4529; 0 0 SEQUENCE SET public vintdep_gid_seq postgres
+4530; 0 0 SEQUENCE SET public vintdot_gid_seq postgres
+4531; 0 0 SEQUENCE SET public vintind_gid_seq postgres
+4532; 0 0 SEQUENCE SET public vintres_gid_seq postgres
+4230; 2606 342067 CONSTRAINT public avcatbod avcatbod_pkey postgres
+4233; 2606 342088 CONSTRAINT public avcatcom avcatcom_pkey postgres
+4236; 2606 342154 CONSTRAINT public avcatdep avcatdep_pkey postgres
+4239; 2606 342173 CONSTRAINT public avcatdot avcatdot_pkey postgres
+4242; 2606 342191 CONSTRAINT public avcatind avcatind_pkey postgres
+4245; 2606 342204 CONSTRAINT public avcatres avcatres_pkey postgres
+4283; 2606 347807 CONSTRAINT public calificacion calificacion_pkey postgres
+4285; 2606 347816 CONSTRAINT public caratula caratula_pkey postgres
+4248; 2606 342343 CONSTRAINT public cons cons_pkey postgres
+4287; 2606 347824 CONSTRAINT public direccionessecundarias direccionessecundarias_pkey postgres
+4251; 2606 346134 CONSTRAINT public lote lote_pkey postgres
+4254; 2606 347058 CONSTRAINT public manz manz_pkey postgres
+4257; 2606 347277 CONSTRAINT public pdom pdom_pkey postgres
+4289; 2606 347833 CONSTRAINT public predio predio_pkey postgres
+4260; 2606 347290 CONSTRAINT public scat scat_pkey postgres
+4263; 2606 347438 CONSTRAINT public valref valref_pkey postgres
+4266; 2606 347622 CONSTRAINT public vintbod vintbod_pkey postgres
+4269; 2606 347637 CONSTRAINT public vintcom vintcom_pkey postgres
+4272; 2606 347682 CONSTRAINT public vintdep vintdep_pkey postgres
+4275; 2606 347693 CONSTRAINT public vintdot vintdot_pkey postgres
+4278; 2606 347704 CONSTRAINT public vintind vintind_pkey postgres
+4281; 2606 347715 CONSTRAINT public vintres vintres_pkey postgres
+4228; 1259 342076 INDEX public avcatbod_geom_idx postgres
+4231; 1259 342142 INDEX public avcatcom_geom_idx postgres
+4234; 1259 342161 INDEX public avcatdep_geom_idx postgres
+4237; 1259 342179 INDEX public avcatdot_geom_idx postgres
+4240; 1259 342192 INDEX public avcatind_geom_idx postgres
+4243; 1259 342331 INDEX public avcatres_geom_idx postgres
+4246; 1259 346122 INDEX public cons_geom_idx postgres
+4249; 1259 347046 INDEX public lote_geom_idx postgres
+4252; 1259 347265 INDEX public manz_geom_idx postgres
+4255; 1259 347279 INDEX public pdom_geom_idx postgres
+4258; 1259 347425 INDEX public scat_geom_idx postgres
+4261; 1259 347610 INDEX public valref_geom_idx postgres
+4264; 1259 347626 INDEX public vintbod_geom_idx postgres
+4267; 1259 347670 INDEX public vintcom_geom_idx postgres
+4270; 1259 347683 INDEX public vintdep_geom_idx postgres
+4273; 1259 347694 INDEX public vintdot_geom_idx postgres
+4276; 1259 347705 INDEX public vintind_geom_idx postgres
+4279; 1259 347793 INDEX public vintres_geom_idx postgres

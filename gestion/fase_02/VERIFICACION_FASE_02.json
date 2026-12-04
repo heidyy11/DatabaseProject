@@ -1,0 +1,659 @@
+{
+  "fecha_sesion": "2026-11-29",
+  "ejecucion_utc": "2026-11-30T02:31:11.382114+00:00",
+  "alcance": "Verificación de artefactos de diseño y DF declaradas, sin conexión SQL ni datos académicos generados.",
+  "limite_formal": "Cierres y BCNF se calculan sobre DF declaradas; no prueban ausencia de reglas de dominio omitidas ni validación física.",
+  "estadisticas": {
+    "tablas": 10,
+    "atributos": 56,
+    "relaciones": 15,
+    "claves_candidatas": 20
+  },
+  "controles": {
+    "claves_candidatas_minimas_cierres_y_3fn": true,
+    "seis_descomposiciones_sin_perdida": true,
+    "claves_ejemplos_minimas": true,
+    "dependencia_parcial_R1_identificada": true,
+    "dependencia_transitiva_huella_identificada": true,
+    "diez_tablas_56_atributos_15_relaciones": true,
+    "seis_tablas_minimas": true,
+    "atributos_unicos_por_tabla": true,
+    "claves_not_null_y_existentes": true,
+    "fk_tipos_claves_y_nulabilidad_coherentes": true,
+    "cardinalidades_revisadas": true,
+    "fuentes_separadas_segun_naturaleza": true,
+    "sin_vinculo_predio_a_inmueble_real": true,
+    "cuatro_geometrias_oficiales_4326": true,
+    "avaluo_unico_por_predio_ano": true,
+    "sin_propietarios_o_datos_personales": true,
+    "df_codigo_lote_respaldada_en_evidencia": true,
+    "diccionario_modelo_y_mermaid_cubren_todo": true,
+    "56_filas_del_diccionario": true,
+    "svg_valido_y_conectores_completos": true,
+    "png_generado_desde_svg": true,
+    "96_requisitos_sin_renumeracion": true,
+    "fase_03_sin_implementacion": true,
+    "enlaces_locales_existentes": true,
+    "utf8_sin_caracteres_reemplazo": true
+  },
+  "claves_y_cierres_por_tabla": [
+    {
+      "tabla": "predial.fuente_informacion",
+      "atributos": 12,
+      "claves_declaradas": [
+        [
+          "fuente_id"
+        ],
+        [
+          "codigo"
+        ]
+      ],
+      "claves_calculadas": [
+        [
+          "codigo"
+        ],
+        [
+          "fuente_id"
+        ]
+      ],
+      "cierres": [
+        {
+          "clave": [
+            "fuente_id"
+          ],
+          "cierre": [
+            "codigo",
+            "condiciones_uso",
+            "entidad_responsable",
+            "fecha_consulta",
+            "fecha_datos",
+            "fuente_id",
+            "licencia_codigo",
+            "metodo_obtencion",
+            "naturaleza",
+            "nombre",
+            "url",
+            "version_datos"
+          ]
+        },
+        {
+          "clave": [
+            "codigo"
+          ],
+          "cierre": [
+            "codigo",
+            "condiciones_uso",
+            "entidad_responsable",
+            "fecha_consulta",
+            "fecha_datos",
+            "fuente_id",
+            "licencia_codigo",
+            "metodo_obtencion",
+            "naturaleza",
+            "nombre",
+            "url",
+            "version_datos"
+          ]
+        }
+      ],
+      "minimalidad_y_completitud": true,
+      "violaciones_bcnf_bajo_df_declaradas": []
+    },
+    {
+      "tabla": "predial.barrio",
+      "atributos": 5,
+      "claves_declaradas": [
+        [
+          "barrio_id"
+        ],
+        [
+          "codigo_sector"
+        ]
+      ],
+      "claves_calculadas": [
+        [
+          "barrio_id"
+        ],
+        [
+          "codigo_sector"
+        ]
+      ],
+      "cierres": [
+        {
+          "clave": [
+            "barrio_id"
+          ],
+          "cierre": [
+            "barrio_id",
+            "codigo_sector",
+            "fuente_id",
+            "geom",
+            "nombre"
+          ]
+        },
+        {
+          "clave": [
+            "codigo_sector"
+          ],
+          "cierre": [
+            "barrio_id",
+            "codigo_sector",
+            "fuente_id",
+            "geom",
+            "nombre"
+          ]
+        }
+      ],
+      "minimalidad_y_completitud": true,
+      "violaciones_bcnf_bajo_df_declaradas": []
+    },
+    {
+      "tabla": "predial.manzana",
+      "atributos": 5,
+      "claves_declaradas": [
+        [
+          "manzana_id"
+        ],
+        [
+          "codigo_manzana"
+        ]
+      ],
+      "claves_calculadas": [
+        [
+          "codigo_manzana"
+        ],
+        [
+          "manzana_id"
+        ]
+      ],
+      "cierres": [
+        {
+          "clave": [
+            "manzana_id"
+          ],
+          "cierre": [
+            "barrio_id",
+            "codigo_manzana",
+            "fuente_id",
+            "geom",
+            "manzana_id"
+          ]
+        },
+        {
+          "clave": [
+            "codigo_manzana"
+          ],
+          "cierre": [
+            "barrio_id",
+            "codigo_manzana",
+            "fuente_id",
+            "geom",
+            "manzana_id"
+          ]
+        }
+      ],
+      "minimalidad_y_completitud": true,
+      "violaciones_bcnf_bajo_df_declaradas": []
+    },
+    {
+      "tabla": "cartografia.lote",
+      "atributos": 5,
+      "claves_declaradas": [
+        [
+          "lote_id"
+        ],
+        [
+          "codigo_lote"
+        ]
+      ],
+      "claves_calculadas": [
+        [
+          "codigo_lote"
+        ],
+        [
+          "lote_id"
+        ]
+      ],
+      "cierres": [
+        {
+          "clave": [
+            "lote_id"
+          ],
+          "cierre": [
+            "codigo_lote",
+            "fuente_id",
+            "geom",
+            "lote_id",
+            "manzana_id"
+          ]
+        },
+        {
+          "clave": [
+            "codigo_lote"
+          ],
+          "cierre": [
+            "codigo_lote",
+            "fuente_id",
+            "geom",
+            "lote_id",
+            "manzana_id"
+          ]
+        }
+      ],
+      "minimalidad_y_completitud": true,
+      "violaciones_bcnf_bajo_df_declaradas": []
+    },
+    {
+      "tabla": "cartografia.construccion_cartografica",
+      "atributos": 2,
+      "claves_declaradas": [
+        [
+          "codigo_construccion_origen"
+        ]
+      ],
+      "claves_calculadas": [
+        [
+          "codigo_construccion_origen"
+        ]
+      ],
+      "cierres": [
+        {
+          "clave": [
+            "codigo_construccion_origen"
+          ],
+          "cierre": [
+            "codigo_construccion_origen",
+            "lote_id"
+          ]
+        }
+      ],
+      "minimalidad_y_completitud": true,
+      "violaciones_bcnf_bajo_df_declaradas": []
+    },
+    {
+      "tabla": "cartografia.huella_construccion",
+      "atributos": 7,
+      "claves_declaradas": [
+        [
+          "huella_id"
+        ],
+        [
+          "fuente_id",
+          "objectid_origen"
+        ]
+      ],
+      "claves_calculadas": [
+        [
+          "huella_id"
+        ],
+        [
+          "fuente_id",
+          "objectid_origen"
+        ]
+      ],
+      "cierres": [
+        {
+          "clave": [
+            "huella_id"
+          ],
+          "cierre": [
+            "altura_origen",
+            "codigo_construccion_origen",
+            "fuente_id",
+            "geom",
+            "huella_id",
+            "objectid_origen",
+            "pisos_origen"
+          ]
+        },
+        {
+          "clave": [
+            "fuente_id",
+            "objectid_origen"
+          ],
+          "cierre": [
+            "altura_origen",
+            "codigo_construccion_origen",
+            "fuente_id",
+            "geom",
+            "huella_id",
+            "objectid_origen",
+            "pisos_origen"
+          ]
+        }
+      ],
+      "minimalidad_y_completitud": true,
+      "violaciones_bcnf_bajo_df_declaradas": []
+    },
+    {
+      "tabla": "predial.uso",
+      "atributos": 3,
+      "claves_declaradas": [
+        [
+          "uso_id"
+        ],
+        [
+          "codigo"
+        ],
+        [
+          "nombre"
+        ]
+      ],
+      "claves_calculadas": [
+        [
+          "codigo"
+        ],
+        [
+          "nombre"
+        ],
+        [
+          "uso_id"
+        ]
+      ],
+      "cierres": [
+        {
+          "clave": [
+            "uso_id"
+          ],
+          "cierre": [
+            "codigo",
+            "nombre",
+            "uso_id"
+          ]
+        },
+        {
+          "clave": [
+            "codigo"
+          ],
+          "cierre": [
+            "codigo",
+            "nombre",
+            "uso_id"
+          ]
+        },
+        {
+          "clave": [
+            "nombre"
+          ],
+          "cierre": [
+            "codigo",
+            "nombre",
+            "uso_id"
+          ]
+        }
+      ],
+      "minimalidad_y_completitud": true,
+      "violaciones_bcnf_bajo_df_declaradas": []
+    },
+    {
+      "tabla": "predial.predio",
+      "atributos": 6,
+      "claves_declaradas": [
+        [
+          "predio_id"
+        ],
+        [
+          "codigo_predio"
+        ]
+      ],
+      "claves_calculadas": [
+        [
+          "codigo_predio"
+        ],
+        [
+          "predio_id"
+        ]
+      ],
+      "cierres": [
+        {
+          "clave": [
+            "predio_id"
+          ],
+          "cierre": [
+            "area_terreno_m2",
+            "codigo_predio",
+            "direccion",
+            "fuente_id",
+            "manzana_id",
+            "predio_id"
+          ]
+        },
+        {
+          "clave": [
+            "codigo_predio"
+          ],
+          "cierre": [
+            "area_terreno_m2",
+            "codigo_predio",
+            "direccion",
+            "fuente_id",
+            "manzana_id",
+            "predio_id"
+          ]
+        }
+      ],
+      "minimalidad_y_completitud": true,
+      "violaciones_bcnf_bajo_df_declaradas": []
+    },
+    {
+      "tabla": "predial.construccion",
+      "atributos": 6,
+      "claves_declaradas": [
+        [
+          "construccion_id"
+        ],
+        [
+          "codigo_construccion"
+        ]
+      ],
+      "claves_calculadas": [
+        [
+          "codigo_construccion"
+        ],
+        [
+          "construccion_id"
+        ]
+      ],
+      "cierres": [
+        {
+          "clave": [
+            "construccion_id"
+          ],
+          "cierre": [
+            "area_construida_m2",
+            "codigo_construccion",
+            "construccion_id",
+            "fuente_id",
+            "predio_id",
+            "uso_id"
+          ]
+        },
+        {
+          "clave": [
+            "codigo_construccion"
+          ],
+          "cierre": [
+            "area_construida_m2",
+            "codigo_construccion",
+            "construccion_id",
+            "fuente_id",
+            "predio_id",
+            "uso_id"
+          ]
+        }
+      ],
+      "minimalidad_y_completitud": true,
+      "violaciones_bcnf_bajo_df_declaradas": []
+    },
+    {
+      "tabla": "predial.avaluo_predial",
+      "atributos": 5,
+      "claves_declaradas": [
+        [
+          "avaluo_id"
+        ],
+        [
+          "predio_id",
+          "vigencia"
+        ]
+      ],
+      "claves_calculadas": [
+        [
+          "avaluo_id"
+        ],
+        [
+          "predio_id",
+          "vigencia"
+        ]
+      ],
+      "cierres": [
+        {
+          "clave": [
+            "avaluo_id"
+          ],
+          "cierre": [
+            "avaluo_id",
+            "fuente_id",
+            "predio_id",
+            "valor_cop",
+            "vigencia"
+          ]
+        },
+        {
+          "clave": [
+            "predio_id",
+            "vigencia"
+          ],
+          "cierre": [
+            "avaluo_id",
+            "fuente_id",
+            "predio_id",
+            "valor_cop",
+            "vigencia"
+          ]
+        }
+      ],
+      "minimalidad_y_completitud": true,
+      "violaciones_bcnf_bajo_df_declaradas": []
+    }
+  ],
+  "descomposiciones": [
+    {
+      "caso": "R1 a predio/avaluo 2FN",
+      "interseccion": [
+        "P"
+      ],
+      "cierre_interseccion": [
+        "A",
+        "B",
+        "D",
+        "DFp",
+        "Fp",
+        "M",
+        "Nb",
+        "P"
+      ],
+      "cubre_original": true,
+      "interseccion_determina_un_componente": true
+    },
+    {
+      "caso": "Extraer fuente de predio",
+      "interseccion": [
+        "Fp"
+      ],
+      "cierre_interseccion": [
+        "DFp",
+        "Fp"
+      ],
+      "cubre_original": true,
+      "interseccion_determina_un_componente": true
+    },
+    {
+      "caso": "Extraer barrio",
+      "interseccion": [
+        "B"
+      ],
+      "cierre_interseccion": [
+        "B",
+        "Nb"
+      ],
+      "cubre_original": true,
+      "interseccion_determina_un_componente": true
+    },
+    {
+      "caso": "Extraer vínculo manzana-barrio",
+      "interseccion": [
+        "M"
+      ],
+      "cierre_interseccion": [
+        "B",
+        "M",
+        "Nb"
+      ],
+      "cubre_original": true,
+      "interseccion_determina_un_componente": true
+    },
+    {
+      "caso": "Extraer fuente de avaluo",
+      "interseccion": [
+        "Fv"
+      ],
+      "cierre_interseccion": [
+        "DFv",
+        "Fv"
+      ],
+      "cubre_original": true,
+      "interseccion_determina_un_componente": true
+    },
+    {
+      "caso": "Código/lote y filas geométricas",
+      "interseccion": [
+        "C"
+      ],
+      "cierre_interseccion": [
+        "C",
+        "L"
+      ],
+      "cubre_original": true,
+      "interseccion_determina_un_componente": true
+    }
+  ],
+  "ejemplos_didacticos": {
+    "R1_clave": [
+      "P",
+      "V"
+    ],
+    "H0_clave": [
+      "F",
+      "O"
+    ],
+    "datos_sinteticos_generados": false
+  },
+  "revisión_visual": {
+    "archivo": "diagramas/modelo_er.png",
+    "resultado": "Inspeccionado por el agente: entidades/atributos/conectores legibles, sin recorte; fuente SVG, no captura de pgAdmin."
+  },
+  "errores_fk": [],
+  "enlaces_rotos": [],
+  "todos_los_controles_satisfactorios": true,
+  "sha256_artefactos": {
+    "README.md": "a84aa4de0a49ba628acebb48074d3b8a50de37c21b3eb3630734091b3fdb585d",
+    "PLAN_TRABAJO.md": "da9a7b3a2f9dc9ead46b8c74fa70c44b124d64f2e15ee24e13e1658df29b27fd",
+    "ESTADO_PROYECTO.md": "056bac1fdf8ab4f82ce8b9bdb508c8b54e22335a197940994df397c132d47beb",
+    "MATRIZ_TRAZABILIDAD.md": "b091bad18577af2422038fa0b45bcce15bab291685d10edeadc3ccae1b5f8081",
+    "REGISTRO_DECISIONES.md": "dc6539cc51beae5bc9fefa74919a1c61970098f5917c3b773ca395c7c87c2b53",
+    "documentacion/COBERTURA_CONSULTAS_FORMULARIOS.md": "9bc911b9a8aff6825a83b56173b55307c5c80888814c50533a0932a3d0452b90",
+    "documentacion/DICCIONARIO_DATOS.md": "137693f22921a7aecc25cda12b5a3b342322cda5d1870dd68535316f8547dd0c",
+    "documentacion/ESPECIFICACION_FASE_03.md": "487633c6c82475cb9b94cda1b9cc7ae5f0a4de3fc31e6d0431991026dfbc50f6",
+    "documentacion/MODELO_CONCEPTUAL.md": "ba40f9a2b40b4ad7f75fdfc37bb830d784ea8a7eee020bdbf138ce898c1f8719",
+    "documentacion/MODELO_RELACIONAL.md": "091ed532a14aa3d3eb4a92c340497cb3f0159362f58d84bcbe64377fa6a46c65",
+    "documentacion/NORMALIZACION.md": "f56f62c4e9a92e15dafe845efb6e1a24f0bf8d4a0d5a82616055cb43abca3a1a",
+    "documentacion/REGLAS_NEGOCIO.md": "690d3882e9e044ff19f68c70f1ec42676b22cebe134db9d10171488c770821e3",
+    "diagramas/README.md": "a2692f11a580ffa8051cf343ceea6881849a1a928031f25a8036dc4640cd1aac",
+    "gestion/fase_02/CIERRE_FASE_02.md": "4221ad9c54e4dd1de40e869b0b51940d1c90f6b765163a701373e2d940ee869f",
+    "documentacion/modelo_datos.json": "5412b9459030f39d2735fb0fcc7a65f858549bb5721c1fb11e5725a19af59978",
+    "diagramas/modelo_er.svg": "ea90e6b5dbbf2132f20ca7d0cfa77740fea789d423f5950e24421656d62a26c9",
+    "diagramas/modelo_er.png": "44f77963687ad56ac1b284ec3b95071b22d8d3a07ddeca2bc2c5924a6ab927b8",
+    "diagramas/modelo_er.mmd": "4373566cbffce076b15c5c18d95e257116b14d461ecc43242db4bf11d3270b76"
+  }
+}

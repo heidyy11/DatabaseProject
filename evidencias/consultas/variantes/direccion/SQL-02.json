@@ -1,0 +1,82 @@
+{
+  "id": "SQL-02",
+  "fecha_utc": "2026-12-01T13:11:35.033491+00:00",
+  "naturaleza": "Consultas sobre muestra académica sintética; contexto territorial oficial",
+  "parametros": {
+    "codigo_sector": "008103",
+    "criterio": "direccion",
+    "termino": "m001"
+  },
+  "archivo_sql": "consultas/02_buscar_predio.sql",
+  "sql_sha256": "dda498db42e7513a61a228391ddfa5c47da4b854c57f7bdbcc023beeb63582cc",
+  "equivalencia_literal_parametrizada": null,
+  "cantidad_filas": 5,
+  "columnas": [
+    "predio_id",
+    "codigo_predio",
+    "direccion",
+    "area_terreno_m2",
+    "codigo_manzana",
+    "codigo_sector",
+    "barrio",
+    "codigo_fuente",
+    "naturaleza"
+  ],
+  "filas": [
+    {
+      "predio_id": 1,
+      "codigo_predio": "ACAD-P-0001",
+      "direccion": "DIRECCIÓN ACADÉMICA M001-P01 (FICTICIA)",
+      "area_terreno_m2": "301.79",
+      "codigo_manzana": "008103001",
+      "codigo_sector": "008103",
+      "barrio": "LA MERCED",
+      "codigo_fuente": "ACAD_GENERADOR_V1_8103",
+      "naturaleza": "SINTETICA"
+    },
+    {
+      "predio_id": 2,
+      "codigo_predio": "ACAD-P-0002",
+      "direccion": "DIRECCIÓN ACADÉMICA M001-P02 (FICTICIA)",
+      "area_terreno_m2": "322.17",
+      "codigo_manzana": "008103001",
+      "codigo_sector": "008103",
+      "barrio": "LA MERCED",
+      "codigo_fuente": "ACAD_GENERADOR_V1_8103",
+      "naturaleza": "SINTETICA"
+    },
+    {
+      "predio_id": 3,
+      "codigo_predio": "ACAD-P-0003",
+      "direccion": "DIRECCIÓN ACADÉMICA M001-P03 (FICTICIA)",
+      "area_terreno_m2": "280.57",
+      "codigo_manzana": "008103001",
+      "codigo_sector": "008103",
+      "barrio": "LA MERCED",
+      "codigo_fuente": "ACAD_GENERADOR_V1_8103",
+      "naturaleza": "SINTETICA"
+    },
+    {
+      "predio_id": 4,
+      "codigo_predio": "ACAD-P-0004",
+      "direccion": "DIRECCIÓN ACADÉMICA M001-P04 (FICTICIA)",
+      "area_terreno_m2": "278.75",
+      "codigo_manzana": "008103001",
+      "codigo_sector": "008103",
+      "barrio": "LA MERCED",
+      "codigo_fuente": "ACAD_GENERADOR_V1_8103",
+      "naturaleza": "SINTETICA"
+    },
+    {
+      "predio_id": 5,
+      "codigo_predio": "ACAD-P-0005",
+      "direccion": "DIRECCIÓN ACADÉMICA M001-P05 (FICTICIA)",
+      "area_terreno_m2": "239.19",
+      "codigo_manzana": "008103001",
+      "codigo_sector": "008103",
+      "barrio": "LA MERCED",
+      "codigo_fuente": "ACAD_GENERADOR_V1_8103",
+      "naturaleza": "SINTETICA"
+    }
+  ]
+}

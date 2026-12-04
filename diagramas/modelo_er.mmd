@@ -1,0 +1,92 @@
+erDiagram
+    predial_fuente_informacion {
+        bigint fuente_id PK
+        varchar codigo UK
+        varchar nombre
+        varchar entidad_responsable
+        text url
+        date fecha_consulta
+        date fecha_datos
+        varchar version_datos
+        varchar naturaleza
+        varchar licencia_codigo
+        text condiciones_uso
+        text metodo_obtencion
+    }
+    predial_barrio {
+        bigint barrio_id PK
+        varchar codigo_sector UK
+        varchar nombre
+        geometry geom
+        bigint fuente_id FK
+    }
+    predial_manzana {
+        bigint manzana_id PK
+        bigint barrio_id FK
+        varchar codigo_manzana UK
+        geometry geom
+        bigint fuente_id FK
+    }
+    cartografia_lote {
+        bigint lote_id PK
+        bigint manzana_id FK
+        varchar codigo_lote UK
+        geometry geom
+        bigint fuente_id FK
+    }
+    cartografia_construccion_cartografica {
+        varchar codigo_construccion_origen PK
+        bigint lote_id FK
+    }
+    cartografia_huella_construccion {
+        bigint huella_id PK
+        varchar codigo_construccion_origen FK
+        bigint fuente_id FK,UK
+        bigint objectid_origen UK
+        smallint pisos_origen
+        double_precision altura_origen
+        geometry geom
+    }
+    predial_uso {
+        smallint uso_id PK
+        varchar codigo UK
+        varchar nombre UK
+    }
+    predial_predio {
+        bigint predio_id PK
+        varchar codigo_predio UK
+        varchar direccion
+        bigint manzana_id FK
+        numeric area_terreno_m2
+        bigint fuente_id FK
+    }
+    predial_construccion {
+        bigint construccion_id PK
+        varchar codigo_construccion UK
+        bigint predio_id FK
+        smallint uso_id FK
+        numeric area_construida_m2
+        bigint fuente_id FK
+    }
+    predial_avaluo_predial {
+        bigint avaluo_id PK
+        bigint predio_id FK,UK
+        smallint vigencia UK
+        numeric valor_cop
+        bigint fuente_id FK
+    }
+    predial_barrio ||--o{ predial_manzana : contiene
+    predial_manzana ||--o{ cartografia_lote : agrupa_lotes
+    cartografia_lote ||--o{ cartografia_construccion_cartografica : referencia_codigos
+    cartografia_construccion_cartografica ||--o{ cartografia_huella_construccion : agrupa_huellas
+    predial_manzana ||--o{ predial_predio : contexto_territorial
+    predial_predio ||--o{ predial_construccion : tiene_construcciones
+    predial_predio ||--o{ predial_avaluo_predial : tiene_avaluos_anuales
+    predial_uso ||--o{ predial_construccion : clasifica
+    predial_fuente_informacion ||--o{ predial_barrio : documenta_barrio
+    predial_fuente_informacion ||--o{ predial_manzana : documenta_manzana
+    predial_fuente_informacion ||--o{ cartografia_lote : documenta_lote
+    predial_fuente_informacion ||--o{ cartografia_huella_construccion : documenta_huella
+    predial_fuente_informacion ||--o{ predial_predio : genera_predio_academico
+    predial_fuente_informacion ||--o{ predial_construccion : genera_construccion_academica
+    predial_fuente_informacion ||--o{ predial_avaluo_predial : genera_avaluo_academico

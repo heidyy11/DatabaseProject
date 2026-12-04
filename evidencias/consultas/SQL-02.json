@@ -1,0 +1,38 @@
+{
+  "id": "SQL-02",
+  "fecha_utc": "2026-12-01T13:08:26.336245+00:00",
+  "naturaleza": "Consultas sobre muestra académica sintética; contexto territorial oficial",
+  "parametros": {
+    "codigo_sector": "008103",
+    "criterio": "codigo",
+    "termino": "ACAD-P-0001"
+  },
+  "archivo_sql": "consultas/02_buscar_predio.sql",
+  "sql_sha256": "dda498db42e7513a61a228391ddfa5c47da4b854c57f7bdbcc023beeb63582cc",
+  "equivalencia_literal_parametrizada": true,
+  "cantidad_filas": 1,
+  "columnas": [
+    "predio_id",
+    "codigo_predio",
+    "direccion",
+    "area_terreno_m2",
+    "codigo_manzana",
+    "codigo_sector",
+    "barrio",
+    "codigo_fuente",
+    "naturaleza"
+  ],
+  "filas": [
+    {
+      "predio_id": 1,
+      "codigo_predio": "ACAD-P-0001",
+      "direccion": "DIRECCIÓN ACADÉMICA M001-P01 (FICTICIA)",
+      "area_terreno_m2": "301.79",
+      "codigo_manzana": "008103001",
+      "codigo_sector": "008103",
+      "barrio": "LA MERCED",
+      "codigo_fuente": "ACAD_GENERADOR_V1_8103",
+      "naturaleza": "SINTETICA"
+    }
+  ]
+}

@@ -1,0 +1,1436 @@
+--
+-- PostgreSQL database dump
+--
+
+\restrict onwxnkEhne1Mju6dSf5HSRfXFJACrkPXBGfrmMXje9IpWNpVRLfkFdKOCtGGyAB
+
+-- Dumped from database version 15.7
+-- Dumped by pg_dump version 16.3
+
+SET statement_timeout = 0;
+SET lock_timeout = 0;
+SET idle_in_transaction_session_timeout = 0;
+SET transaction_timeout = 0;
+SET client_encoding = 'UTF8';
+SET standard_conforming_strings = on;
+SELECT pg_catalog.set_config('search_path', '', false);
+SET check_function_bodies = false;
+SET xmloption = content;
+SET client_min_messages = warning;
+SET row_security = off;
+
+--
+-- Name: adminpack; Type: EXTENSION; Schema: -; Owner: -
+--
+
+CREATE EXTENSION IF NOT EXISTS adminpack WITH SCHEMA pg_catalog;
+
+
+--
+-- Name: EXTENSION adminpack; Type: COMMENT; Schema: -; Owner: 
+--
+
+COMMENT ON EXTENSION adminpack IS 'administrative functions for PostgreSQL';
+
+
+--
+-- Name: postgis; Type: EXTENSION; Schema: -; Owner: -
+--
+
+CREATE EXTENSION IF NOT EXISTS postgis WITH SCHEMA public;
+
+
+--
+-- Name: EXTENSION postgis; Type: COMMENT; Schema: -; Owner: 
+--
+
+COMMENT ON EXTENSION postgis IS 'PostGIS geometry and geography spatial types and functions';
+
+
+SET default_tablespace = '';
+
+SET default_table_access_method = heap;
+
+--
+-- Name: avcatbod; Type: TABLE; Schema: public; Owner: postgres
+--
+
+CREATE TABLE public.avcatbod (
+    gid integer NOT NULL,
+    mancodigo character varying(9),
+    avaluo numeric,
+    vigencia date,
+    shape_leng numeric,
+    shape_area numeric,
+    geom public.geometry(MultiPolygon,102233)
+);
+
+
+ALTER TABLE public.avcatbod OWNER TO postgres;
+
+--
+-- Name: avcatbod_gid_seq; Type: SEQUENCE; Schema: public; Owner: postgres
+--
+
+CREATE SEQUENCE public.avcatbod_gid_seq
+    AS integer
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1;
+
+
+ALTER SEQUENCE public.avcatbod_gid_seq OWNER TO postgres;
+
+--
+-- Name: avcatbod_gid_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
+--
+
+ALTER SEQUENCE public.avcatbod_gid_seq OWNED BY public.avcatbod.gid;
+
+
+--
+-- Name: avcatcom; Type: TABLE; Schema: public; Owner: postgres
+--
+
+CREATE TABLE public.avcatcom (
+    gid integer NOT NULL,
+    mancodigo character varying(9),
+    avaluo numeric,
+    vigencia date,
+    shape_leng numeric,
+    shape_area numeric,
+    geom public.geometry(MultiPolygon,102233)
+);
+
+
+ALTER TABLE public.avcatcom OWNER TO postgres;
+
+--
+-- Name: avcatcom_gid_seq; Type: SEQUENCE; Schema: public; Owner: postgres
+--
+
+CREATE SEQUENCE public.avcatcom_gid_seq
+    AS integer
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1;
+
+
+ALTER SEQUENCE public.avcatcom_gid_seq OWNER TO postgres;
+
+--
+-- Name: avcatcom_gid_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
+--
+
+ALTER SEQUENCE public.avcatcom_gid_seq OWNED BY public.avcatcom.gid;
+
+
+--
+-- Name: avcatdep; Type: TABLE; Schema: public; Owner: postgres
+--
+
+CREATE TABLE public.avcatdep (
+    gid integer NOT NULL,
+    mancodigo character varying(9),
+    avaluo numeric,
+    vigencia date,
+    shape_leng numeric,
+    shape_area numeric,
+    geom public.geometry(MultiPolygon,102233)
+);
+
+
+ALTER TABLE public.avcatdep OWNER TO postgres;
+
+--
+-- Name: avcatdep_gid_seq; Type: SEQUENCE; Schema: public; Owner: postgres
+--
+
+CREATE SEQUENCE public.avcatdep_gid_seq
+    AS integer
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1;
+
+
+ALTER SEQUENCE public.avcatdep_gid_seq OWNER TO postgres;
+
+--
+-- Name: avcatdep_gid_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
+--
+
+ALTER SEQUENCE public.avcatdep_gid_seq OWNED BY public.avcatdep.gid;
+
+
+--
+-- Name: avcatdot; Type: TABLE; Schema: public; Owner: postgres
+--
+
+CREATE TABLE public.avcatdot (
+    gid integer NOT NULL,
+    mancodigo character varying(9),
+    avaluo numeric,
+    vigencia date,
+    shape_leng numeric,
+    shape_area numeric,
+    geom public.geometry(MultiPolygon,102233)
+);
+
+
+ALTER TABLE public.avcatdot OWNER TO postgres;
+
+--
+-- Name: avcatdot_gid_seq; Type: SEQUENCE; Schema: public; Owner: postgres
+--
+
+CREATE SEQUENCE public.avcatdot_gid_seq
+    AS integer
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1;
+
+
+ALTER SEQUENCE public.avcatdot_gid_seq OWNER TO postgres;
+
+--
+-- Name: avcatdot_gid_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
+--
+
+ALTER SEQUENCE public.avcatdot_gid_seq OWNED BY public.avcatdot.gid;
+
+
+--
+-- Name: avcatind; Type: TABLE; Schema: public; Owner: postgres
+--
+
+CREATE TABLE public.avcatind (
+    gid integer NOT NULL,
+    mancodigo character varying(9),
+    avaluo numeric,
+    vigencia date,
+    shape_leng numeric,
+    shape_area numeric,
+    geom public.geometry(MultiPolygon,102233)
+);
+
+
+ALTER TABLE public.avcatind OWNER TO postgres;
+
+--
+-- Name: avcatind_gid_seq; Type: SEQUENCE; Schema: public; Owner: postgres
+--
+
+CREATE SEQUENCE public.avcatind_gid_seq
+    AS integer
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1;
+
+
+ALTER SEQUENCE public.avcatind_gid_seq OWNER TO postgres;
+
+--
+-- Name: avcatind_gid_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
+--
+
+ALTER SEQUENCE public.avcatind_gid_seq OWNED BY public.avcatind.gid;
+
+
+--
+-- Name: avcatres; Type: TABLE; Schema: public; Owner: postgres
+--
+
+CREATE TABLE public.avcatres (
+    gid integer NOT NULL,
+    mancodigo character varying(9),
+    avaluo numeric,
+    vigencia date,
+    shape_leng numeric,
+    shape_area numeric,
+    geom public.geometry(MultiPolygon,102233)
+);
+
+
+ALTER TABLE public.avcatres OWNER TO postgres;
+
+--
+-- Name: avcatres_gid_seq; Type: SEQUENCE; Schema: public; Owner: postgres
+--
+
+CREATE SEQUENCE public.avcatres_gid_seq
+    AS integer
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1;
+
+
+ALTER SEQUENCE public.avcatres_gid_seq OWNER TO postgres;
+
+--
+-- Name: avcatres_gid_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
+--
+
+ALTER SEQUENCE public.avcatres_gid_seq OWNED BY public.avcatres.gid;
+
+
+--
+-- Name: calificacion; Type: TABLE; Schema: public; Owner: postgres
+--
+
+CREATE TABLE public.calificacion (
+    gid integer NOT NULL,
+    prechip character varying(11),
+    precmanz character varying(2),
+    preclote character varying(2),
+    preccons character varying(3),
+    precresto character varying(5),
+    preuso character varying(3),
+    preusoph character varying(1),
+    preusonph character varying(1),
+    preuvivien character varying(1),
+    preucalif character varying(1),
+    preareauso numeric,
+    prefcalif character varying(12),
+    prevetustz double precision,
+    prepuntaje double precision,
+    prepiso double precision,
+    preearmaz character varying(3),
+    preemuros character varying(3),
+    preecubier character varying(3),
+    preecons character varying(3),
+    preafachad character varying(3),
+    preacubier character varying(3),
+    preapisos character varying(3),
+    preacons character varying(3),
+    prebtamano character varying(3),
+    prebenchap character varying(3),
+    prebmobili character varying(3),
+    prebcons character varying(3),
+    prectamano character varying(3),
+    precenchap character varying(3),
+    precmobili character varying(3),
+    precconse character varying(3),
+    precicerch character varying(3),
+    precialtce character varying(3),
+    preclacons character varying(1)
+);
+
+
+ALTER TABLE public.calificacion OWNER TO postgres;
+
+--
+-- Name: calificacion_gid_seq; Type: SEQUENCE; Schema: public; Owner: postgres
+--
+
+CREATE SEQUENCE public.calificacion_gid_seq
+    AS integer
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1;
+
+
+ALTER SEQUENCE public.calificacion_gid_seq OWNER TO postgres;
+
+--
+-- Name: calificacion_gid_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
+--
+
+ALTER SEQUENCE public.calificacion_gid_seq OWNED BY public.calificacion.gid;
+
+
+--
+-- Name: caratula; Type: TABLE; Schema: public; Owner: postgres
+--
+
+CREATE TABLE public.caratula (
+    gid integer NOT NULL,
+    tipoph integer,
+    nomedif character varying(250),
+    numunid integer,
+    aprivcons numeric,
+    acomcons numeric,
+    aprivlote numeric,
+    acomlote numeric,
+    barmanpre character varying(12)
+);
+
+
+ALTER TABLE public.caratula OWNER TO postgres;
+
+--
+-- Name: caratula_gid_seq; Type: SEQUENCE; Schema: public; Owner: postgres
+--
+
+CREATE SEQUENCE public.caratula_gid_seq
+    AS integer
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1;
+
+
+ALTER SEQUENCE public.caratula_gid_seq OWNER TO postgres;
+
+--
+-- Name: caratula_gid_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
+--
+
+ALTER SEQUENCE public.caratula_gid_seq OWNED BY public.caratula.gid;
+
+
+--
+-- Name: cons; Type: TABLE; Schema: public; Owner: postgres
+--
+
+CREATE TABLE public.cons (
+    gid integer NOT NULL,
+    concodigo character varying(25),
+    connpisos integer,
+    convoladiz integer,
+    conaltura numeric,
+    conelevaci integer,
+    contsemis integer,
+    connsotano integer,
+    conmejora integer,
+    concodlote character varying(12),
+    shape_leng numeric,
+    shape_area numeric,
+    geom public.geometry(MultiPolygon,102233)
+);
+
+
+ALTER TABLE public.cons OWNER TO postgres;
+
+--
+-- Name: cons_gid_seq; Type: SEQUENCE; Schema: public; Owner: postgres
+--
+
+CREATE SEQUENCE public.cons_gid_seq
+    AS integer
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1;
+
+
+ALTER SEQUENCE public.cons_gid_seq OWNER TO postgres;
+
+--
+-- Name: cons_gid_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
+--
+
+ALTER SEQUENCE public.cons_gid_seq OWNED BY public.cons.gid;
+
+
+--
+-- Name: direccionessecundarias; Type: TABLE; Schema: public; Owner: postgres
+--
+
+CREATE TABLE public.direccionessecundarias (
+    gid integer NOT NULL,
+    chip character varying(11),
+    tipodirec character varying(1),
+    direccion character varying(60),
+    codcunu character varying(50)
+);
+
+
+ALTER TABLE public.direccionessecundarias OWNER TO postgres;
+
+--
+-- Name: direccionessecundarias_gid_seq; Type: SEQUENCE; Schema: public; Owner: postgres
+--
+
+CREATE SEQUENCE public.direccionessecundarias_gid_seq
+    AS integer
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1;
+
+
+ALTER SEQUENCE public.direccionessecundarias_gid_seq OWNER TO postgres;
+
+--
+-- Name: direccionessecundarias_gid_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
+--
+
+ALTER SEQUENCE public.direccionessecundarias_gid_seq OWNED BY public.direccionessecundarias.gid;
+
+
+--
+-- Name: lote; Type: TABLE; Schema: public; Owner: postgres
+--
+
+CREATE TABLE public.lote (
+    gid integer NOT NULL,
+    lotcodigo character varying(12),
+    lotunidpre double precision,
+    lotdispers character varying(1),
+    lotcoddisp character varying(12),
+    lotdistrit integer,
+    lotclinder integer,
+    lottipo integer,
+    lotmtopogr integer,
+    lotmejora integer,
+    lotcodmzn character varying(9),
+    shape_leng numeric,
+    shape_area numeric,
+    geom public.geometry(MultiPolygon,102233)
+);
+
+
+ALTER TABLE public.lote OWNER TO postgres;
+
+--
+-- Name: lote_gid_seq; Type: SEQUENCE; Schema: public; Owner: postgres
+--
+
+CREATE SEQUENCE public.lote_gid_seq
+    AS integer
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1;
+
+
+ALTER SEQUENCE public.lote_gid_seq OWNER TO postgres;
+
+--
+-- Name: lote_gid_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
+--
+
+ALTER SEQUENCE public.lote_gid_seq OWNED BY public.lote.gid;
+
+
+--
+-- Name: manz; Type: TABLE; Schema: public; Owner: postgres
+--
+
+CREATE TABLE public.manz (
+    gid integer NOT NULL,
+    mancodigo character varying(9),
+    manseccat character varying(6),
+    mannumero character varying(2),
+    shape_leng numeric,
+    shape_area numeric,
+    geom public.geometry(MultiPolygon,102233)
+);
+
+
+ALTER TABLE public.manz OWNER TO postgres;
+
+--
+-- Name: manz_gid_seq; Type: SEQUENCE; Schema: public; Owner: postgres
+--
+
+CREATE SEQUENCE public.manz_gid_seq
+    AS integer
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1;
+
+
+ALTER SEQUENCE public.manz_gid_seq OWNER TO postgres;
+
+--
+-- Name: manz_gid_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
+--
+
+ALTER SEQUENCE public.manz_gid_seq OWNED BY public.manz.gid;
+
+
+--
+-- Name: pdom; Type: TABLE; Schema: public; Owner: postgres
+--
+
+CREATE TABLE public.pdom (
+    gid integer NOT NULL,
+    pdocodigo character varying(15),
+    pdotipo integer,
+    pdonvial character varying(50),
+    pdotexto character varying(15),
+    pdocinter character varying(15),
+    pdoangulo numeric,
+    pdocodlote character varying(12),
+    geom public.geometry(Point,102233)
+);
+
+
+ALTER TABLE public.pdom OWNER TO postgres;
+
+--
+-- Name: pdom_gid_seq; Type: SEQUENCE; Schema: public; Owner: postgres
+--
+
+CREATE SEQUENCE public.pdom_gid_seq
+    AS integer
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1;
+
+
+ALTER SEQUENCE public.pdom_gid_seq OWNER TO postgres;
+
+--
+-- Name: pdom_gid_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
+--
+
+ALTER SEQUENCE public.pdom_gid_seq OWNED BY public.pdom.gid;
+
+
+--
+-- Name: predio; Type: TABLE; Schema: public; Owner: postgres
+--
+
+CREATE TABLE public.predio (
+    gid integer NOT NULL,
+    prechip character varying(11),
+    prensector character varying(60),
+    precsector character varying(6),
+    precmanz character varying(2),
+    preclote character varying(2),
+    preccons character varying(3),
+    precresto character varying(5),
+    precedcata character varying(20),
+    prenupre character varying(30),
+    predirecc character varying(60),
+    precunu character varying(50),
+    pretprop double precision,
+    preclase character varying(1),
+    preaterre numeric,
+    preaconst numeric,
+    preczhf character varying(13),
+    predestino character varying(2),
+    preestrato double precision,
+    preconshis character varying(1),
+    prezpostal character varying(10),
+    prefincorp character varying(10),
+    prevforma double precision,
+    precodloc double precision,
+    barmanpre character varying(12)
+);
+
+
+ALTER TABLE public.predio OWNER TO postgres;
+
+--
+-- Name: predio_gid_seq; Type: SEQUENCE; Schema: public; Owner: postgres
+--
+
+CREATE SEQUENCE public.predio_gid_seq
+    AS integer
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1;
+
+
+ALTER SEQUENCE public.predio_gid_seq OWNER TO postgres;
+
+--
+-- Name: predio_gid_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
+--
+
+ALTER SEQUENCE public.predio_gid_seq OWNED BY public.predio.gid;
+
+
+--
+-- Name: scat; Type: TABLE; Schema: public; Owner: postgres
+--
+
+CREATE TABLE public.scat (
+    gid integer NOT NULL,
+    scacodigo character varying(6),
+    scatipo integer,
+    scanombre character varying(60),
+    scacodloc character varying(2),
+    scanomloc character varying(50),
+    shape_leng numeric,
+    shape_area numeric,
+    geom public.geometry(MultiPolygon,102233)
+);
+
+
+ALTER TABLE public.scat OWNER TO postgres;
+
+--
+-- Name: scat_gid_seq; Type: SEQUENCE; Schema: public; Owner: postgres
+--
+
+CREATE SEQUENCE public.scat_gid_seq
+    AS integer
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1;
+
+
+ALTER SEQUENCE public.scat_gid_seq OWNER TO postgres;
+
+--
+-- Name: scat_gid_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
+--
+
+ALTER SEQUENCE public.scat_gid_seq OWNED BY public.scat.gid;
+
+
+--
+-- Name: valref; Type: TABLE; Schema: public; Owner: postgres
+--
+
+CREATE TABLE public.valref (
+    gid integer NOT NULL,
+    mancodigo character varying(9),
+    valref numeric,
+    vigencia date,
+    shape_leng numeric,
+    shape_area numeric,
+    geom public.geometry(MultiPolygon,102233)
+);
+
+
+ALTER TABLE public.valref OWNER TO postgres;
+
+--
+-- Name: valref_gid_seq; Type: SEQUENCE; Schema: public; Owner: postgres
+--
+
+CREATE SEQUENCE public.valref_gid_seq
+    AS integer
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1;
+
+
+ALTER SEQUENCE public.valref_gid_seq OWNER TO postgres;
+
+--
+-- Name: valref_gid_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
+--
+
+ALTER SEQUENCE public.valref_gid_seq OWNED BY public.valref.gid;
+
+
+--
+-- Name: vintbod; Type: TABLE; Schema: public; Owner: postgres
+--
+
+CREATE TABLE public.vintbod (
+    gid integer NOT NULL,
+    mancodigo character varying(9),
+    valorint numeric,
+    vigencia date,
+    shape_leng numeric,
+    shape_area numeric,
+    geom public.geometry(MultiPolygon,102233)
+);
+
+
+ALTER TABLE public.vintbod OWNER TO postgres;
+
+--
+-- Name: vintbod_gid_seq; Type: SEQUENCE; Schema: public; Owner: postgres
+--
+
+CREATE SEQUENCE public.vintbod_gid_seq
+    AS integer
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1;
+
+
+ALTER SEQUENCE public.vintbod_gid_seq OWNER TO postgres;
+
+--
+-- Name: vintbod_gid_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
+--
+
+ALTER SEQUENCE public.vintbod_gid_seq OWNED BY public.vintbod.gid;
+
+
+--
+-- Name: vintcom; Type: TABLE; Schema: public; Owner: postgres
+--
+
+CREATE TABLE public.vintcom (
+    gid integer NOT NULL,
+    mancodigo character varying(9),
+    valorint numeric,
+    vigencia date,
+    shape_leng numeric,
+    shape_area numeric,
+    geom public.geometry(MultiPolygon,102233)
+);
+
+
+ALTER TABLE public.vintcom OWNER TO postgres;
+
+--
+-- Name: vintcom_gid_seq; Type: SEQUENCE; Schema: public; Owner: postgres
+--
+
+CREATE SEQUENCE public.vintcom_gid_seq
+    AS integer
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1;
+
+
+ALTER SEQUENCE public.vintcom_gid_seq OWNER TO postgres;
+
+--
+-- Name: vintcom_gid_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
+--
+
+ALTER SEQUENCE public.vintcom_gid_seq OWNED BY public.vintcom.gid;
+
+
+--
+-- Name: vintdep; Type: TABLE; Schema: public; Owner: postgres
+--
+
+CREATE TABLE public.vintdep (
+    gid integer NOT NULL,
+    mancodigo character varying(9),
+    valorint numeric,
+    vigencia date,
+    shape_leng numeric,
+    shape_area numeric,
+    geom public.geometry(MultiPolygon,102233)
+);
+
+
+ALTER TABLE public.vintdep OWNER TO postgres;
+
+--
+-- Name: vintdep_gid_seq; Type: SEQUENCE; Schema: public; Owner: postgres
+--
+
+CREATE SEQUENCE public.vintdep_gid_seq
+    AS integer
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1;
+
+
+ALTER SEQUENCE public.vintdep_gid_seq OWNER TO postgres;
+
+--
+-- Name: vintdep_gid_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
+--
+
+ALTER SEQUENCE public.vintdep_gid_seq OWNED BY public.vintdep.gid;
+
+
+--
+-- Name: vintdot; Type: TABLE; Schema: public; Owner: postgres
+--
+
+CREATE TABLE public.vintdot (
+    gid integer NOT NULL,
+    mancodigo character varying(9),
+    valorint numeric,
+    vigencia date,
+    shape_leng numeric,
+    shape_area numeric,
+    geom public.geometry(MultiPolygon,102233)
+);
+
+
+ALTER TABLE public.vintdot OWNER TO postgres;
+
+--
+-- Name: vintdot_gid_seq; Type: SEQUENCE; Schema: public; Owner: postgres
+--
+
+CREATE SEQUENCE public.vintdot_gid_seq
+    AS integer
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1;
+
+
+ALTER SEQUENCE public.vintdot_gid_seq OWNER TO postgres;
+
+--
+-- Name: vintdot_gid_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
+--
+
+ALTER SEQUENCE public.vintdot_gid_seq OWNED BY public.vintdot.gid;
+
+
+--
+-- Name: vintind; Type: TABLE; Schema: public; Owner: postgres
+--
+
+CREATE TABLE public.vintind (
+    gid integer NOT NULL,
+    mancodigo character varying(9),
+    valorint numeric,
+    vigencia date,
+    shape_leng numeric,
+    shape_area numeric,
+    geom public.geometry(MultiPolygon,102233)
+);
+
+
+ALTER TABLE public.vintind OWNER TO postgres;
+
+--
+-- Name: vintind_gid_seq; Type: SEQUENCE; Schema: public; Owner: postgres
+--
+
+CREATE SEQUENCE public.vintind_gid_seq
+    AS integer
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1;
+
+
+ALTER SEQUENCE public.vintind_gid_seq OWNER TO postgres;
+
+--
+-- Name: vintind_gid_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
+--
+
+ALTER SEQUENCE public.vintind_gid_seq OWNED BY public.vintind.gid;
+
+
+--
+-- Name: vintres; Type: TABLE; Schema: public; Owner: postgres
+--
+
+CREATE TABLE public.vintres (
+    gid integer NOT NULL,
+    mancodigo character varying(9),
+    valorint numeric,
+    vigencia date,
+    shape_leng numeric,
+    shape_area numeric,
+    geom public.geometry(MultiPolygon,102233)
+);
+
+
+ALTER TABLE public.vintres OWNER TO postgres;
+
+--
+-- Name: vintres_gid_seq; Type: SEQUENCE; Schema: public; Owner: postgres
+--
+
+CREATE SEQUENCE public.vintres_gid_seq
+    AS integer
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1;
+
+
+ALTER SEQUENCE public.vintres_gid_seq OWNER TO postgres;
+
+--
+-- Name: vintres_gid_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: postgres
+--
+
+ALTER SEQUENCE public.vintres_gid_seq OWNED BY public.vintres.gid;
+
+
+--
+-- Name: avcatbod gid; Type: DEFAULT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.avcatbod ALTER COLUMN gid SET DEFAULT nextval('public.avcatbod_gid_seq'::regclass);
+
+
+--
+-- Name: avcatcom gid; Type: DEFAULT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.avcatcom ALTER COLUMN gid SET DEFAULT nextval('public.avcatcom_gid_seq'::regclass);
+
+
+--
+-- Name: avcatdep gid; Type: DEFAULT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.avcatdep ALTER COLUMN gid SET DEFAULT nextval('public.avcatdep_gid_seq'::regclass);
+
+
+--
+-- Name: avcatdot gid; Type: DEFAULT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.avcatdot ALTER COLUMN gid SET DEFAULT nextval('public.avcatdot_gid_seq'::regclass);
+
+
+--
+-- Name: avcatind gid; Type: DEFAULT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.avcatind ALTER COLUMN gid SET DEFAULT nextval('public.avcatind_gid_seq'::regclass);
+
+
+--
+-- Name: avcatres gid; Type: DEFAULT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.avcatres ALTER COLUMN gid SET DEFAULT nextval('public.avcatres_gid_seq'::regclass);
+
+
+--
+-- Name: calificacion gid; Type: DEFAULT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.calificacion ALTER COLUMN gid SET DEFAULT nextval('public.calificacion_gid_seq'::regclass);
+
+
+--
+-- Name: caratula gid; Type: DEFAULT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.caratula ALTER COLUMN gid SET DEFAULT nextval('public.caratula_gid_seq'::regclass);
+
+
+--
+-- Name: cons gid; Type: DEFAULT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.cons ALTER COLUMN gid SET DEFAULT nextval('public.cons_gid_seq'::regclass);
+
+
+--
+-- Name: direccionessecundarias gid; Type: DEFAULT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.direccionessecundarias ALTER COLUMN gid SET DEFAULT nextval('public.direccionessecundarias_gid_seq'::regclass);
+
+
+--
+-- Name: lote gid; Type: DEFAULT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.lote ALTER COLUMN gid SET DEFAULT nextval('public.lote_gid_seq'::regclass);
+
+
+--
+-- Name: manz gid; Type: DEFAULT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.manz ALTER COLUMN gid SET DEFAULT nextval('public.manz_gid_seq'::regclass);
+
+
+--
+-- Name: pdom gid; Type: DEFAULT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.pdom ALTER COLUMN gid SET DEFAULT nextval('public.pdom_gid_seq'::regclass);
+
+
+--
+-- Name: predio gid; Type: DEFAULT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.predio ALTER COLUMN gid SET DEFAULT nextval('public.predio_gid_seq'::regclass);
+
+
+--
+-- Name: scat gid; Type: DEFAULT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.scat ALTER COLUMN gid SET DEFAULT nextval('public.scat_gid_seq'::regclass);
+
+
+--
+-- Name: valref gid; Type: DEFAULT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.valref ALTER COLUMN gid SET DEFAULT nextval('public.valref_gid_seq'::regclass);
+
+
+--
+-- Name: vintbod gid; Type: DEFAULT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.vintbod ALTER COLUMN gid SET DEFAULT nextval('public.vintbod_gid_seq'::regclass);
+
+
+--
+-- Name: vintcom gid; Type: DEFAULT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.vintcom ALTER COLUMN gid SET DEFAULT nextval('public.vintcom_gid_seq'::regclass);
+
+
+--
+-- Name: vintdep gid; Type: DEFAULT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.vintdep ALTER COLUMN gid SET DEFAULT nextval('public.vintdep_gid_seq'::regclass);
+
+
+--
+-- Name: vintdot gid; Type: DEFAULT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.vintdot ALTER COLUMN gid SET DEFAULT nextval('public.vintdot_gid_seq'::regclass);
+
+
+--
+-- Name: vintind gid; Type: DEFAULT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.vintind ALTER COLUMN gid SET DEFAULT nextval('public.vintind_gid_seq'::regclass);
+
+
+--
+-- Name: vintres gid; Type: DEFAULT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.vintres ALTER COLUMN gid SET DEFAULT nextval('public.vintres_gid_seq'::regclass);
+
+
+--
+-- Name: avcatbod avcatbod_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.avcatbod
+    ADD CONSTRAINT avcatbod_pkey PRIMARY KEY (gid);
+
+
+--
+-- Name: avcatcom avcatcom_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.avcatcom
+    ADD CONSTRAINT avcatcom_pkey PRIMARY KEY (gid);
+
+
+--
+-- Name: avcatdep avcatdep_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.avcatdep
+    ADD CONSTRAINT avcatdep_pkey PRIMARY KEY (gid);
+
+
+--
+-- Name: avcatdot avcatdot_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.avcatdot
+    ADD CONSTRAINT avcatdot_pkey PRIMARY KEY (gid);
+
+
+--
+-- Name: avcatind avcatind_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.avcatind
+    ADD CONSTRAINT avcatind_pkey PRIMARY KEY (gid);
+
+
+--
+-- Name: avcatres avcatres_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.avcatres
+    ADD CONSTRAINT avcatres_pkey PRIMARY KEY (gid);
+
+
+--
+-- Name: calificacion calificacion_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.calificacion
+    ADD CONSTRAINT calificacion_pkey PRIMARY KEY (gid);
+
+
+--
+-- Name: caratula caratula_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.caratula
+    ADD CONSTRAINT caratula_pkey PRIMARY KEY (gid);
+
+
+--
+-- Name: cons cons_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.cons
+    ADD CONSTRAINT cons_pkey PRIMARY KEY (gid);
+
+
+--
+-- Name: direccionessecundarias direccionessecundarias_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.direccionessecundarias
+    ADD CONSTRAINT direccionessecundarias_pkey PRIMARY KEY (gid);
+
+
+--
+-- Name: lote lote_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.lote
+    ADD CONSTRAINT lote_pkey PRIMARY KEY (gid);
+
+
+--
+-- Name: manz manz_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.manz
+    ADD CONSTRAINT manz_pkey PRIMARY KEY (gid);
+
+
+--
+-- Name: pdom pdom_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.pdom
+    ADD CONSTRAINT pdom_pkey PRIMARY KEY (gid);
+
+
+--
+-- Name: predio predio_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.predio
+    ADD CONSTRAINT predio_pkey PRIMARY KEY (gid);
+
+
+--
+-- Name: scat scat_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.scat
+    ADD CONSTRAINT scat_pkey PRIMARY KEY (gid);
+
+
+--
+-- Name: valref valref_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.valref
+    ADD CONSTRAINT valref_pkey PRIMARY KEY (gid);
+
+
+--
+-- Name: vintbod vintbod_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.vintbod
+    ADD CONSTRAINT vintbod_pkey PRIMARY KEY (gid);
+
+
+--
+-- Name: vintcom vintcom_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.vintcom
+    ADD CONSTRAINT vintcom_pkey PRIMARY KEY (gid);
+
+
+--
+-- Name: vintdep vintdep_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.vintdep
+    ADD CONSTRAINT vintdep_pkey PRIMARY KEY (gid);
+
+
+--
+-- Name: vintdot vintdot_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.vintdot
+    ADD CONSTRAINT vintdot_pkey PRIMARY KEY (gid);
+
+
+--
+-- Name: vintind vintind_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.vintind
+    ADD CONSTRAINT vintind_pkey PRIMARY KEY (gid);
+
+
+--
+-- Name: vintres vintres_pkey; Type: CONSTRAINT; Schema: public; Owner: postgres
+--
+
+ALTER TABLE ONLY public.vintres
+    ADD CONSTRAINT vintres_pkey PRIMARY KEY (gid);
+
+
+--
+-- Name: avcatbod_geom_idx; Type: INDEX; Schema: public; Owner: postgres
+--
+
+CREATE INDEX avcatbod_geom_idx ON public.avcatbod USING gist (geom);
+
+
+--
+-- Name: avcatcom_geom_idx; Type: INDEX; Schema: public; Owner: postgres
+--
+
+CREATE INDEX avcatcom_geom_idx ON public.avcatcom USING gist (geom);
+
+
+--
+-- Name: avcatdep_geom_idx; Type: INDEX; Schema: public; Owner: postgres
+--
+
+CREATE INDEX avcatdep_geom_idx ON public.avcatdep USING gist (geom);
+
+
+--
+-- Name: avcatdot_geom_idx; Type: INDEX; Schema: public; Owner: postgres
+--
+
+CREATE INDEX avcatdot_geom_idx ON public.avcatdot USING gist (geom);
+
+
+--
+-- Name: avcatind_geom_idx; Type: INDEX; Schema: public; Owner: postgres
+--
+
+CREATE INDEX avcatind_geom_idx ON public.avcatind USING gist (geom);
+
+
+--
+-- Name: avcatres_geom_idx; Type: INDEX; Schema: public; Owner: postgres
+--
+
+CREATE INDEX avcatres_geom_idx ON public.avcatres USING gist (geom);
+
+
+--
+-- Name: cons_geom_idx; Type: INDEX; Schema: public; Owner: postgres
+--
+
+CREATE INDEX cons_geom_idx ON public.cons USING gist (geom);
+
+
+--
+-- Name: lote_geom_idx; Type: INDEX; Schema: public; Owner: postgres
+--
+
+CREATE INDEX lote_geom_idx ON public.lote USING gist (geom);
+
+
+--
+-- Name: manz_geom_idx; Type: INDEX; Schema: public; Owner: postgres
+--
+
+CREATE INDEX manz_geom_idx ON public.manz USING gist (geom);
+
+
+--
+-- Name: pdom_geom_idx; Type: INDEX; Schema: public; Owner: postgres
+--
+
+CREATE INDEX pdom_geom_idx ON public.pdom USING gist (geom);
+
+
+--
+-- Name: scat_geom_idx; Type: INDEX; Schema: public; Owner: postgres
+--
+
+CREATE INDEX scat_geom_idx ON public.scat USING gist (geom);
+
+
+--
+-- Name: valref_geom_idx; Type: INDEX; Schema: public; Owner: postgres
+--
+
+CREATE INDEX valref_geom_idx ON public.valref USING gist (geom);
+
+
+--
+-- Name: vintbod_geom_idx; Type: INDEX; Schema: public; Owner: postgres
+--
+
+CREATE INDEX vintbod_geom_idx ON public.vintbod USING gist (geom);
+
+
+--
+-- Name: vintcom_geom_idx; Type: INDEX; Schema: public; Owner: postgres
+--
+
+CREATE INDEX vintcom_geom_idx ON public.vintcom USING gist (geom);
+
+
+--
+-- Name: vintdep_geom_idx; Type: INDEX; Schema: public; Owner: postgres
+--
+
+CREATE INDEX vintdep_geom_idx ON public.vintdep USING gist (geom);
+
+
+--
+-- Name: vintdot_geom_idx; Type: INDEX; Schema: public; Owner: postgres
+--
+
+CREATE INDEX vintdot_geom_idx ON public.vintdot USING gist (geom);
+
+
+--
+-- Name: vintind_geom_idx; Type: INDEX; Schema: public; Owner: postgres
+--
+
+CREATE INDEX vintind_geom_idx ON public.vintind USING gist (geom);
+
+
+--
+-- Name: vintres_geom_idx; Type: INDEX; Schema: public; Owner: postgres
+--
+
+CREATE INDEX vintres_geom_idx ON public.vintres USING gist (geom);
+
+
+--
+-- PostgreSQL database dump complete
+--
+
+\unrestrict onwxnkEhne1Mju6dSf5HSRfXFJACrkPXBGfrmMXje9IpWNpVRLfkFdKOCtGGyAB
+

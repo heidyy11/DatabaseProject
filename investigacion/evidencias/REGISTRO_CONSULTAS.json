@@ -1,0 +1,1698 @@
+[
+  {
+    "id": "sector_metadata",
+    "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/sectorcatastral/MapServer/0?f=pjson",
+    "consulta_utc": "2026-11-30T01:28:43.348179+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "content_type": "text/plain; charset=UTF-8",
+    "url_final": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/sectorcatastral/MapServer/0?f=pjson",
+    "bytes": 13177,
+    "sha256": "f127e404eeb31ee1841b1c3275f3c6174322f86fb5d6b73294b3e424e68d9720",
+    "archivo": "evidencias\\sector_metadata.json",
+    "resumen": {
+      "nombre": "Sector catastral",
+      "geometria": "esriGeometryPolygon",
+      "srid": 4326,
+      "max_registros": 2000,
+      "formatos": "JSON, geoJSON, PBF",
+      "campos": [
+        {
+          "name": "OBJECTID",
+          "alias": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "length": null
+        },
+        {
+          "name": "SCACODIGO",
+          "alias": "Identificador unico del sector catastral",
+          "type": "esriFieldTypeString",
+          "length": 6
+        },
+        {
+          "name": "SCATIPO",
+          "alias": "Tipo de sector catastral",
+          "type": "esriFieldTypeInteger",
+          "length": null
+        },
+        {
+          "name": "SCANOMBRE",
+          "alias": "Nombre del sector catastral",
+          "type": "esriFieldTypeString",
+          "length": 60
+        },
+        {
+          "name": "SHAPE",
+          "alias": "SHAPE",
+          "type": "esriFieldTypeGeometry",
+          "length": null
+        },
+        {
+          "name": "SHAPE.AREA",
+          "alias": "SHAPE.AREA",
+          "type": "esriFieldTypeDouble",
+          "length": null
+        },
+        {
+          "name": "SHAPE.LEN",
+          "alias": "SHAPE.LEN",
+          "type": "esriFieldTypeDouble",
+          "length": null
+        }
+      ],
+      "error": null
+    }
+  },
+  {
+    "id": "sector_merced_busqueda",
+    "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/sectorcatastral/MapServer/0/query?where=UPPER%28SCANOMBRE%29+LIKE+%27%25MERCED%25%27&outFields=SCACODIGO%2CSCANOMBRE%2CSCATIPO&returnGeometry=true&outSR=4326&f=geojson",
+    "consulta_utc": "2026-11-30T01:28:43.348931+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "content_type": "application/geo+json; charset=UTF-8",
+    "url_final": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/sectorcatastral/MapServer/0/query?where=UPPER%28SCANOMBRE%29+LIKE+%27%25MERCED%25%27&outFields=SCACODIGO%2CSCANOMBRE%2CSCATIPO&returnGeometry=true&outSR=4326&f=geojson",
+    "bytes": 122459,
+    "sha256": "10dfa82f09a5966ddd6389ad50b1158a19ca785319f2d30de4c232d4c4f17daf",
+    "archivo": "evidencias\\sector_merced_busqueda.json",
+    "resumen": [
+      {
+        "SCACODIGO": "009239",
+        "SCANOMBRE": "LAS MERCEDES SUBA",
+        "SCATIPO": 0
+      },
+      {
+        "SCACODIGO": "001107",
+        "SCANOMBRE": "LAS MERCEDES",
+        "SCATIPO": 0
+      },
+      {
+        "SCACODIGO": "008103",
+        "SCANOMBRE": "LA MERCED",
+        "SCATIPO": 0
+      },
+      {
+        "SCACODIGO": "009243",
+        "SCANOMBRE": "LAS MERCEDES I",
+        "SCATIPO": 0
+      },
+      {
+        "SCACODIGO": "107107",
+        "SCANOMBRE": "LAS MERCEDES SUBA RURAL",
+        "SCATIPO": 1
+      },
+      {
+        "SCACODIGO": "007301",
+        "SCANOMBRE": "LA MERCED NORTE",
+        "SCATIPO": 0
+      },
+      {
+        "SCACODIGO": "104108",
+        "SCANOMBRE": "LAS MERCEDES",
+        "SCATIPO": 1
+      }
+    ]
+  },
+  {
+    "id": "ideca_base_html",
+    "url": "https://ideca.gov.co/base-de-datos-catastral-con-reserva",
+    "consulta_utc": "2026-11-30T01:28:43.349337+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "content_type": "text/html; charset=utf-8",
+    "url_final": "https://ideca.gov.co/base-de-datos-catastral-con-reserva",
+    "bytes": 66327,
+    "sha256": "ddafaca67b5cd05de144edc6f1bcb942eef57b73a4bba3d1a527815e6331c1ec",
+    "archivo": "evidencias\\ideca_base_html.html",
+    "enlaces_archivo": [
+      "</noscript><meta name=\"description\" content=\"Consulta Base de Datos Catastral con y sin reserva y sus recursos de información geográfica en Ideca Bogotá.\" />",
+      "<meta property=\"og:title\" content=\"Base de Datos Catastral con y sin reserva\" />",
+      "<meta property=\"og:description\" content=\"Consulta Base de Datos Catastral con y sin reserva y sus recursos de información geográfica en Ideca Bogotá.\" />",
+      "<meta name=\"twitter:description\" content=\"Consulta Base de Datos Catastral con y sin reserva y sus recursos de información geográfica en Ideca Bogotá.\" />",
+      "<meta name=\"twitter:title\" content=\"Base de Datos Catastral con y sin reserva\" />",
+      "em\":\"https://ideca.gov.co/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Base de Datos Catastral con y sin reserva\",\"item\":\"https://ideca.gov.co/base-de-datos-catastral-con-reserva\"}]}]}</script>",
+      "    <title>Base de Datos Catastral con y sin reserva | Ideca Bogotá</title>",
+      "          <h1 class=\"visually-hidden\">Base de Datos Catastral con y sin reserva</h1>",
+      "se-de-datos-catastral-con-reserva\" class=\"active\" aria-current=\"page\">Base de Datos Catastral con y sin reserva</a></li><li><a href=\"/datos-regionales-nacionales-e-internacionales\" class=\"\">Datos regionales, nacionales e internacionales</a></li></ul></nav>",
+      "ata-catastral-idle><hr class=\"catastral-divider\"><section class=\"catastral-open\" id=\"base-catastral-sin-reserva\" tabindex=\"-1\" aria-labelledby=\"catastral-open-title\"><h2 id=\"catastral-open-title\">Base de Datos Catastral sin reserva</h2><p>Datos estructurados de",
+      "https://datosabiertos.bogota.gov.co/dataset/e4f2dba4-d0a1-4ddc-a47b-a1adc6ef8b48/resource/66567ce6-bb0d-4a69-b1a8-674669dff05c/download/bd_uaecd_2026.gpkg",
+      "\"><span class=\"ideca-download-format-icon ideca-download-format-icon--gpkg\" aria-hidden=\"true\"></span><strong>GPKG</strong><small>Compatible con sistemas GIS de código abierto, por ejemplo QGIS.</small></label><label class=\"",
+      "https://datosabiertos.bogota.gov.co/dataset/e4f2dba4-d0a1-4ddc-a47b-a1adc6ef8b48/resource/7ce244d9-f643-4a9b-94dc-2d0b9ed87b1e/download/bd_uaecd_2026.gdb.zip",
+      "https://datosabiertos.bogota.gov.co/dataset/e4f2dba4-d0a1-4ddc-a47b-a1adc6ef8b48/resource/451fa399-0c2c-4f60-8f2c-90ad1ac2f9e4/download/bd_uaecd_2026.backup",
+      "\"><span class=\"ideca-download-format-icon ideca-download-format-icon--psql\" aria-hidden=\"true\"></span><strong>PSQL</strong><small>Diseñado para su uso en bases de datos geográficas PostgreSQL/PostGIS.</small></label></div></"
+    ]
+  },
+  {
+    "id": "ckan_base",
+    "url": "https://datosabiertos.bogota.gov.co/api/3/action/package_show?id=base-de-datos-catastral-para-bogota-d-c",
+    "consulta_utc": "2026-11-30T01:28:43.349662+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "content_type": "application/json;charset=utf-8",
+    "url_final": "https://datosabiertos.bogota.gov.co/api/3/action/package_show?id=base-de-datos-catastral-para-bogota-d-c",
+    "bytes": 10959,
+    "sha256": "fe909ac12f15cb280d84ab599823d5b5f6d017f13d92abe97feae890f94ee4f9",
+    "archivo": "evidencias\\ckan_base.json",
+    "resumen": {
+      "titulo": "Base de Datos Catastral para Bogotá D.C.",
+      "licencia": "CC-BY-4.0",
+      "modificado": "2026-02-27T23:14:17.559786",
+      "recursos": [
+        {
+          "nombre": "GeoDataBase Versión Actual",
+          "formato": "GDB",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/e4f2dba4-d0a1-4ddc-a47b-a1adc6ef8b48/resource/7ce244d9-f643-4a9b-94dc-2d0b9ed87b1e/download/bd_uaecd_2026.gdb.zip"
+        },
+        {
+          "nombre": "GeoPackage (GPKG) Versión Actual",
+          "formato": "GPKG",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/e4f2dba4-d0a1-4ddc-a47b-a1adc6ef8b48/resource/66567ce6-bb0d-4a69-b1a8-674669dff05c/download/bd_uaecd_2026.gpkg"
+        },
+        {
+          "nombre": "PostgreSQL Versión Actual",
+          "formato": "",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/e4f2dba4-d0a1-4ddc-a47b-a1adc6ef8b48/resource/451fa399-0c2c-4f60-8f2c-90ad1ac2f9e4/download/bd_uaecd_2026.backup"
+        },
+        {
+          "nombre": "GeoDataBase Versión 2025",
+          "formato": "GDB",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/e4f2dba4-d0a1-4ddc-a47b-a1adc6ef8b48/resource/27fa44a1-ae32-4158-a6d8-411dbadbbc5e/download/gdb_bd_uaecd_2025.zip"
+        },
+        {
+          "nombre": "GeoPackage (GPKG) Versión 2025",
+          "formato": "GPKG",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/e4f2dba4-d0a1-4ddc-a47b-a1adc6ef8b48/resource/b1cbfecd-d723-4565-ba9c-91e4cc6540bb/download/gpkg_bd_uaecd_2025.zip"
+        },
+        {
+          "nombre": "PostgreSQL Versión 2025",
+          "formato": "PostgreSQL",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/e4f2dba4-d0a1-4ddc-a47b-a1adc6ef8b48/resource/991e0e9a-de94-4442-85c0-ef6ab803776c/download/postgis_bd_uaecd_2015.backup"
+        },
+        {
+          "nombre": "GeoDataBase Vigencia 2024",
+          "formato": "GDB",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/e4f2dba4-d0a1-4ddc-a47b-a1adc6ef8b48/resource/a4534196-1c33-49f2-973f-3267c9633779/download/bd_uaecd.gdb.zip"
+        },
+        {
+          "nombre": "GeoPackage (GPKG) Vigencia 2024",
+          "formato": "GPKG",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/e4f2dba4-d0a1-4ddc-a47b-a1adc6ef8b48/resource/f9fd9496-75fd-4f12-9284-3d7aea0a09f7/download/bd_uaecd_gpkg.zip"
+        },
+        {
+          "nombre": "PostgreSQL Vigencia 2024",
+          "formato": "PostgreSQL",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/e4f2dba4-d0a1-4ddc-a47b-a1adc6ef8b48/resource/046918ba-8fa1-4cec-b236-0c3853e70fdd/download/bd_uaecd.backup"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ckan_manzana",
+    "url": "https://datosabiertos.bogota.gov.co/api/3/action/package_show?id=manzana",
+    "consulta_utc": "2026-11-30T01:28:43.350108+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "content_type": "application/json;charset=utf-8",
+    "url_final": "https://datosabiertos.bogota.gov.co/api/3/action/package_show?id=manzana",
+    "bytes": 42813,
+    "sha256": "626fbda1fd29aafa5a803272f56824464a58889ed906737c47371638f80604ae",
+    "archivo": "evidencias\\ckan_manzana.json",
+    "resumen": {
+      "titulo": "Manzana. Bogotá D.C",
+      "licencia": "CC-BY-4.0",
+      "modificado": "2026-11-05T14:43:40.242409",
+      "recursos": [
+        {
+          "nombre": "Servicio REST",
+          "formato": "Esri REST",
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/manzana/MapServer/0"
+        },
+        {
+          "nombre": "Web Map Service (WMS)",
+          "formato": "WMS",
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/catastro/manzana/MapServer/WMSServer?request=GetCapabilities&service=WMS"
+        },
+        {
+          "nombre": "Web Feature Service (WFS)",
+          "formato": "WFS",
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/catastro/manzana/MapServer/WFSServer?request=GetCapabilities&service=WFS"
+        },
+        {
+          "nombre": "Mapas Bogotá",
+          "formato": "",
+          "url": "https://mapas.bogota.gov.co/?l=653&e=-74.11195752736586,4.600177803464899,-74.07075879689602,4.619170581346981,4686&b=7256&p=-74.09112212773763,4.612604441912676,4686"
+        },
+        {
+          "nombre": "GeoPackage (GPKG)",
+          "formato": "GPKG",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/7d0be66a-2281-4d07-8769-d0662603b08b/download/manz.gpkg.10.26.zip"
+        },
+        {
+          "nombre": "Geo JavaScript Object Notation (GeoJSON)",
+          "formato": "GeoJSON",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/7aed66ac-86a0-4d75-ab68-9a26f1a1bf2a/download/manz.geojson.10.26.zip"
+        },
+        {
+          "nombre": "Drawing Exchange Format (DXF) ",
+          "formato": "DXF",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/7a167afa-6924-4c96-ba88-9152c9653647/download/manz.dxf.10.26.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión Actual",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/13f66fd3-ad65-442d-a046-bcf857592d66/download/manz.shp.10.26.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 09.26",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/626a53de-096c-44a4-886e-530f72facf6c/download/manz.shp.09.26.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 08.26",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/773241a3-073c-4ea5-b789-17de943542d4/download/manzana.shp.08.26.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 07.26",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/69d42caf-3cd5-4336-935d-1ca9799527c0/download/manz.shp.07.26.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 06.26",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/e67247f4-f02a-4a29-b6b8-c78dda19053d/download/manz.shp.0626.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 05.26",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/3e2fc736-2f73-4ace-9e01-5161500c33a0/download/manz.0526.shp.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 04.26",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/9803a456-a398-4807-87bd-8aa8633eb70d/download/manz.shp.0426.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 03.26",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/9abab885-1fa3-483c-9312-5ec448e874fd/download/manz.shp.0326.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 02.26",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/9378914e-9e4c-489c-9d6a-3af2923ed1bb/download/manzana.shp.02.26.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 01.26",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/a0dcd1ad-4a65-41c9-a637-6dec001517d1/download/manz.shp.01.26.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 12.25",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/c6e4f48e-9680-41e9-aae6-6a10eed0d252/download/manzana.shp.12.25.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 11.25",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/0f60ff2c-a568-401c-a19a-d142435e4d5c/download/manzana.shp.11.25.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 10.25",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/78dd0d41-fb08-4115-9026-d2de9fa5790f/download/manz.shp.1025.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 09.25",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/1e5e1fde-f161-49f6-9abf-5979ad3274f8/download/manzana.shp.0925.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 08.25",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/c5dfd050-2b2e-43d9-8681-a4629936971e/download/manzana.shp.0825.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 07.25",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/a8e17321-697b-42b9-a070-fba244687f01/download/manz.shp.07.25.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 06.25",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/af50a172-95d2-4cf9-8e95-d09386d0bc1c/download/manz.shp.0625.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 05.25",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/90b18a00-d8ab-40e1-960f-52a7aa252b93/download/manzana.shp.0525.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 04.25",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/bfb70b96-bf7e-40df-a84d-26e31297efb9/download/manzana.shp.0425.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 03.25",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/17ea2ab4-0828-454b-a926-0a5920c2ca01/download/manzana.shp_0325.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 02.25",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/cfd3d5f1-933a-4483-be82-0a7224ed3769/download/manzana.0225.shp.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 01.25",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/eaa77213-17fc-40f6-ae50-ed2427d63dfc/download/manz.shp.0125.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 12.24",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/744f5355-aa4b-4afe-8e4a-ba11fffb86c0/download/manz.shp.1224.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 11.24",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/75d568ae-64a5-449b-8b7e-1201a2d1b8b9/download/manz.1124.shp.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 10.24",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/f2e63992-6819-4eac-a904-465b45b6e680/download/manz.1024.shp.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 09.24",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/c2546704-fc2c-4e08-a852-b9011800916e/download/manz.0924.shp.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 08.24",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/0c40c7c1-3bc7-41a7-90b3-94d9a1c2457c/download/manz.shp.08.24.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 07.24",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/2f7de625-4970-4edc-b16c-26f2caaa40a5/download/manz.shp.0724.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 06.24",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/55ee11c7-01d2-45df-8065-1b12c518818d/download/manz.shp.06.24.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 05.24",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/b54a20f7-0c4a-4d3a-99f7-2726c5c49206/download/manz.shp.0524.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 04.24",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/1893d83c-da4b-4850-bb8e-875fc6b8a984/download/manz.shp.0424.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 03.24",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/3f9bae59-5753-4ad3-bcf9-1fbc3b7f802c/download/manz.shp.03.24.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 02.24",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/473ce9b1-11c3-4118-ba93-c51f2a62a91f/download/manz.shp.0224.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 12.23",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/b0295e65-fc11-4ef9-bebf-211c2e53bc4b/download/manz.shp.1223.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 12.22",
+          "formato": "SHP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/26a69998-6246-4a7f-b06c-5d575a59ae76/download/manz.12.22.shp.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 12.21",
+          "formato": "ZIP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/1226f442-c58a-476d-aece-834393de616f/download/dmanz_shp.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 12.20",
+          "formato": "ZIP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/f727dde9-b60d-415b-ad61-d8b0fc837021/download/dmanz_shp.zip"
+        },
+        {
+          "nombre": "Shapefile (SHP) Versión 03.20",
+          "formato": "ZIP",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/8aa000b5-e351-4cd2-b927-33da1f1fe457/download/dmanz_shape.zip"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manzana_metadata",
+    "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/manzana/MapServer/0?f=pjson",
+    "consulta_utc": "2026-11-30T01:28:43.813702+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "content_type": "text/plain; charset=UTF-8",
+    "url_final": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/manzana/MapServer/0?f=pjson",
+    "bytes": 5383,
+    "sha256": "fc80bc15b76491e604684fd1c0b7f27be8f505531fdec0c8572c8c8fc6447382",
+    "archivo": "evidencias\\manzana_metadata.json",
+    "resumen": {
+      "nombre": "Manzana",
+      "geometria": "esriGeometryPolygon",
+      "srid": 4326,
+      "max_registros": 2000,
+      "formatos": "JSON, geoJSON, PBF",
+      "campos": [
+        {
+          "name": "OBJECTID",
+          "alias": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "length": null
+        },
+        {
+          "name": "MANCODIGO",
+          "alias": "Identificador unico de la manzana",
+          "type": "esriFieldTypeString",
+          "length": 9
+        },
+        {
+          "name": "SECCODIGO",
+          "alias": "Codigo Sector",
+          "type": "esriFieldTypeString",
+          "length": 6
+        },
+        {
+          "name": "SHAPE",
+          "alias": "SHAPE",
+          "type": "esriFieldTypeGeometry",
+          "length": null
+        },
+        {
+          "name": "SHAPE.AREA",
+          "alias": "SHAPE.AREA",
+          "type": "esriFieldTypeDouble",
+          "length": null
+        },
+        {
+          "name": "SHAPE.LEN",
+          "alias": "SHAPE.LEN",
+          "type": "esriFieldTypeDouble",
+          "length": null
+        }
+      ],
+      "error": null
+    }
+  },
+  {
+    "id": "lote_metadata",
+    "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer/0?f=pjson",
+    "consulta_utc": "2026-11-30T01:28:44.099333+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "content_type": "text/plain; charset=UTF-8",
+    "url_final": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer/0?f=pjson",
+    "bytes": 7330,
+    "sha256": "3cbd7f5d4fb07b3510f0a9bc429909a1719d2bcf01e389a4a485854f611e5973",
+    "archivo": "evidencias\\lote_metadata.json",
+    "resumen": {
+      "nombre": "Lote",
+      "geometria": "esriGeometryPolygon",
+      "srid": 4326,
+      "max_registros": 2000,
+      "formatos": "JSON, geoJSON, PBF",
+      "campos": [
+        {
+          "name": "OBJECTID",
+          "alias": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "length": null
+        },
+        {
+          "name": "LOTCODIGO",
+          "alias": "Identificador unico del lote",
+          "type": "esriFieldTypeString",
+          "length": 12
+        },
+        {
+          "name": "LOTDISPERS",
+          "alias": "Disperso",
+          "type": "esriFieldTypeString",
+          "length": 1
+        },
+        {
+          "name": "LOTILDISPE",
+          "alias": "Identificador del lote disperso",
+          "type": "esriFieldTypeString",
+          "length": 12
+        },
+        {
+          "name": "LOTUPREDIA",
+          "alias": "Unidad predial",
+          "type": "esriFieldTypeInteger",
+          "length": null
+        },
+        {
+          "name": "MANZCODIGO",
+          "alias": "Codigo Manzana",
+          "type": "esriFieldTypeString",
+          "length": 9
+        },
+        {
+          "name": "LOTDISTRIT",
+          "alias": "Distrito",
+          "type": "esriFieldTypeInteger",
+          "length": null
+        },
+        {
+          "name": "SHAPE",
+          "alias": "SHAPE",
+          "type": "esriFieldTypeGeometry",
+          "length": null
+        },
+        {
+          "name": "SHAPE.AREA",
+          "alias": "SHAPE.AREA",
+          "type": "esriFieldTypeDouble",
+          "length": null
+        },
+        {
+          "name": "SHAPE.LEN",
+          "alias": "SHAPE.LEN",
+          "type": "esriFieldTypeDouble",
+          "length": null
+        }
+      ],
+      "error": null
+    }
+  },
+  {
+    "id": "construccion_metadata",
+    "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/construccion/MapServer/0?f=pjson",
+    "consulta_utc": "2026-11-30T01:28:44.189444+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "content_type": "text/plain; charset=UTF-8",
+    "url_final": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/construccion/MapServer/0?f=pjson",
+    "bytes": 12349,
+    "sha256": "c0f60fe42ee871301fc2fee07686357005533f74005a8a2d919168d719be2cd0",
+    "archivo": "evidencias\\construccion_metadata.json",
+    "resumen": {
+      "nombre": "Construcción",
+      "geometria": "esriGeometryPolygon",
+      "srid": 4326,
+      "max_registros": 2000,
+      "formatos": "JSON, geoJSON, PBF",
+      "campos": [
+        {
+          "name": "OBJECTID",
+          "alias": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "length": null
+        },
+        {
+          "name": "CONCODIGO",
+          "alias": "Identificador unico de la construccion",
+          "type": "esriFieldTypeString",
+          "length": 25
+        },
+        {
+          "name": "CONNPISOS",
+          "alias": "Numero de pisos",
+          "type": "esriFieldTypeSmallInteger",
+          "length": null
+        },
+        {
+          "name": "CONTSEMIS",
+          "alias": "Tiene semisotano",
+          "type": "esriFieldTypeInteger",
+          "length": null
+        },
+        {
+          "name": "CONNSOTANO",
+          "alias": "Numero de sotanos",
+          "type": "esriFieldTypeSmallInteger",
+          "length": null
+        },
+        {
+          "name": "LOTECODIGO",
+          "alias": "Codigo Lote",
+          "type": "esriFieldTypeString",
+          "length": 12
+        },
+        {
+          "name": "CONMEJORA",
+          "alias": "Tiene Mejora",
+          "type": "esriFieldTypeInteger",
+          "length": null
+        },
+        {
+          "name": "CONVOLADIZ",
+          "alias": "Voladizo",
+          "type": "esriFieldTypeInteger",
+          "length": null
+        },
+        {
+          "name": "CONALTURA",
+          "alias": "Altura",
+          "type": "esriFieldTypeDouble",
+          "length": null
+        },
+        {
+          "name": "CONELEVACI",
+          "alias": "Elevación",
+          "type": "esriFieldTypeInteger",
+          "length": null
+        },
+        {
+          "name": "SHAPE",
+          "alias": "SHAPE",
+          "type": "esriFieldTypeGeometry",
+          "length": null
+        },
+        {
+          "name": "SHAPE.AREA",
+          "alias": "SHAPE.AREA",
+          "type": "esriFieldTypeDouble",
+          "length": null
+        },
+        {
+          "name": "SHAPE.LEN",
+          "alias": "SHAPE.LEN",
+          "type": "esriFieldTypeDouble",
+          "length": null
+        }
+      ],
+      "error": null
+    }
+  },
+  {
+    "id": "placa_metadata",
+    "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/placadomiciliaria/MapServer/0?f=pjson",
+    "consulta_utc": "2026-11-30T01:28:44.416047+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "content_type": "text/plain; charset=UTF-8",
+    "url_final": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/placadomiciliaria/MapServer/0?f=pjson",
+    "bytes": 12997,
+    "sha256": "2fe1bca9ee13e55f95c7738ca0ebe7dd6b40198a7207920a677b42fb7ebf3c73",
+    "archivo": "evidencias\\placa_metadata.json",
+    "resumen": {
+      "nombre": "Placa Domiciliaria",
+      "geometria": "esriGeometryPoint",
+      "srid": 4326,
+      "max_registros": 2000,
+      "formatos": "JSON, geoJSON, PBF",
+      "campos": [
+        {
+          "name": "OBJECTID",
+          "alias": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "length": null
+        },
+        {
+          "name": "PDOCODIGO",
+          "alias": "Identificador unico de la placa",
+          "type": "esriFieldTypeString",
+          "length": 15
+        },
+        {
+          "name": "PDOTEXTO",
+          "alias": "Texto de la placa",
+          "type": "esriFieldTypeString",
+          "length": 15
+        },
+        {
+          "name": "PDOCINTERI",
+          "alias": "Codigo del interior",
+          "type": "esriFieldTypeString",
+          "length": 15
+        },
+        {
+          "name": "PDOANGULO",
+          "alias": "Angulo de la etiqueta",
+          "type": "esriFieldTypeDouble",
+          "length": null
+        },
+        {
+          "name": "PDONVIAL",
+          "alias": "Nomenclatura vial",
+          "type": "esriFieldTypeString",
+          "length": 50
+        },
+        {
+          "name": "PDOCLOTE",
+          "alias": "Codigo del Lote",
+          "type": "esriFieldTypeString",
+          "length": 12
+        },
+        {
+          "name": "PDOTIPO",
+          "alias": "Tipo de placa",
+          "type": "esriFieldTypeInteger",
+          "length": null
+        },
+        {
+          "name": "SHAPE",
+          "alias": "SHAPE",
+          "type": "esriFieldTypeGeometry",
+          "length": null
+        }
+      ],
+      "error": null
+    }
+  },
+  {
+    "id": "localidad_metadata",
+    "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/gestionpublica/localidad/MapServer/0?f=pjson",
+    "consulta_utc": "2026-11-30T01:28:44.582706+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "content_type": "text/plain; charset=UTF-8",
+    "url_final": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/gestionpublica/localidad/MapServer/0?f=pjson",
+    "bytes": 119,
+    "sha256": "b46adb48a02ba353bfe6952c657cbac789086b728c147fd7b0221c288f699da3",
+    "archivo": "evidencias\\localidad_metadata.json",
+    "resumen": {
+      "nombre": null,
+      "geometria": null,
+      "srid": null,
+      "max_registros": null,
+      "formatos": null,
+      "campos": [],
+      "error": {
+        "code": 404,
+        "message": "Service gestionpublica/localidad/MapServer not found ",
+        "details": []
+      }
+    }
+  },
+  {
+    "id": "ckan_sector",
+    "url": "https://datosabiertos.bogota.gov.co/api/3/action/package_show?id=sector-catastral",
+    "consulta_utc": "2026-11-30T01:29:23.764094+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "bytes": 43405,
+    "sha256": "75940ba84f8d91321a7d9bf6ed012c99b641c41418e904a8c3c856045dd5c054",
+    "content_type": "application/json;charset=utf-8",
+    "archivo": "evidencias/ckan_sector.json",
+    "resumen": {
+      "title": "Sector Catastral. Bogotá D.C",
+      "licencia": "CC-BY-4.0",
+      "extras": null,
+      "resources": [
+        {
+          "name": "Servicio REST",
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/sectorcatastral/MapServer/0",
+          "format": "Esri REST"
+        },
+        {
+          "name": "Web Map Service (WMS)",
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/catastro/sectorcatastral/MapServer/WMSServer?request=GetCapabilities&service=WMS",
+          "format": "WMS"
+        },
+        {
+          "name": "Web Feature Service (WFS)",
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/catastro/sectorcatastral/MapServer/WFSServer?request=GetCapabilities&service=WFS",
+          "format": "WFS"
+        },
+        {
+          "name": "Mapas Bogotá",
+          "url": "https://mapas.bogota.gov.co/?l=654&e=-74.1863908628869,4.563431330695553,-74.02159594101212,4.639403318876315,4686&b=7256&p=-74.10193346542607,4.615791272873822,4686",
+          "format": "HTML"
+        },
+        {
+          "name": "GeoPackage (GPKG)",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/6f5031cf-07d0-42c3-ba5c-4436eba0a2d9/resource/aebb0d9c-a475-407c-abb6-ac2fd978f31c/download/sector.gpkg.10.26.zip",
+          "format": "GPKG"
+        },
+        {
+          "name": "Geo JavaScript Object Notation (GeoJSON)",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/6f5031cf-07d0-42c3-ba5c-4436eba0a2d9/resource/428a5f4e-b9d4-4d91-88a7-28fb404a08ab/download/sector.geojson.10.26.zip",
+          "format": "GeoJSON"
+        },
+        {
+          "name": "Drawing Exchange Format (DXF)",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/6f5031cf-07d0-42c3-ba5c-4436eba0a2d9/resource/9444b4b2-657b-44d7-b1d5-c8e075b367b7/download/sector.dxf.10.26.zip",
+          "format": "DXF"
+        },
+        {
+          "name": "Shapefile (SHP) Versión Actual",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/6f5031cf-07d0-42c3-ba5c-4436eba0a2d9/resource/e2949e86-cbfe-4373-9002-16010a98b2d2/download/sector.shp.10.26.zip",
+          "format": "SHP"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ckan_lote",
+    "url": "https://datosabiertos.bogota.gov.co/api/3/action/package_show?id=lote",
+    "consulta_utc": "2026-11-30T01:29:23.764574+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "bytes": 41818,
+    "sha256": "7b184254c533c79306694f5c3297e5a30b383d628d6f62194e5b3cb5dcb30aae",
+    "content_type": "application/json;charset=utf-8",
+    "archivo": "evidencias/ckan_lote.json",
+    "resumen": {
+      "title": "Lote. Bogotá D.C.",
+      "licencia": "CC-BY-4.0",
+      "extras": null,
+      "resources": [
+        {
+          "name": "Servicio REST",
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer/0",
+          "format": "Esri REST"
+        },
+        {
+          "name": "Web Map Service (WMS)",
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/catastro/lote/MapServer/WMSServer?request=GetCapabilities&service=WMS",
+          "format": "WMS"
+        },
+        {
+          "name": "Web Feature Service (WFS)",
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/catastro/lote/MapServer/WFSServer?request=GetCapabilities&service=WFS",
+          "format": "WFS"
+        },
+        {
+          "name": "Mapas Bogotá",
+          "url": "https://mapas.bogota.gov.co/?l=652&e=-74.09461833416381,4.609474161373622,-74.0740189689289,4.619494494938202,4686&b=7256&p=-74.08773042141338,4.614425528507679,4686",
+          "format": "HTML"
+        },
+        {
+          "name": "GeoPackage (GPKG)",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/f615a894-3460-4a86-ae9e-fa6e6bf35e77/resource/3c3ca2b9-f23e-4932-bf40-db11b8c260df/download/lote.gpkg.10.26.zip",
+          "format": "GPKG"
+        },
+        {
+          "name": "Geo JavaScript Object Notation (GeoJSON)",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/f615a894-3460-4a86-ae9e-fa6e6bf35e77/resource/1bcd3890-c4f8-4859-ba71-a84667a4ee0f/download/lote.geojson.1026.zip",
+          "format": "GeoJSON"
+        },
+        {
+          "name": "Drawing Exchange Format (DXF)",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/f615a894-3460-4a86-ae9e-fa6e6bf35e77/resource/d1d8b434-164d-49b9-9a30-8b75153b5bc0/download/lote.dxf.10.26.zip",
+          "format": "DXF"
+        },
+        {
+          "name": "Shapefile (SHP) Versión Actual",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/f615a894-3460-4a86-ae9e-fa6e6bf35e77/resource/fee30a3a-81da-4f04-9af8-7cd4067276e7/download/lote.shp.10.26.zip",
+          "format": "SHP"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ckan_construccion",
+    "url": "https://datosabiertos.bogota.gov.co/api/3/action/package_show?id=construccion",
+    "consulta_utc": "2026-11-30T01:29:23.764931+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "bytes": 42080,
+    "sha256": "e888b134813130169e621743b2a1985dd85acbca3becb506c01e21c3b18d1fd1",
+    "content_type": "application/json;charset=utf-8",
+    "archivo": "evidencias/ckan_construccion.json",
+    "resumen": {
+      "title": "Construcción. Bogotá D.C",
+      "licencia": "CC-BY-4.0",
+      "extras": null,
+      "resources": [
+        {
+          "name": "Servicio REST",
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/construccion/MapServer/0",
+          "format": "Esri REST"
+        },
+        {
+          "name": "Web Map Service (WMS)",
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/catastro/construccion/MapServer/WMSServer?request=GetCapabilities&service=WMS",
+          "format": "WMS"
+        },
+        {
+          "name": "Web Feature Service (WFS)",
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/catastro/construccion/MapServer/WFSServer?request=GetCapabilities&service=WFS",
+          "format": "WFS"
+        },
+        {
+          "name": "Mapas Bogotá",
+          "url": "https://mapas.bogota.gov.co/?l=651&e=-74.10914324325766,4.599044209465738,-74.09884356064134,4.603792459070882,4686&b=7256&p=-74.10407923263797,4.602626788114666,4686",
+          "format": "HTML"
+        },
+        {
+          "name": "GeoPackage (GPKG)",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/397ccbd8-e2c5-4700-b90e-b68d101ab0c5/resource/2e619105-f07a-45c9-944b-ecc8ee206ef1/download/const.gpkg.10.26.zip",
+          "format": "GPKG"
+        },
+        {
+          "name": "Geo JavaScript Object Notation (GeoJSON)",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/397ccbd8-e2c5-4700-b90e-b68d101ab0c5/resource/7e426e92-c168-4a99-ab67-25b16f070a68/download/const.geojson..10.26.zip",
+          "format": "GeoJSON"
+        },
+        {
+          "name": "Drawing Exchange Format (DXF)",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/397ccbd8-e2c5-4700-b90e-b68d101ab0c5/resource/698f9841-c01f-4ed8-ba7b-e5d3d3dd41f6/download/const.dxf.10.26.zip",
+          "format": "DXF"
+        },
+        {
+          "name": "Shapefile (SHP) Versión Actual",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/397ccbd8-e2c5-4700-b90e-b68d101ab0c5/resource/78d867d2-eee7-4769-8873-583daf8f81be/download/const.shp.10.26.zip",
+          "format": "SHP"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ckan_placa",
+    "url": "https://datosabiertos.bogota.gov.co/api/3/action/package_show?id=placa-domiciliaria",
+    "consulta_utc": "2026-11-30T01:29:23.765223+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "bytes": 42353,
+    "sha256": "42ef86e3d1e682983c0aa12c8ddb45fe84d05b165be01abf03aa91a0c1829704",
+    "content_type": "application/json;charset=utf-8",
+    "archivo": "evidencias/ckan_placa.json",
+    "resumen": {
+      "title": "Placa Domiciliaria. Bogotá D.C",
+      "licencia": "CC-BY-4.0",
+      "extras": null,
+      "resources": [
+        {
+          "name": "Servicio REST",
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/placadomiciliaria/MapServer/0",
+          "format": "Esri REST"
+        },
+        {
+          "name": "Web Map Service (WMS)",
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/catastro/placadomiciliaria/MapServer/WMSServer?request=GetCapabilities&service=WMS",
+          "format": "WMS"
+        },
+        {
+          "name": "Web Feature Service (WFS)",
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/catastro/placadomiciliaria/MapServer/WFSServer?request=GetCapabilities&service=WFS",
+          "format": "WFS"
+        },
+        {
+          "name": "Mapas Bogotá",
+          "url": "https://mapas.bogota.gov.co/?l=503&e=-74.10656832260415,4.600231274835576,-74.10141848129486,4.602605399639178,4686&b=7256&p=-74.10319946808099,4.60154399572249,4686",
+          "format": "HTML"
+        },
+        {
+          "name": "GeoPackage (GPKG)",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/d4a31443-789c-478a-9db2-ff967e1d9a50/resource/d612e92f-1815-4db8-9756-23f877918c5f/download/pdom.gpkg.10.26.zip",
+          "format": "GPKG"
+        },
+        {
+          "name": "Geo JavaScript Object Notation (GeoJSON)",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/d4a31443-789c-478a-9db2-ff967e1d9a50/resource/12e0fd4d-33b6-4beb-b9df-5b7e1adc5b40/download/pdom.geojson.10.26.zip",
+          "format": "GeoJSON"
+        },
+        {
+          "name": "Drawing Exchange Format (DXF)",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/d4a31443-789c-478a-9db2-ff967e1d9a50/resource/c523d5a1-5dcd-4bb5-99fd-fa0d9085fa60/download/pdom.dxf.10.26.zip",
+          "format": "DXF"
+        },
+        {
+          "name": "Shapefile (SHP) Versión Actual",
+          "url": "https://datosabiertos.bogota.gov.co/dataset/d4a31443-789c-478a-9db2-ff967e1d9a50/resource/d6ad454f-0106-40cc-9f92-a0e9d9c1b54f/download/pdom.shp.1026.zip",
+          "format": "SHP"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ckan_localidad",
+    "url": "https://datosabiertos.bogota.gov.co/api/3/action/package_search?q=title%3ALocalidad&rows=5",
+    "consulta_utc": "2026-11-30T01:29:23.765525+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "bytes": 44905,
+    "sha256": "9341f395da885d44078accd46973a5104e480b0c1168883914fd57ea93c0e4bb",
+    "content_type": "application/json;charset=utf-8",
+    "archivo": "evidencias/ckan_localidad.json",
+    "resumen": [
+      {
+        "name": "localidad-registro-social",
+        "title": "Localidad registro social",
+        "resources": [
+          {
+            "name": "Rest service",
+            "url": "https://serversig.habitatbogota.gov.co/arcgis/rest/services/IDECA/SDHT_Localidad_Registro_Social/FeatureServer/6",
+            "format": "Esri REST"
+          },
+          {
+            "name": "Web Map Service (WMS)",
+            "url": "https://serversig.habitatbogota.gov.co/arcgis/services/IDECA/SDHT_Localidad_Registro_Social/MapServer/WMSServer?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities",
+            "format": "WMS"
+          },
+          {
+            "name": "Web Feature Service (WFS)",
+            "url": "https://serversig.habitatbogota.gov.co/arcgis/services/IDECA/SDHT_Localidad_Registro_Social/MapServer/WFSServer?SERVICE=WFS&REQUEST=GetCapabilities",
+            "format": "WFS"
+          },
+          {
+            "name": "GeoPackage (GPKG) actual",
+            "url": "https://datosabiertos.bogota.gov.co/dataset/b0b30888-0b2f-49fd-bb51-b9564fdb63e3/resource/a8a2e331-1abc-4275-ad76-9fd3130051fe/download/localidad_registro_social.gpkg",
+            "format": "GPKG"
+          }
+        ]
+      },
+      {
+        "name": "localidad-bogota-d-c",
+        "title": "Localidad. Bogotá D.C",
+        "resources": [
+          {
+            "name": "Servicio REST",
+            "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/ordenamientoterritorial/localidad/MapServer",
+            "format": "ESRI REST"
+          },
+          {
+            "name": "Web Map Service (WMS) ",
+            "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/ordenamientoterritorial/localidad/MapServer/WMSServer?request=GetCapabilities&service=WMS",
+            "format": "WMS"
+          },
+          {
+            "name": "Web Feature Service (WFS) ",
+            "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/ordenamientoterritorial/localidad/MapServer/WFSServer?request=GetCapabilities&service=WFS",
+            "format": "WFS"
+          },
+          {
+            "name": "GeoPackage (GPKG)",
+            "url": "https://datosabiertos.bogota.gov.co/dataset/856cb657-8ca3-4ee8-857f-37211173b1f8/resource/b6c3fbda-1281-4735-8063-260e75ad95f8/download/loca.gpkg",
+            "format": "GPKG"
+          }
+        ]
+      },
+      {
+        "name": "territorios-redes-salud-por-localidad",
+        "title": "Territorios  redes salud por Localidad",
+        "resources": [
+          {
+            "name": "Servicio Representational State Transfer (REST)",
+            "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/salud/instituciones/MapServer/3",
+            "format": "ESRI REST"
+          },
+          {
+            "name": "Web Map Service(WMS)",
+            "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/salud/instituciones/MapServer/WMSServer?request=GetCapabilities&service=WMS",
+            "format": "WMS"
+          },
+          {
+            "name": "Web Feature Service (WFS)",
+            "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/salud/instituciones/MapServer/WFSServer?request=GetCapabilities&service=WFS",
+            "format": "WFS"
+          },
+          {
+            "name": "GeoPackage (GPKG)",
+            "url": "https://datosabiertos.bogota.gov.co/dataset/00c52990-6bce-457b-ae12-b5b69c64a81d/resource/7de518da-34e3-4837-972f-af5ec0834c52/download/territoriosredessalud.gpkg",
+            "format": "GPKG"
+          }
+        ]
+      },
+      {
+        "name": "espacio-publico-efectivo-localidad-2021",
+        "title": "Espacio público efectivo localidad - 2021",
+        "resources": [
+          {
+            "name": "Espacio público efectivo por localidad - 2021",
+            "url": "https://datosabiertos.bogota.gov.co/dataset/27ebb46d-5408-41be-b48a-296eadcb666b/resource/1d6e82ea-c90d-4914-a296-53e7c5f7c162/download/epe_localidad.7z",
+            "format": "SHP"
+          }
+        ]
+      },
+      {
+        "name": "mercados-campesinos-en-bogota-por-localidades",
+        "title": "Mercados campesinos en Bogotá por localidades",
+        "resources": [
+          {
+            "name": "Mercados campesinos en Bogotá por localidades",
+            "url": "https://datosabiertos.bogota.gov.co/dataset/c7510af3-0ba6-4cbe-8edb-aa53ccaccc3f/resource/9caf245c-b697-4ab5-b20b-6a508f5ac721/download/datosabiertosmc_localidad_30-09-2026.xls",
+            "format": "XLSX"
+          },
+          {
+            "name": "GeoDataBase Versión 10.5",
+            "url": "https://datosabiertos.bogota.gov.co/dataset/c7510af3-0ba6-4cbe-8edb-aa53ccaccc3f/resource/c27a788f-53ca-40e3-81a1-f8e1acf3ba89/download/gdb_datosabiertosmcb_30-09-2026.zip",
+            "format": "ZIP"
+          },
+          {
+            "name": "Metadata Mercados Campesinos",
+            "url": "https://datosabiertos.bogota.gov.co/dataset/c7510af3-0ba6-4cbe-8edb-aa53ccaccc3f/resource/c25578ce-dc06-4b51-a81a-6df23eb0cb52/download/metadata-conjunto-mercados.xlsx",
+            "format": "XLSX"
+          },
+          {
+            "name": "Mercados Campesinos en Bogotá por UPL",
+            "url": "https://datosabiertos.bogota.gov.co/dataset/c7510af3-0ba6-4cbe-8edb-aa53ccaccc3f/resource/bf7c5690-de3d-44cd-9075-6fd43d38ec55/download/datosabiertosmc_upl_30-09-2026.xls",
+            "format": "XLS"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "manzana_merced_conteo",
+    "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/manzana/MapServer/0/query?where=SECCODIGO%3D%27008103%27&returnCountOnly=true&f=json",
+    "consulta_utc": "2026-11-30T01:29:25.662990+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "bytes": 11,
+    "sha256": "77225c1b889e1a23d33f5e7724a89deba869a0b481aff9fe90736b56532d0542",
+    "content_type": "application/json; charset=UTF-8",
+    "archivo": "evidencias/manzana_merced_conteo.json",
+    "resumen": {
+      "count": 9
+    }
+  },
+  {
+    "id": "manzana_merced_lista",
+    "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/manzana/MapServer/0/query?where=SECCODIGO%3D%27008103%27&outFields=MANCODIGO%2CSECCODIGO&returnGeometry=false&orderByFields=MANCODIGO&f=json",
+    "consulta_utc": "2026-11-30T01:29:26.009420+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "bytes": 897,
+    "sha256": "218cb5a1d48fba092eec41c8355fd04f8ea4590b9e3a121ceaa1af5f4d2f7122",
+    "content_type": "application/json; charset=UTF-8",
+    "archivo": "evidencias/manzana_merced_lista.json",
+    "resumen": {
+      "displayFieldName": "MANCODIGO",
+      "fieldAliases": {
+        "MANCODIGO": "Identificador unico de la manzana",
+        "SECCODIGO": "Codigo Sector"
+      },
+      "fields": [
+        {
+          "name": "MANCODIGO",
+          "type": "esriFieldTypeString",
+          "alias": "Identificador unico de la manzana",
+          "length": 9
+        },
+        {
+          "name": "SECCODIGO",
+          "type": "esriFieldTypeString",
+          "alias": "Codigo Sector",
+          "length": 6
+        }
+      ],
+      "features": [
+        {
+          "attributes": {
+            "MANCODIGO": "008103001",
+            "SECCODIGO": "008103"
+          }
+        },
+        {
+          "attributes": {
+            "MANCODIGO": "008103002",
+            "SECCODIGO": "008103"
+          }
+        },
+        {
+          "attributes": {
+            "MANCODIGO": "008103003",
+            "SECCODIGO": "008103"
+          }
+        },
+        {
+          "attributes": {
+            "MANCODIGO": "008103004",
+            "SECCODIGO": "008103"
+          }
+        },
+        {
+          "attributes": {
+            "MANCODIGO": "008103005",
+            "SECCODIGO": "008103"
+          }
+        },
+        {
+          "attributes": {
+            "MANCODIGO": "008103006",
+            "SECCODIGO": "008103"
+          }
+        },
+        {
+          "attributes": {
+            "MANCODIGO": "008103007",
+            "SECCODIGO": "008103"
+          }
+        },
+        {
+          "attributes": {
+            "MANCODIGO": "008103008",
+            "SECCODIGO": "008103"
+          }
+        },
+        {
+          "attributes": {
+            "MANCODIGO": "008103009",
+            "SECCODIGO": "008103"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "lote_merced_conteo",
+    "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer/0/query?where=MANZCODIGO+LIKE+%27008103%25%27&returnCountOnly=true&f=json",
+    "consulta_utc": "2026-11-30T01:29:26.272921+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "bytes": 13,
+    "sha256": "e8972a95fd9acfd6bf5ca2fe607dff6840a66e0af1bb4f27e7fea77d31e1cd32",
+    "content_type": "application/json; charset=UTF-8",
+    "archivo": "evidencias/lote_merced_conteo.json",
+    "resumen": {
+      "count": 125
+    }
+  },
+  {
+    "id": "construccion_merced_conteo",
+    "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/construccion/MapServer/0/query?where=LOTECODIGO+LIKE+%27008103%25%27&returnCountOnly=true&f=json",
+    "consulta_utc": "2026-11-30T01:29:26.330372+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "bytes": 13,
+    "sha256": "67e28de17bf6003d8314e1873654b77fa1a38d693190382bb11d5970678bf2af",
+    "content_type": "application/json; charset=UTF-8",
+    "archivo": "evidencias/construccion_merced_conteo.json",
+    "resumen": {
+      "count": 516
+    }
+  },
+  {
+    "id": "sector_merced_exacto",
+    "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/sectorcatastral/MapServer/0/query?where=SCACODIGO%3D%27008103%27&outFields=SCACODIGO%2CSCANOMBRE%2CSCATIPO&returnGeometry=true&outSR=4326&f=geojson",
+    "consulta_utc": "2026-11-30T01:29:26.491037+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "bytes": 7279,
+    "sha256": "e3eea5626be2f37b52a18e28f2058c1fb976645384a6b7932d8a0602b7b349ba",
+    "content_type": "application/geo+json; charset=UTF-8",
+    "archivo": "evidencias/sector_merced_exacto.geojson",
+    "resumen": [
+      {
+        "SCACODIGO": "008103",
+        "SCANOMBRE": "LA MERCED",
+        "SCATIPO": 0
+      }
+    ]
+  },
+  {
+    "id": "catalogo_base_pdf",
+    "url": "https://ideca.gov.co/sites/default/files/CO_UAECD_BASE_CATASTRAL.pdf",
+    "consulta_utc": "2026-11-30T01:30:13.092636+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "content_type": "application/pdf",
+    "content_length": "932483",
+    "content_range": null,
+    "bytes": 932483,
+    "sha256": "d01d7146556ff3d4c74b6ea065984cff458d1df7def1f40011be9a469c3de0f1",
+    "archivo": "evidencias/catalogo_base_pdf.pdf"
+  },
+  {
+    "id": "localidad_servicio",
+    "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/ordenamientoterritorial/localidad/MapServer?f=pjson",
+    "consulta_utc": "2026-11-30T01:30:13.093326+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "content_type": "text/plain; charset=UTF-8",
+    "content_length": "4567",
+    "content_range": null,
+    "bytes": 4567,
+    "sha256": "f4ec8538cd60aa22ca55cdd393c2f3b5fea0663456c856382f941da6f46e233d",
+    "archivo": "evidencias/localidad_servicio.json",
+    "resumen": {
+      "layers": [
+        {
+          "id": 0,
+          "name": "Localidad",
+          "parentLayerId": -1,
+          "defaultVisibility": true,
+          "subLayerIds": null,
+          "minScale": 0,
+          "maxScale": 0,
+          "type": "Feature Layer",
+          "geometryType": "esriGeometryPolygon",
+          "supportsDynamicLegends": true
+        }
+      ],
+      "spatialReference": {
+        "wkid": 4326,
+        "latestWkid": 4326,
+        "xyTolerance": 8.983152841195215e-09,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -400,
+        "falseY": -400,
+        "xyUnits": 999999999.9999999,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      },
+      "documentInfo": {
+        "Title": "Localidad",
+        "Author": "",
+        "Comments": "División política, administrativa y territorial municipal, con competencias claras y criterios de financiación y aplicación de recursos, creada con el fin de atender de manera más eficaz las necesidades de esa porción del territorio.",
+        "Subject": "División política, administrativa y territorial municipal, con competencias claras y criterios de financiación y aplicación de recursos, creada con el fin de atender de manera más eficaz las necesidades de esa porción del territorio.",
+        "Category": "",
+        "Version": "3.3.0",
+        "AntialiasingMode": "None",
+        "TextAntialiasingMode": "Force",
+        "Keywords": "Entidad territorial,División político-administrativa municipal,localidad"
+      }
+    }
+  },
+  {
+    "id": "ckan_localidad_oficial",
+    "url": "https://datosabiertos.bogota.gov.co/api/3/action/package_show?id=localidad-bogota-d-c",
+    "consulta_utc": "2026-11-30T01:30:13.093728+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "content_type": "application/json;charset=utf-8",
+    "content_length": "10699",
+    "content_range": null,
+    "bytes": 10699,
+    "sha256": "839468213d552c0b80b2151e7b9655b681400468c6a90b1567380d31165e61c1",
+    "archivo": "evidencias/ckan_localidad_oficial.json",
+    "resumen": {
+      "title": "Localidad. Bogotá D.C",
+      "inf_citation_date": "2022-08-05",
+      "ref_systems": "EPSG 4686 MAGNA-SIRGAS geographic 2D - 4686",
+      "license_id": "CC-BY-4.0",
+      "organization": {
+        "id": "a9039d0c-4f3d-4e56-ab8b-dc72bbce8f3e",
+        "name": "secretaria-distrital-de-planeacion",
+        "title": "Secretaría Distrital de Planeación - SDP",
+        "type": "organization",
+        "description": "",
+        "image_url": "2019-04-04-231226.890721secpla.png",
+        "created": "2017-09-15T09:38:54.784481",
+        "is_organization": true,
+        "approval_status": "approved",
+        "state": "active"
+      }
+    }
+  },
+  {
+    "id": "backup_cabecera_parcial",
+    "url": "https://datosabiertos.bogota.gov.co/dataset/e4f2dba4-d0a1-4ddc-a47b-a1adc6ef8b48/resource/451fa399-0c2c-4f60-8f2c-90ad1ac2f9e4/download/bd_uaecd_2026.backup",
+    "consulta_utc": "2026-11-30T01:30:13.094066+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 206,
+    "content_type": "application/octet-stream",
+    "content_length": "262144",
+    "content_range": "bytes 0-262143/868922794",
+    "bytes": 262144,
+    "sha256": "70d55e2da07c7e11c1aab1488f0ff2330be18c5882a438377dd91388fb57f5e7",
+    "archivo": "evidencias/backup_cabecera_parcial.bin",
+    "firma_inicial": "b'PGDMP\\x01\\x0f\\x00\\x04\\x08\\x01\\x01\\x00\\x04\\x00'",
+    "nota": "Cabecera parcial para inspección; no es un respaldo completo ni restaurable."
+  },
+  {
+    "id": "licencia_ccby",
+    "url": "https://creativecommons.org/licenses/by/4.0/deed.es",
+    "consulta_utc": "2026-11-30T01:30:13.094418+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "content_type": "text/html",
+    "content_length": null,
+    "content_range": null,
+    "bytes": 33209,
+    "sha256": "3e8561d299744d1ab5f63368fa1bcca7f58c1689cb5e873278bbbf05953623eb",
+    "archivo": "evidencias/licencia_ccby.html"
+  },
+  {
+    "id": "licencia_ccbysa",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.es",
+    "consulta_utc": "2026-11-30T01:30:13.498182+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "content_type": "text/html",
+    "content_length": null,
+    "content_range": null,
+    "bytes": 36835,
+    "sha256": "bebe956722a1ce03dc4c22e32feab6b4ae7c54014b813d38363d2df5f6b9de5f",
+    "archivo": "evidencias/licencia_ccbysa.html"
+  },
+  {
+    "id": "manzana_merced_geojson",
+    "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/manzana/MapServer/0/query?where=SECCODIGO%3D%27008103%27&outFields=MANCODIGO%2CSECCODIGO&returnGeometry=true&outSR=4326&f=geojson",
+    "consulta_utc": "2026-11-30T01:30:13.517268+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "content_type": "application/geo+json; charset=UTF-8",
+    "content_length": "78340",
+    "content_range": null,
+    "bytes": 78340,
+    "sha256": "4cd7ff497315da723c01e0b52d0cc54b8cbca10aac100ffb52ff279e093ddcfd",
+    "archivo": "evidencias/manzana_merced_geojson.geojson",
+    "features": 9
+  },
+  {
+    "id": "localidad_capa_metadata",
+    "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/ordenamientoterritorial/localidad/MapServer/0?f=pjson",
+    "fecha_sesion": "2026-11-29",
+    "consulta_utc": "2026-11-30T01:30:57.885721+00:00",
+    "http": 200,
+    "bytes": 30216,
+    "sha256": "b555856ebaec3213fce3eccd5439eb9dca7191ebbeefd09bc899e5ef2ecc3d20",
+    "archivo": "evidencias/localidad_capa_metadata.json"
+  },
+  {
+    "id": "localidad_merced_interseccion",
+    "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/ordenamientoterritorial/localidad/MapServer/0/query?where=1%3D1&geometry=%7B%22rings%22%3A+%5B%5B%5B-74.06476739700003%2C+4.6215879449999875%5D%2C+%5B-74.06476558100002%2C+4.62158935299999%5D%2C+%5B-74.06476531800001%2C+4.621589556999993%5D%2C+%5B-74.06476529100001%2C+4.621589577999998%5D%2C+%5B-74.06476315700002%2C+4.621591185%5D%2C+%5B-74.06476121600002%2C+4.621592709000026%5D%2C+%5B-74.064761079%2C+4.621592814999985%5D%2C+%5B-74.06475901300001%2C+4.621594437999988%5D%2C+%5B-74.06475728499998%2C+4.621596012999987%5D%2C+%5B-74.06475702900002%2C+4.6215962439999885%5D%2C+%5B-74.06475698499997%2C+4.62159628400002%5D%2C+%5B-74.06475494900002%2C+4.621598052000024%5D%2C+%5B-74.06475464099998%2C+4.621598329999983%5D%2C+%5B-74.06475288600001%2C+4.621599860999993%5D%2C+%5B-74.06475099400001%2C+4.621601668999972%5D%2C+%5B-74.06474941800002%2C+4.6216032510000105%5D%2C+%5B-74.064749189%2C+4.621603474999972%5D%2C+%5B-74.064749103%2C+4.621603558999993%5D%2C+%5B-74.06474727099999%2C+4.62160546299998%5D%2C+%5B-74.06474550299998%2C+4.621607369000003%5D%2C+%5B-74.06474543799999%2C+4.621607439000002%5D%2C+%5B-74.06474381200002%2C+4.6216092010000125%5D%2C+%5B-74.06474361099998%2C+4.621609417000002%5D%2C+%5B-74.06474343899998%2C+4.621609610000007%5D%2C+%5B-74.06474279499997%2C+4.621610255999997%5D%2C+%5B-74.064741895%2C+4.621611342999984%5D%2C+%5B-74.06474184799998%2C+4.621611394000013%5D%2C+%5B-74.064740363%2C+4.621612966999976%5D%2C+%5B-74.06473811000001%2C+4.621615769000016%5D%2C+%5B-74.06473706499997%2C+4.621617167000011%5D%2C+%5B-74.064736713%2C+4.621617608999998%5D%2C+%5B-74.064735692%2C+4.621618943999977%5D%2C+%5B-74.06473514100003%2C+4.621619658999975%5D%2C+%5B-74.06473509099999%2C+4.621619726000006%5D%2C+%5B-74.06473347500003%2C+4.6216219149999915%5D%2C+%5B-74.06473192599998%2C+4.621624033999979%5D%2C+%5B-74.064731628%2C+4.621624490999977%5D%2C+%5B-74.06473036199998%2C+4.6216262539999775%5D%2C+%5B-74.064729011%2C+4.621628423000004%5D%2C+%5B-74.06472896999998%2C+4.621628482999995%5D%2C+%5B-74.06472747800001%2C+4.621630682999978%5D%2C+%5B-74.06472651000001%2C+4.621632365999972%5D%2C+%5B-74.06472608399997%2C+4.621633072999998%5D%2C+%5B-74.06472477199998%2C+4.621635292000008%5D%2C+%5B-74.06472474700001%2C+4.621635335000008%5D%2C+%5B-74.06472341900002%2C+4.621637647999989%5D%2C+%5B-74.06472216200001%2C+4.621639992999974%5D%2C+%5B-74.064721813%2C+4.621640693000018%5D%2C+%5B-74.06472094100002%2C+4.621642393999991%5D%2C+%5B-74.064720878%2C+4.621642517999987%5D%2C+%5B-74.06471846800002%2C+4.621647224000014%5D%2C+%5B-74.064717212%2C+4.621649396999999%5D%2C+%5B-74.06471717199997%2C+4.621649471000012%5D%2C+%5B-74.064716121%2C+4.62165193200002%5D%2C+%5B-74.06471513399998%2C+4.6216543649999835%5D%2C+%5B-74.064714143%2C+4.621656805999976%5D%2C+%5B-74.06471315099998%2C+4.621659336999983%5D%2C+%5B-74.06471251099998%2C+4.6216613240000015%5D%2C+%5B-74.06471233299999%2C+4.621661866000011%5D%2C+%5B-74.06471231799998%2C+4.6216619030000174%5D%2C+%5B-74.06471134899999%2C+4.621664398999997%5D%2C+%5B-74.06471025399998%2C+4.621668272000022%5D%2C+%5B-74.06470995900003%2C+4.621669239000028%5D%2C+%5B-74.06470984999999%2C+4.621669597999983%5D%2C+%5B-74.06470929%2C+4.621671676000005%5D%2C+%5B-74.064709214%2C+4.62167195699999%5D%2C+%5B-74.064709182%2C+4.621672079999996%5D%2C+%5B-74.06470914599998%2C+4.621672209999986%5D%2C+%5B-74.06470907699997%2C+4.621672460000013%5D%2C+%5B-74.06470902299998%2C+4.621672656999976%5D%2C+%5B-74.064709161%2C+4.6216727940000055%5D%2C+%5B-74.06470882500003%2C+4.621674443000018%5D%2C+%5B-74.06470869399999%2C+4.62167494900001%5D%2C+%5B-74.06470805999999%2C+4.621677562000002%5D%2C+%5B-74.06470779799997%2C+4.621678777%5D%2C+%5B-74.064707473%2C+4.6216801269999905%5D%2C+%5B-74.06470733999998%2C+4.621680900000001%5D%2C+%5B-74.06470693400001%2C+4.621682787999987%5D%2C+%5B-74.064706511%2C+4.621685470999978%5D%2C+%5B-74.06470630000001%2C+4.621686592000003%5D%2C+%5B-74.064705941%2C+4.621688081000002%5D%2C+%5B-74.06470558000001%2C+4.621690703000013%5D%2C+%5B-74.06470548200002%2C+4.621692129999985%5D%2C+%5B-74.06470531299999%2C+4.621693380000011%5D%2C+%5B-74.06470502600001%2C+4.621695573000011%5D%2C+%5B-74.06470494899997%2C+4.621696036000003%5D%2C+%5B-74.06470492199998%2C+4.621696439000004%5D%2C+%5B-74.06470467999998%2C+4.621698746999982%5D%2C+%5B-74.064704468%2C+4.621701432000009%5D%2C+%5B-74.06470437000002%2C+4.621703296000021%5D%2C+%5B-74.06470432399999%2C+4.621704082000008%5D%2C+%5B-74.064704323%2C+4.621704114000011%5D%2C+%5B-74.06470418599997%2C+4.621706727999992%5D%2C+%5B-74.06470413599999%2C+4.621708601000023%5D%2C+%5B-74.064704135%2C+4.621708651000006%5D%2C+%5B-74.06470411499998%2C+4.621709411999973%5D%2C+%5B-74.06470411499998%2C+4.621712095000021%5D%2C+%5B-74.06470411499998%2C+4.621714778000012%5D%2C+%5B-74.06470418499998%2C+4.621717461999992%5D%2C+%5B-74.06470430500002%2C+4.621719770000027%5D%2C+%5B-74.06470431899999%2C+4.621720080999978%5D%2C+%5B-74.06470432200001%2C+4.621720145999973%5D%2C+%5B-74.06470446499998%2C+4.621722829000021%5D%2C+%5B-74.06470467600002%2C+4.621725513000001%5D%2C+%5B-74.064704887%2C+4.621728196999982%5D%2C+%5B-74.06470523899998%2C+4.621730809999974%5D%2C+%5B-74.064705543%2C+4.621733139000014%5D%2C+%5B-74.064705581%2C+4.621733458999984%5D%2C+%5B-74.06470558500001%2C+4.621733494000011%5D%2C+%5B-74.06470593900002%2C+4.621736175000024%5D%2C+%5B-74.06470637199999%2C+4.621738791999974%5D%2C+%5B-74.064706838%2C+4.621741322999981%5D%2C+%5B-74.064706855%2C+4.621741402999987%5D%2C+%5B-74.06470755999999%2C+4.6217448630000035%5D%2C+%5B-74.06470931899997%2C+4.621748748000016%5D%2C+%5B-74.06471255500003%2C+4.6217503020000095%5D%2C+%5B-74.06471529999999%2C+4.621751785000015%5D%2C+%5B-74.065053137%2C+4.621820397000022%5D%2C+%5B-74.06513122299998%2C+4.621836287000008%5D%2C+%5B-74.06503011500001%2C+4.622100408999984%5D%2C+%5B-74.06495261100002%2C+4.622357935000025%5D%2C+%5B-74.06486573900003%2C+4.622614014000021%5D%2C+%5B-74.06645426300003%2C+4.623174823999989%5D%2C+%5B-74.06657205200003%2C+4.622767517999989%5D%2C+%5B-74.06681617700002%2C+4.622052793000023%5D%2C+%5B-74.06698639899997%2C+4.621616567999979%5D%2C+%5B-74.06711254700002%2C+4.621371610999972%5D%2C+%5B-74.067149761%2C+4.621299662000013%5D%2C+%5B-74.06748812500001%2C+4.62049003300001%5D%2C+%5B-74.06770889%2C+4.620008163000023%5D%2C+%5B-74.067745565%2C+4.619923918999973%5D%2C+%5B-74.06602394800001%2C+4.618930647000013%5D%2C+%5B-74.06606945300001%2C+4.618824258000018%5D%2C+%5B-74.06608612399998%2C+4.618780598000001%5D%2C+%5B-74.06588370600002%2C+4.61873420400002%5D%2C+%5B-74.065676236%2C+4.618750089999992%5D%2C+%5B-74.06565406599998%2C+4.618824211000003%5D%2C+%5B-74.06551582499998%2C+4.619254565000006%5D%2C+%5B-74.06535109499998%2C+4.619714746%5D%2C+%5B-74.06521566599997%2C+4.619974253000009%5D%2C+%5B-74.06512221899999%2C+4.620215598000016%5D%2C+%5B-74.06497858900002%2C+4.6204926409999985%5D%2C+%5B-74.064842892%2C+4.620735878000005%5D%2C+%5B-74.06466288600001%2C+4.620844782000006%5D%2C+%5B-74.06444658599997%2C+4.620869345000017%5D%2C+%5B-74.064174175%2C+4.620778556999994%5D%2C+%5B-74.06402905499999%2C+4.620700078000027%5D%2C+%5B-74.06391744000001%2C+4.620681353000009%5D%2C+%5B-74.063820598%2C+4.620674381000015%5D%2C+%5B-74.06361754400001%2C+4.620675984999991%5D%2C+%5B-74.063499348%2C+4.620693598000003%5D%2C+%5B-74.063397098%2C+4.620712658999992%5D%2C+%5B-74.06339043100002%2C+4.620719800000018%5D%2C+%5B-74.06334727699999%2C+4.6207380540000145%5D%2C+%5B-74.06331160000002%2C+4.620763088999979%5D%2C+%5B-74.064174031%2C+4.621249605000003%5D%2C+%5B-74.06462731800002%2C+4.621496706000016%5D%2C+%5B-74.06466785499998%2C+4.621506564000015%5D%2C+%5B-74.06470839299999%2C+4.621513619999973%5D%2C+%5B-74.06475884100001%2C+4.621517874000006%5D%2C+%5B-74.06481064100001%2C+4.621522038000023%5D%2C+%5B-74.06487631300001%2C+4.621524847999979%5D%2C+%5B-74.064841984%2C+4.621585046999996%5D%2C+%5B-74.06483751799999%2C+4.621585439%5D%2C+%5B-74.06483468800002%2C+4.621585664999998%5D%2C+%5B-74.06483262799998%2C+4.621585723999999%5D%2C+%5B-74.06482621800001%2C+4.6215858589999925%5D%2C+%5B-74.06481883499998%2C+4.621586858000001%5D%2C+%5B-74.064792796%2C+4.621587752999972%5D%2C+%5B-74.064770275%2C+4.621585943000014%5D%2C+%5B-74.06477022000001%2C+4.62158598100001%5D%2C+%5B-74.06476958399998%2C+4.621586397999977%5D%2C+%5B-74.06476863799998%2C+4.621587071000022%5D%2C+%5B-74.06476739700003%2C+4.6215879449999875%5D%5D%5D%2C+%22spatialReference%22%3A+%7B%22wkid%22%3A+4326%7D%7D&geometryType=esriGeometryPolygon&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=LOCCODIGO%2CLOCNOMBRE&returnGeometry=false&f=json",
+    "consulta_utc": "2026-11-30T01:31:28.105121+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "bytes": 419,
+    "sha256": "0585194c5839ff9c93e9344f7c0364778748394df583303b9864711fa07e92f7",
+    "content_type": "application/json; charset=UTF-8",
+    "archivo": "evidencias/localidad_merced_interseccion.json",
+    "resumen": {
+      "error": null,
+      "exceededTransferLimit": null,
+      "registros": [
+        {
+          "LOCCODIGO": "03",
+          "LOCNOMBRE": "SANTA FE"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lote_merced_muestra",
+    "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer/0/query?where=MANZCODIGO+LIKE+%27008103%25%27&outFields=LOTCODIGO%2CMANZCODIGO%2CLOTUPREDIA&returnGeometry=true&outSR=4326&orderByFields=LOTCODIGO&resultRecordCount=3&f=geojson",
+    "consulta_utc": "2026-11-30T01:31:28.105701+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "bytes": 2683,
+    "sha256": "ece5fe82aa4ff3a20e888ea837642ca78f1d7df63fccf3b6d8dcb41ff6bfeba4",
+    "content_type": "application/geo+json; charset=UTF-8",
+    "archivo": "evidencias/lote_merced_muestra.geojson",
+    "resumen": {
+      "error": null,
+      "exceededTransferLimit": true,
+      "registros": [
+        {
+          "LOTCODIGO": "008103001001",
+          "MANZCODIGO": "008103001",
+          "LOTUPREDIA": 1
+        },
+        {
+          "LOTCODIGO": "008103001002",
+          "MANZCODIGO": "008103001",
+          "LOTUPREDIA": 1
+        },
+        {
+          "LOTCODIGO": "008103001003",
+          "MANZCODIGO": "008103001",
+          "LOTUPREDIA": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "construccion_merced_muestra",
+    "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/construccion/MapServer/0/query?where=LOTECODIGO+LIKE+%27008103%25%27&outFields=CONCODIGO%2CLOTECODIGO%2CCONNPISOS%2CCONALTURA&returnGeometry=true&outSR=4326&orderByFields=CONCODIGO&resultRecordCount=3&f=geojson",
+    "consulta_utc": "2026-11-30T01:31:28.106193+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "bytes": 2161,
+    "sha256": "2e8ae7a04a8fc7fb50f47b6f50e32f46ff6a5deb62ec50c1a3184a71bbad1506",
+    "content_type": "application/geo+json; charset=UTF-8",
+    "archivo": "evidencias/construccion_merced_muestra.geojson",
+    "resumen": {
+      "error": null,
+      "exceededTransferLimit": true,
+      "registros": [
+        {
+          "CONCODIGO": "0081030010010000000000000",
+          "LOTECODIGO": "008103001001",
+          "CONNPISOS": 0,
+          "CONALTURA": -1
+        },
+        {
+          "CONCODIGO": "0081030010010000000000000",
+          "LOTECODIGO": "008103001001",
+          "CONNPISOS": 1,
+          "CONALTURA": -1
+        },
+        {
+          "CONCODIGO": "0081030010010000000000000",
+          "LOTECODIGO": "008103001001",
+          "CONNPISOS": 3,
+          "CONALTURA": -1
+        }
+      ]
+    }
+  },
+  {
+    "id": "licencia_manzana_html",
+    "url": "https://ideca.gov.co/mapas/mapas-tematicos/manzana",
+    "consulta_utc": "2026-11-30T01:31:28.106500+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "bytes": 65418,
+    "sha256": "fd19ea713de373e7614745506809918f08b3eb370e3b72f1199d952130d06b5a",
+    "content_type": "text/html; charset=utf-8",
+    "archivo": "evidencias/licencia_manzana_html.html"
+  },
+  {
+    "id": "catalogo_manzana_pdf",
+    "url": "https://ideca.gov.co/sites/default/files/CO_Manzana_MR.pdf",
+    "consulta_utc": "2026-11-30T01:31:28.106821+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "bytes": 1836285,
+    "sha256": "745724cf0811b12114421b8b45dc45f78b2d30486c862cbf521531808551f60f",
+    "content_type": "application/pdf",
+    "archivo": "evidencias/catalogo_manzana_pdf.pdf"
+  },
+  {
+    "id": "alcaldia_barrios_html",
+    "url": "https://santafe.gobiernobogota.gov.co/content/upz-barrios-y-veredas",
+    "consulta_utc": "2026-11-30T01:32:44.739670+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "bytes": 41386,
+    "sha256": "ba45988ac57f90bb34ccdc7c1d9b42422a5d9459552d05bcd930e39e93a113f3",
+    "content_type": "text/html; charset=utf-8",
+    "archivo": "evidencias/alcaldia_barrios_html.html"
+  },
+  {
+    "id": "pgadmin_geometry_html",
+    "url": "https://www.pgadmin.org/docs/pgadmin4/9.19/editgrid.html",
+    "consulta_utc": "2026-11-30T01:32:44.740129+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "bytes": 49214,
+    "sha256": "52e715f12fca304653dcb56f1030ab141e557b83b6492728cc0591712e5000f7",
+    "content_type": "text/html; charset=utf-8",
+    "archivo": "evidencias/pgadmin_geometry_html.html"
+  },
+  {
+    "id": "pgadmin_restore_html",
+    "url": "https://www.pgadmin.org/docs/pgadmin4/9.19/restore_dialog.html",
+    "consulta_utc": "2026-11-30T01:32:44.740522+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "bytes": 46480,
+    "sha256": "b828b1bacb2abf36e63c6b424124717053460eaadf658ab32802dd357e00f8b6",
+    "content_type": "text/html; charset=utf-8",
+    "archivo": "evidencias/pgadmin_restore_html.html"
+  },
+  {
+    "id": "qgis_importacion_html",
+    "url": "https://docs.qgis.org/3.44/en/docs/user_manual/plugins/core_plugins/plugins_db_manager.html",
+    "consulta_utc": "2026-11-30T01:32:44.740832+00:00",
+    "fecha_sesion": "2026-11-29",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "gdal_postgresql_html",
+    "url": "https://gdal.org/en/stable/drivers/vector/pg.html",
+    "consulta_utc": "2026-11-30T01:32:44.741200+00:00",
+    "fecha_sesion": "2026-11-29",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "postgis_area_html",
+    "url": "https://postgis.net/docs/ST_Area.html",
+    "consulta_utc": "2026-11-30T01:32:45.213735+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "bytes": 14270,
+    "sha256": "99be6118920d7d26eeb2e0a34747f36e5bc50d71a47f8109f0fe914692040f72",
+    "content_type": "text/html",
+    "archivo": "evidencias/postgis_area_html.html"
+  },
+  {
+    "id": "postgis_transform_html",
+    "url": "https://postgis.net/docs/ST_Transform.html",
+    "consulta_utc": "2026-11-30T01:32:45.231361+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "bytes": 22815,
+    "sha256": "766a7cf3e0dd6f7d79ce15ad4b71215a4fd39a5c859b33b6b355e2cba65db47f",
+    "content_type": "text/html",
+    "archivo": "evidencias/postgis_transform_html.html"
+  },
+  {
+    "id": "pg_restore_html",
+    "url": "https://www.postgresql.org/docs/current/app-pgrestore.html",
+    "consulta_utc": "2026-11-30T01:32:45.444139+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "bytes": 60733,
+    "sha256": "e7e809b2631ebcd88f6b1c5b010f5862ba11c9decbe3b8a92b442894501e313b",
+    "content_type": "text/html; charset=utf-8",
+    "archivo": "evidencias/pg_restore_html.html"
+  },
+  {
+    "id": "wfs_manzana_capabilities",
+    "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/catastro/manzana/MapServer/WFSServer?request=GetCapabilities&service=WFS",
+    "consulta_utc": "2026-11-30T01:32:45.668044+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "bytes": 13663,
+    "sha256": "f48bcd3f801aecfc7b3fd374af454ed2f9d2cfd51f656e4acedf751789413eb9",
+    "content_type": "text/xml; charset=UTF-8",
+    "archivo": "evidencias/wfs_manzana_capabilities.xml",
+    "firma": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<wfs:WFS_Capabilities\n  xmlns=\"http://www.opengis.n"
+  },
+  {
+    "id": "wms_manzana_capabilities",
+    "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/catastro/manzana/MapServer/WMSServer?request=GetCapabilities&service=WMS",
+    "consulta_utc": "2026-11-30T01:32:45.708822+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "bytes": 6107,
+    "sha256": "eac0bc00a45de715cc6aef0cd89e86b3bfa6d992a56615f68f350f5b07e6e7a9",
+    "content_type": "text/xml",
+    "archivo": "evidencias/wms_manzana_capabilities.xml",
+    "firma": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<WMS_Capabilities version=\"1.3.0\"\n  xmlns=\"http://w"
+  },
+  {
+    "id": "lote_merced_atributos",
+    "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer/0/query?returnGeometry=false&f=json&resultRecordCount=2000&where=MANZCODIGO+LIKE+%27008103%25%27&outFields=OBJECTID%2CLOTCODIGO%2CMANZCODIGO%2CLOTUPREDIA",
+    "consulta_utc": "2026-11-30T01:33:38.238055+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "bytes": 13537,
+    "sha256": "dee51fb1d4473dc3d3936662b6a39ca58c3914b825d4a6e63a5a72f22641d35e",
+    "archivo": "evidencias/lote_merced_atributos.json"
+  },
+  {
+    "id": "construccion_merced_atributos",
+    "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/construccion/MapServer/0/query?returnGeometry=false&f=json&resultRecordCount=2000&where=LOTECODIGO+LIKE+%27008103%25%27&outFields=OBJECTID%2CCONCODIGO%2CLOTECODIGO%2CCONNPISOS%2CCONALTURA",
+    "consulta_utc": "2026-11-30T01:33:38.335303+00:00",
+    "fecha_sesion": "2026-11-29",
+    "http": 200,
+    "bytes": 70376,
+    "sha256": "6de981972f1a981d3cab83aca8f365cf6fa732178cc48b467c9ce2029ee16b55",
+    "archivo": "evidencias/construccion_merced_atributos.json"
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "fecha_utc": "2026-12-01T13:39:45.204Z",
+  "origen": "Navegador real sobre servidor Waitress local 127.0.0.1:5055",
+  "validacion_area_cero_observada": true,
+  "registro_confirmado_observado": true,
+  "busqueda_codigo_observada": true,
+  "busqueda_direccion_observada": true,
+  "codigo_ensayo": "ACAD-P-990005002",
+  "direccion_ensayo": "DIRECCIÓN ACADÉMICA DEMOSTRACIÓN NAVEGADOR F05 (FICTICIA)",
+  "area_m2": "125.50",
+  "fuente_observada": "ACAD_REGISTRO_MANUAL_V1",
+  "layout": {
+    "ancho": 678,
+    "anchoDocumento": 678,
+    "filasResultados": 1,
+    "tablaDesplazable": true
+  },
+  "alcance_visual": "Ancho normal del panel; no se redimensionó para simular otro dispositivo",
+  "capturas": [
+    "01_listado.jpg",
+    "02_formulario.jpg",
+    "03_validacion.jpg",
+    "04_registro_confirmado.jpg"
+  ],
+  "nota": "Capturas originales de ensayos reales; el registro se confirmó por otra conexión y se retiró de forma controlada.",
+  "persistencia_conexion_independiente": {
+    "confirmada": true,
+    "fila": [
+      37,
+      "ACAD-P-990005002",
+      "DIRECCIÓN ACADÉMICA DEMOSTRACIÓN NAVEGADOR F05 (FICTICIA)",
+      "125.50",
+      "008103001",
+      "ACAD_REGISTRO_MANUAL_V1"
+    ]
+  },
+  "registro_ensayo_retirado": true,
+  "muestra_original_conservada": true,
+  "capturas_sha256": {
+    "01_listado.jpg": "73a00ba8e73af46f5977ed7928648bd3566c8c72f714c835fd8d8ad4f4363dbf",
+    "02_formulario.jpg": "6fe9bf146cbee911bfda39433977e5c36bd046c3ce69a26484bc2c92dd862dba",
+    "03_validacion.jpg": "b5b585cad1a7e2b3fd09930e15654682cc22b801bec0480aae2ef25c8fd65f7d",
+    "04_registro_confirmado.jpg": "36bf5f1b37f239671282e8ea6984bec7d5e95451c92367a8f073bc8040311331"
+  }
+}

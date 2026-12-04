@@ -1,0 +1,244 @@
+{
+  "naturaleza": "SINTETICA",
+  "advertencia": "Datos ficticios académicos. No representan inmuebles ni avalúos oficiales de La Merced.",
+  "version_generador": "1.0",
+  "semilla": 8103,
+  "metodo": "Random(8103) con áreas en centésimas; valor académico = área terreno*1500000 + suma áreas construidas*1100000 COP. Coeficientes arbitrarios académicos, no estimaciones del mercado.",
+  "usos": [
+    {
+      "codigo": "RESIDENCIAL",
+      "nombre": "Residencial"
+    },
+    {
+      "codigo": "COMERCIAL",
+      "nombre": "Comercial"
+    },
+    {
+      "codigo": "INSTITUCIONAL",
+      "nombre": "Institucional"
+    },
+    {
+      "codigo": "MIXTO",
+      "nombre": "Mixto"
+    }
+  ],
+  "predios": [
+    {
+      "codigo_predio": "ACAD-P-0001",
+      "direccion": "DIRECCIÓN ACADÉMICA M001-P01 (FICTICIA)",
+      "codigo_manzana": "008103001",
+      "area_terreno_m2": "301.79"
+    },
+    {
+      "codigo_predio": "ACAD-P-0002",
+      "direccion": "DIRECCIÓN ACADÉMICA M001-P02 (FICTICIA)",
+      "codigo_manzana": "008103001",
+      "area_terreno_m2": "322.17"
+    },
+    {
+      "codigo_predio": "ACAD-P-0003",
+      "direccion": "DIRECCIÓN ACADÉMICA M001-P03 (FICTICIA)",
+      "codigo_manzana": "008103001",
+      "area_terreno_m2": "280.57"
+    },
+    {
+      "codigo_predio": "ACAD-P-0004",
+      "direccion": "DIRECCIÓN ACADÉMICA M001-P04 (FICTICIA)",
+      "codigo_manzana": "008103001",
+      "area_terreno_m2": "278.75"
+    },
+    {
+      "codigo_predio": "ACAD-P-0005",
+      "direccion": "DIRECCIÓN ACADÉMICA M001-P05 (FICTICIA)",
+      "codigo_manzana": "008103001",
+      "area_terreno_m2": "239.19"
+    },
+    {
+      "codigo_predio": "ACAD-P-0006",
+      "direccion": "DIRECCIÓN ACADÉMICA M002-P01 (FICTICIA)",
+      "codigo_manzana": "008103002",
+      "area_terreno_m2": "237.92"
+    },
+    {
+      "codigo_predio": "ACAD-P-0007",
+      "direccion": "DIRECCIÓN ACADÉMICA M002-P02 (FICTICIA)",
+      "codigo_manzana": "008103002",
+      "area_terreno_m2": "257.54"
+    },
+    {
+      "codigo_predio": "ACAD-P-0008",
+      "direccion": "DIRECCIÓN ACADÉMICA M002-P03 (FICTICIA)",
+      "codigo_manzana": "008103002",
+      "area_terreno_m2": "278.21"
+    },
+    {
+      "codigo_predio": "ACAD-P-0009",
+      "direccion": "DIRECCIÓN ACADÉMICA M002-P04 (FICTICIA)",
+      "codigo_manzana": "008103002",
+      "area_terreno_m2": "295.52"
+    },
+    {
+      "codigo_predio": "ACAD-P-0010",
+      "direccion": "DIRECCIÓN ACADÉMICA M002-P05 (FICTICIA)",
+      "codigo_manzana": "008103002",
+      "area_terreno_m2": "283.89"
+    },
+    {
+      "codigo_predio": "ACAD-P-0011",
+      "direccion": "DIRECCIÓN ACADÉMICA M003-P01 (FICTICIA)",
+      "codigo_manzana": "008103003",
+      "area_terreno_m2": "289.94"
+    },
+    {
+      "codigo_predio": "ACAD-P-0012",
+      "direccion": "DIRECCIÓN ACADÉMICA M003-P02 (FICTICIA)",
+      "codigo_manzana": "008103003",
+      "area_terreno_m2": "239.96"
+    },
+    {
+      "codigo_predio": "ACAD-P-0013",
+      "direccion": "DIRECCIÓN ACADÉMICA M003-P03 (FICTICIA)",
+      "codigo_manzana": "008103003",
+      "area_terreno_m2": "171.31"
+    },
+    {
+      "codigo_predio": "ACAD-P-0014",
+      "direccion": "DIRECCIÓN ACADÉMICA M003-P04 (FICTICIA)",
+      "codigo_manzana": "008103003",
+      "area_terreno_m2": "159.2"
+    },
+    {
+      "codigo_predio": "ACAD-P-0015",
+      "direccion": "DIRECCIÓN ACADÉMICA M003-P05 (FICTICIA)",
+      "codigo_manzana": "008103003",
+      "area_terreno_m2": "150.32"
+    }
+  ],
+  "construcciones": [
+    {
+      "codigo_construccion": "ACAD-C-0001",
+      "codigo_predio": "ACAD-P-0001",
+      "codigo_uso": "RESIDENCIAL",
+      "area_construida_m2": "407.71"
+    },
+    {
+      "codigo_construccion": "ACAD-C-0002",
+      "codigo_predio": "ACAD-P-0001",
+      "codigo_uso": "COMERCIAL",
+      "area_construida_m2": "83.58"
+    },
+    {
+      "codigo_construccion": "ACAD-C-0003",
+      "codigo_predio": "ACAD-P-0002",
+      "codigo_uso": "INSTITUCIONAL",
+      "area_construida_m2": "342.7"
+    },
+    {
+      "codigo_construccion": "ACAD-C-0004",
+      "codigo_predio": "ACAD-P-0006",
+      "codigo_uso": "MIXTO",
+      "area_construida_m2": "275.96"
+    },
+    {
+      "codigo_construccion": "ACAD-C-0005",
+      "codigo_predio": "ACAD-P-0007",
+      "codigo_uso": "RESIDENCIAL",
+      "area_construida_m2": "415.59"
+    },
+    {
+      "codigo_construccion": "ACAD-C-0006",
+      "codigo_predio": "ACAD-P-0011",
+      "codigo_uso": "COMERCIAL",
+      "area_construida_m2": "300.72"
+    },
+    {
+      "codigo_construccion": "ACAD-C-0007",
+      "codigo_predio": "ACAD-P-0012",
+      "codigo_uso": "INSTITUCIONAL",
+      "area_construida_m2": "353.07"
+    },
+    {
+      "codigo_construccion": "ACAD-C-0008",
+      "codigo_predio": "ACAD-P-0015",
+      "codigo_uso": "MIXTO",
+      "area_construida_m2": "141.69"
+    }
+  ],
+  "avaluos": [
+    {
+      "codigo_predio": "ACAD-P-0001",
+      "vigencia": 2026,
+      "valor_cop": "993104000.00"
+    },
+    {
+      "codigo_predio": "ACAD-P-0002",
+      "vigencia": 2026,
+      "valor_cop": "860225000.00"
+    },
+    {
+      "codigo_predio": "ACAD-P-0003",
+      "vigencia": 2026,
+      "valor_cop": "420855000.00"
+    },
+    {
+      "codigo_predio": "ACAD-P-0004",
+      "vigencia": 2026,
+      "valor_cop": "418125000.00"
+    },
+    {
+      "codigo_predio": "ACAD-P-0005",
+      "vigencia": 2026,
+      "valor_cop": "358785000.00"
+    },
+    {
+      "codigo_predio": "ACAD-P-0006",
+      "vigencia": 2026,
+      "valor_cop": "660436000.00"
+    },
+    {
+      "codigo_predio": "ACAD-P-0007",
+      "vigencia": 2026,
+      "valor_cop": "843459000.00"
+    },
+    {
+      "codigo_predio": "ACAD-P-0008",
+      "vigencia": 2026,
+      "valor_cop": "417315000.00"
+    },
+    {
+      "codigo_predio": "ACAD-P-0009",
+      "vigencia": 2026,
+      "valor_cop": "443280000.00"
+    },
+    {
+      "codigo_predio": "ACAD-P-0010",
+      "vigencia": 2026,
+      "valor_cop": "425835000.00"
+    },
+    {
+      "codigo_predio": "ACAD-P-0011",
+      "vigencia": 2026,
+      "valor_cop": "765702000.00"
+    },
+    {
+      "codigo_predio": "ACAD-P-0012",
+      "vigencia": 2026,
+      "valor_cop": "748317000.00"
+    },
+    {
+      "codigo_predio": "ACAD-P-0013",
+      "vigencia": 2026,
+      "valor_cop": "256965000.00"
+    },
+    {
+      "codigo_predio": "ACAD-P-0014",
+      "vigencia": 2026,
+      "valor_cop": "238800000.00"
+    },
+    {
+      "codigo_predio": "ACAD-P-0015",
+      "vigencia": 2026,
+      "valor_cop": "381339000.00"
+    }
+  ]
+}

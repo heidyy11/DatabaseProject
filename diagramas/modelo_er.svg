@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1700" viewBox="0 0 1680 1700">
+<rect width="1680" height="1700" fill="#fbfcfe"/>
+<defs><marker id="fin" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10" fill="#345675"/></marker></defs>
+<style>text{font-family:Segoe UI,Arial,sans-serif;fill:#19334b} .campo{font-size:14px} .titulo{font-size:15px;font-weight:600} .etiqueta{font-size:13px;paint-order:stroke;stroke:#fbfcfe;stroke-width:5px;stroke-linejoin:round}</style>
+<text x="60" y="36" font-size="25" font-weight="700">La Merced · Modelo entidad-relación</text>
+<text x="60" y="63" font-size="15">Fase 02 · Geometrías oficiales de referencia y muestra académica independiente · 2026-11-29</text>
+<path d="M 1250,160 L 1250,80 L 470,80 L 470,232 L 420,232" fill="none" stroke="#789b8b" stroke-dasharray="6 5" stroke-width="1.8" marker-end="url(#fin)"/>
+<text class="etiqueta" x="427" y="224">1 fuente → 0..N</text>
+<path d="M 1300,160 L 1300,96 L 492,96 L 492,532 L 420,532" fill="none" stroke="#789b8b" stroke-dasharray="6 5" stroke-width="1.8" marker-end="url(#fin)"/>
+<text class="etiqueta" x="427" y="524">1 fuente → 0..N</text>
+<path d="M 1350,160 L 1350,112 L 514,112 L 514,832 L 420,832" fill="none" stroke="#789b8b" stroke-dasharray="6 5" stroke-width="1.8" marker-end="url(#fin)"/>
+<text class="etiqueta" x="427" y="824">1 fuente → 0..N</text>
+<path d="M 1400,160 L 1400,128 L 536,128 L 536,1402 L 420,1402" fill="none" stroke="#789b8b" stroke-dasharray="6 5" stroke-width="1.8" marker-end="url(#fin)"/>
+<text class="etiqueta" x="427" y="1394">1 fuente → 0..N</text>
+<path d="M 1220,365 L 1190,365 L 1190,633 L 1010,633" fill="none" stroke="#789b8b" stroke-dasharray="6 5" stroke-width="1.8" marker-end="url(#fin)"/>
+<text class="etiqueta" x="1018" y="623">1 fuente → 0..N</text>
+<path d="M 1220,405 L 1168,405 L 1168,973 L 1010,973" fill="none" stroke="#789b8b" stroke-dasharray="6 5" stroke-width="1.8" marker-end="url(#fin)"/>
+<text class="etiqueta" x="1018" y="963">1 fuente → 0..N</text>
+<path d="M 1220,445 L 1146,445 L 1146,1311 L 1010,1311" fill="none" stroke="#789b8b" stroke-dasharray="6 5" stroke-width="1.8" marker-end="url(#fin)"/>
+<text class="etiqueta" x="1018" y="1301">1 fuente → 0..N</text>
+<path d="M 240.0,336 L 240.0,460" fill="none" stroke="#345675" stroke-width="1.8" marker-end="url(#fin)"/>
+<text class="etiqueta" x="252.0" y="398.0">1 → 0..N</text>
+<path d="M 240.0,636 L 240.0,760" fill="none" stroke="#345675" stroke-width="1.8" marker-end="url(#fin)"/>
+<text class="etiqueta" x="252.0" y="698.0">1 → 0..N</text>
+<path d="M 240.0,936 L 240.0,1060" fill="none" stroke="#345675" stroke-width="1.8" marker-end="url(#fin)"/>
+<text class="etiqueta" x="252.0" y="998.0">1 → 0..N</text>
+<path d="M 240.0,1170 L 240.0,1330" fill="none" stroke="#345675" stroke-width="1.8" marker-end="url(#fin)"/>
+<text class="etiqueta" x="252.0" y="1250.0">1 → 0..N</text>
+<path d="M 830.0,658 L 830.0,800" fill="none" stroke="#345675" stroke-width="1.8" marker-end="url(#fin)"/>
+<text class="etiqueta" x="842.0" y="729.0">1 → 0..N</text>
+<path d="M 420,558 L 650,558" fill="none" stroke="#345675" stroke-width="1.8" marker-end="url(#fin)"/>
+<text class="etiqueta" x="435" y="587">1 → 0..N · contexto</text>
+<path d="M 650,640 L 590,640 L 590,1245 L 650,1245" fill="none" stroke="#345675" stroke-width="1.8" marker-end="url(#fin)"/>
+<text class="etiqueta" x="465" y="1130">1 → 0..N</text>
+<path d="M 1010,235 L 1100,235 L 1100,875 L 1010,875" fill="none" stroke="#345675" stroke-width="1.8" marker-end="url(#fin)"/>
+<text class="etiqueta" x="1025" y="713">1 uso → 0..N</text>
+<rect x="1220" y="160" width="400" height="330" rx="8" fill="white" stroke="#9bb0c3"/>
+<path d="M1228,160 H1612 Q1620,160 1620,168 V198 H1220 V168 Q1220,160 1228,160" fill="#d7f1e6"/>
+<text class="titulo" x="1233" y="185">predial.fuente_informacion</text>
+<text class="campo" x="1233" y="220">fuente_id [PK]</text>
+<text class="campo" x="1233" y="242">codigo [UK]</text>
+<text class="campo" x="1233" y="264">nombre</text>
+<text class="campo" x="1233" y="286">entidad_responsable</text>
+<text class="campo" x="1233" y="308">url ?</text>
+<text class="campo" x="1233" y="330">fecha_consulta</text>
+<text class="campo" x="1233" y="352">fecha_datos ?</text>
+<text class="campo" x="1233" y="374">version_datos</text>
+<text class="campo" x="1233" y="396">naturaleza</text>
+<text class="campo" x="1233" y="418">licencia_codigo</text>
+<text class="campo" x="1233" y="440">condiciones_uso</text>
+<text class="campo" x="1233" y="462">metodo_obtencion</text>
+<rect x="60" y="160" width="360" height="176" rx="8" fill="white" stroke="#9bb0c3"/>
+<path d="M68,160 H412 Q420,160 420,168 V198 H60 V168 Q60,160 68,160" fill="#dcecf9"/>
+<text class="titulo" x="73" y="185">predial.barrio</text>
+<text class="campo" x="73" y="220">barrio_id [PK]</text>
+<text class="campo" x="73" y="242">codigo_sector [UK]</text>
+<text class="campo" x="73" y="264">nombre</text>
+<text class="campo" x="73" y="286">geom</text>
+<text class="campo" x="73" y="308">fuente_id [FK]</text>
+<rect x="60" y="460" width="360" height="176" rx="8" fill="white" stroke="#9bb0c3"/>
+<path d="M68,460 H412 Q420,460 420,468 V498 H60 V468 Q60,460 68,460" fill="#dcecf9"/>
+<text class="titulo" x="73" y="485">predial.manzana</text>
+<text class="campo" x="73" y="520">manzana_id [PK]</text>
+<text class="campo" x="73" y="542">barrio_id [FK]</text>
+<text class="campo" x="73" y="564">codigo_manzana [UK]</text>
+<text class="campo" x="73" y="586">geom</text>
+<text class="campo" x="73" y="608">fuente_id [FK]</text>
+<rect x="60" y="760" width="360" height="176" rx="8" fill="white" stroke="#9bb0c3"/>
+<path d="M68,760 H412 Q420,760 420,768 V798 H60 V768 Q60,760 68,760" fill="#dcecf9"/>
+<text class="titulo" x="73" y="785">cartografia.lote</text>
+<text class="campo" x="73" y="820">lote_id [PK]</text>
+<text class="campo" x="73" y="842">manzana_id [FK]</text>
+<text class="campo" x="73" y="864">codigo_lote [UK]</text>
+<text class="campo" x="73" y="886">geom</text>
+<text class="campo" x="73" y="908">fuente_id [FK]</text>
+<rect x="60" y="1060" width="360" height="110" rx="8" fill="white" stroke="#9bb0c3"/>
+<path d="M68,1060 H412 Q420,1060 420,1068 V1098 H60 V1068 Q60,1060 68,1060" fill="#dcecf9"/>
+<text class="titulo" x="73" y="1085">cartografia.construccion_cartografica</text>
+<text class="campo" x="73" y="1120">codigo_construccion_origen [PK]</text>
+<text class="campo" x="73" y="1142">lote_id [FK]</text>
+<rect x="60" y="1330" width="360" height="220" rx="8" fill="white" stroke="#9bb0c3"/>
+<path d="M68,1330 H412 Q420,1330 420,1338 V1368 H60 V1338 Q60,1330 68,1330" fill="#dcecf9"/>
+<text class="titulo" x="73" y="1355">cartografia.huella_construccion</text>
+<text class="campo" x="73" y="1390">huella_id [PK]</text>
+<text class="campo" x="73" y="1412">codigo_construccion_origen [FK]</text>
+<text class="campo" x="73" y="1434">fuente_id [FK, UK*]</text>
+<text class="campo" x="73" y="1456">objectid_origen [UK*]</text>
+<text class="campo" x="73" y="1478">pisos_origen ?</text>
+<text class="campo" x="73" y="1500">altura_origen ?</text>
+<text class="campo" x="73" y="1522">geom</text>
+<rect x="650" y="160" width="360" height="132" rx="8" fill="white" stroke="#9bb0c3"/>
+<path d="M658,160 H1002 Q1010,160 1010,168 V198 H650 V168 Q650,160 658,160" fill="#fff0c9"/>
+<text class="titulo" x="663" y="185">predial.uso</text>
+<text class="campo" x="663" y="220">uso_id [PK]</text>
+<text class="campo" x="663" y="242">codigo [UK]</text>
+<text class="campo" x="663" y="264">nombre [UK]</text>
+<rect x="650" y="460" width="360" height="198" rx="8" fill="white" stroke="#9bb0c3"/>
+<path d="M658,460 H1002 Q1010,460 1010,468 V498 H650 V468 Q650,460 658,460" fill="#ece3fb"/>
+<text class="titulo" x="663" y="485">predial.predio</text>
+<text class="campo" x="663" y="520">predio_id [PK]</text>
+<text class="campo" x="663" y="542">codigo_predio [UK]</text>
+<text class="campo" x="663" y="564">direccion</text>
+<text class="campo" x="663" y="586">manzana_id [FK]</text>
+<text class="campo" x="663" y="608">area_terreno_m2</text>
+<text class="campo" x="663" y="630">fuente_id [FK]</text>
+<rect x="650" y="800" width="360" height="198" rx="8" fill="white" stroke="#9bb0c3"/>
+<path d="M658,800 H1002 Q1010,800 1010,808 V838 H650 V808 Q650,800 658,800" fill="#ece3fb"/>
+<text class="titulo" x="663" y="825">predial.construccion</text>
+<text class="campo" x="663" y="860">construccion_id [PK]</text>
+<text class="campo" x="663" y="882">codigo_construccion [UK]</text>
+<text class="campo" x="663" y="904">predio_id [FK]</text>
+<text class="campo" x="663" y="926">uso_id [FK]</text>
+<text class="campo" x="663" y="948">area_construida_m2</text>
+<text class="campo" x="663" y="970">fuente_id [FK]</text>
+<rect x="650" y="1160" width="360" height="176" rx="8" fill="white" stroke="#9bb0c3"/>
+<path d="M658,1160 H1002 Q1010,1160 1010,1168 V1198 H650 V1168 Q650,1160 658,1160" fill="#ece3fb"/>
+<text class="titulo" x="663" y="1185">predial.avaluo_predial</text>
+<text class="campo" x="663" y="1220">avaluo_id [PK]</text>
+<text class="campo" x="663" y="1242">predio_id [FK, UK*]</text>
+<text class="campo" x="663" y="1264">vigencia [UK*]</text>
+<text class="campo" x="663" y="1286">valor_cop</text>
+<text class="campo" x="663" y="1308">fuente_id [FK]</text>
+<rect x="650" y="1440" width="970" height="165" rx="8" fill="#f0f4f8"/>
+<text x="670" y="1468" font-size="16" font-weight="600">Lectura del diagrama</text>
+<text x="670" y="1495" font-size="15">Cada hija exige 1 padre; un padre admite 0..N hijas. Flecha hacia la hija.</text>
+<text x="670" y="1521" font-size="15">Azul: referencia oficial · Violeta: muestra académica · Verde: procedencia.</text>
+<text x="670" y="1547" font-size="15">PK primaria · FK foránea · UK alternativa · UK* clave compuesta · ? permite NULL.</text>
+<text x="670" y="1573" font-size="15">No hay relación entre predio académico y lote/huella de inmueble real.</text>
+<text x="60" y="1655" font-size="15">Diseño lógico: tipos, restricciones y dependencias completas en el diccionario y el documento de normalización.</text>
+<text x="60" y="1680" font-size="14">No es una captura de pgAdmin ni evidencia de una base implementada. Fuente estructural: documentacion/modelo_datos.json.</text>
+</svg>

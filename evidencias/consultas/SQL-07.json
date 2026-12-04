@@ -1,0 +1,135 @@
+{
+  "id": "SQL-07",
+  "fecha_utc": "2026-12-01T13:08:26.443653+00:00",
+  "naturaleza": "Consultas sobre muestra académica sintética; contexto territorial oficial",
+  "parametros": {
+    "codigo_sector": "008103",
+    "vigencia": 2026
+  },
+  "archivo_sql": "consultas/07_avaluos_manzana.sql",
+  "sql_sha256": "965e75db59a3cb7cc81a9e5a59be0e80255b300fa56aaeea9229542face9945d",
+  "equivalencia_literal_parametrizada": true,
+  "cantidad_filas": 9,
+  "columnas": [
+    "codigo_sector",
+    "codigo_manzana",
+    "vigencia_consultada",
+    "predios_totales",
+    "predios_con_avaluo",
+    "predios_sin_avaluo",
+    "cobertura_porcentaje",
+    "suma_avaluos_cop",
+    "avaluo_promedio_cop",
+    "naturaleza_avaluos"
+  ],
+  "filas": [
+    {
+      "codigo_sector": "008103",
+      "codigo_manzana": "008103001",
+      "vigencia_consultada": 2026,
+      "predios_totales": 5,
+      "predios_con_avaluo": 5,
+      "predios_sin_avaluo": 0,
+      "cobertura_porcentaje": "100.00",
+      "suma_avaluos_cop": "3051094000.00",
+      "avaluo_promedio_cop": "610218800.00",
+      "naturaleza_avaluos": "SINTETICA"
+    },
+    {
+      "codigo_sector": "008103",
+      "codigo_manzana": "008103002",
+      "vigencia_consultada": 2026,
+      "predios_totales": 5,
+      "predios_con_avaluo": 5,
+      "predios_sin_avaluo": 0,
+      "cobertura_porcentaje": "100.00",
+      "suma_avaluos_cop": "2790325000.00",
+      "avaluo_promedio_cop": "558065000.00",
+      "naturaleza_avaluos": "SINTETICA"
+    },
+    {
+      "codigo_sector": "008103",
+      "codigo_manzana": "008103003",
+      "vigencia_consultada": 2026,
+      "predios_totales": 5,
+      "predios_con_avaluo": 5,
+      "predios_sin_avaluo": 0,
+      "cobertura_porcentaje": "100.00",
+      "suma_avaluos_cop": "2391123000.00",
+      "avaluo_promedio_cop": "478224600.00",
+      "naturaleza_avaluos": "SINTETICA"
+    },
+    {
+      "codigo_sector": "008103",
+      "codigo_manzana": "008103004",
+      "vigencia_consultada": 2026,
+      "predios_totales": 0,
+      "predios_con_avaluo": 0,
+      "predios_sin_avaluo": 0,
+      "cobertura_porcentaje": null,
+      "suma_avaluos_cop": null,
+      "avaluo_promedio_cop": null,
+      "naturaleza_avaluos": "SINTETICA"
+    },
+    {
+      "codigo_sector": "008103",
+      "codigo_manzana": "008103005",
+      "vigencia_consultada": 2026,
+      "predios_totales": 0,
+      "predios_con_avaluo": 0,
+      "predios_sin_avaluo": 0,
+      "cobertura_porcentaje": null,
+      "suma_avaluos_cop": null,
+      "avaluo_promedio_cop": null,
+      "naturaleza_avaluos": "SINTETICA"
+    },
+    {
+      "codigo_sector": "008103",
+      "codigo_manzana": "008103006",
+      "vigencia_consultada": 2026,
+      "predios_totales": 0,
+      "predios_con_avaluo": 0,
+      "predios_sin_avaluo": 0,
+      "cobertura_porcentaje": null,
+      "suma_avaluos_cop": null,
+      "avaluo_promedio_cop": null,
+      "naturaleza_avaluos": "SINTETICA"
+    },
+    {
+      "codigo_sector": "008103",
+      "codigo_manzana": "008103007",
+      "vigencia_consultada": 2026,
+      "predios_totales": 0,
+      "predios_con_avaluo": 0,
+      "predios_sin_avaluo": 0,
+      "cobertura_porcentaje": null,
+      "suma_avaluos_cop": null,
+      "avaluo_promedio_cop": null,
+      "naturaleza_avaluos": "SINTETICA"
+    },
+    {
+      "codigo_sector": "008103",
+      "codigo_manzana": "008103008",
+      "vigencia_consultada": 2026,
+      "predios_totales": 0,
+      "predios_con_avaluo": 0,
+      "predios_sin_avaluo": 0,
+      "cobertura_porcentaje": null,
+      "suma_avaluos_cop": null,
+      "avaluo_promedio_cop": null,
+      "naturaleza_avaluos": "SINTETICA"
+    },
+    {
+      "codigo_sector": "008103",
+      "codigo_manzana": "008103009",
+      "vigencia_consultada": 2026,
+      "predios_totales": 0,
+      "predios_con_avaluo": 0,
+      "predios_sin_avaluo": 0,
+      "cobertura_porcentaje": null,
+      "suma_avaluos_cop": null,
+      "avaluo_promedio_cop": null,
+      "naturaleza_avaluos": "SINTETICA"
+    }
+  ]
+}

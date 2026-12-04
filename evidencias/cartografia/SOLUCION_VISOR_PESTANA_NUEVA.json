@@ -1,0 +1,15 @@
+{
+  "fecha_utc": "2026-12-01T12:48:38.248Z",
+  "problema_observado": "Pestaña anterior conserva rectángulo pequeño pese a nuevo resultado de una fila/651 geometrías; popup con valores undefined",
+  "prueba": "Cerrar/reabrir solo Geometry Viewer en la pestaña anterior no resolvió el dibujo",
+  "solucion_comprobada": "Crear Query Tool nuevo desde la base la_merced, ejecutar colección con alias mapa_completo, abrir icono geométrico del resultado nuevo y ajustar Home",
+  "resultado": "La Merced completa visible con divisiones interiores",
+  "consulta": "base_datos/visualizacion/03_mapa_completo_coleccion.sql",
+  "objetos_incluidos": 651,
+  "filas_resultado": 1,
+  "captura": "02_mapa_coleccion_pgadmin.jpg",
+  "sha256": "93bb2143e3069468871c4c60afe350538d2f6952f2c9fb87a7b7da194e7d5749",
+  "screenshot_id": "screenshot-0",
+  "cambios_base_datos": "Ninguno; solo SELECT",
+  "causa_interna": "No determinada; se comprobó diferencia entre pestaña anterior y nueva"
+}

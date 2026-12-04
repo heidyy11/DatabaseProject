@@ -1,0 +1,41 @@
+{
+  "id": "SQL-08",
+  "fecha_utc": "2026-12-02T14:21:13.821302+00:00",
+  "entorno": "Neon la_merced",
+  "parametros": {
+    "codigo_sector": "008103",
+    "umbral": 4
+  },
+  "columnas": [
+    "codigo_sector",
+    "codigo_manzana",
+    "cantidad_predios",
+    "umbral_consultado",
+    "naturaleza_predios"
+  ],
+  "cantidad_filas": 3,
+  "filas": [
+    {
+      "codigo_sector": "008103",
+      "codigo_manzana": "008103001",
+      "cantidad_predios": 5,
+      "umbral_consultado": 4,
+      "naturaleza_predios": "SINTETICA"
+    },
+    {
+      "codigo_sector": "008103",
+      "codigo_manzana": "008103002",
+      "cantidad_predios": 5,
+      "umbral_consultado": 4,
+      "naturaleza_predios": "SINTETICA"
+    },
+    {
+      "codigo_sector": "008103",
+      "codigo_manzana": "008103003",
+      "cantidad_predios": 5,
+      "umbral_consultado": 4,
+      "naturaleza_predios": "SINTETICA"
+    }
+  ],
+  "naturaleza": "Muestra académica sintética y contexto oficial"
+}

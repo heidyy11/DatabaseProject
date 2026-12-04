@@ -1,0 +1,84 @@
+{
+  "id": "SQL-03",
+  "fecha_utc": "2026-12-01T13:08:26.346954+00:00",
+  "naturaleza": "Consultas sobre muestra académica sintética; contexto territorial oficial",
+  "parametros": {
+    "codigo_sector": "008103"
+  },
+  "archivo_sql": "consultas/03_contar_predios_manzana.sql",
+  "sql_sha256": "2b3671ac5e7187239affe2f8d09cb3ba601f9d38cf829b5ea56bc0bc4860ca85",
+  "equivalencia_literal_parametrizada": true,
+  "cantidad_filas": 9,
+  "columnas": [
+    "codigo_sector",
+    "barrio",
+    "codigo_manzana",
+    "cantidad_predios",
+    "naturaleza_predios"
+  ],
+  "filas": [
+    {
+      "codigo_sector": "008103",
+      "barrio": "LA MERCED",
+      "codigo_manzana": "008103001",
+      "cantidad_predios": 5,
+      "naturaleza_predios": "SINTETICA"
+    },
+    {
+      "codigo_sector": "008103",
+      "barrio": "LA MERCED",
+      "codigo_manzana": "008103002",
+      "cantidad_predios": 5,
+      "naturaleza_predios": "SINTETICA"
+    },
+    {
+      "codigo_sector": "008103",
+      "barrio": "LA MERCED",
+      "codigo_manzana": "008103003",
+      "cantidad_predios": 5,
+      "naturaleza_predios": "SINTETICA"
+    },
+    {
+      "codigo_sector": "008103",
+      "barrio": "LA MERCED",
+      "codigo_manzana": "008103004",
+      "cantidad_predios": 0,
+      "naturaleza_predios": "SINTETICA"
+    },
+    {
+      "codigo_sector": "008103",
+      "barrio": "LA MERCED",
+      "codigo_manzana": "008103005",
+      "cantidad_predios": 0,
+      "naturaleza_predios": "SINTETICA"
+    },
+    {
+      "codigo_sector": "008103",
+      "barrio": "LA MERCED",
+      "codigo_manzana": "008103006",
+      "cantidad_predios": 0,
+      "naturaleza_predios": "SINTETICA"
+    },
+    {
+      "codigo_sector": "008103",
+      "barrio": "LA MERCED",
+      "codigo_manzana": "008103007",
+      "cantidad_predios": 0,
+      "naturaleza_predios": "SINTETICA"
+    },
+    {
+      "codigo_sector": "008103",
+      "barrio": "LA MERCED",
+      "codigo_manzana": "008103008",
+      "cantidad_predios": 0,
+      "naturaleza_predios": "SINTETICA"
+    },
+    {
+      "codigo_sector": "008103",
+      "barrio": "LA MERCED",
+      "codigo_manzana": "008103009",
+      "cantidad_predios": 0,
+      "naturaleza_predios": "SINTETICA"
+    }
+  ]
+}

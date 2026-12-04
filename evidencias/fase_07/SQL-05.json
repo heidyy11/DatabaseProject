@@ -1,0 +1,29 @@
+{
+  "id": "SQL-05",
+  "fecha_utc": "2026-12-02T14:21:13.518281+00:00",
+  "entorno": "Neon la_merced",
+  "parametros": {
+    "codigo_sector": "008103",
+    "codigo_manzana": null
+  },
+  "columnas": [
+    "codigo_sector",
+    "filtro_manzana",
+    "cantidad_predios",
+    "area_total_m2",
+    "area_promedio_m2",
+    "naturaleza_areas"
+  ],
+  "cantidad_filas": 1,
+  "filas": [
+    {
+      "codigo_sector": "008103",
+      "filtro_manzana": null,
+      "cantidad_predios": 15,
+      "area_total_m2": "3786.28",
+      "area_promedio_m2": "252.42",
+      "naturaleza_areas": "SINTETICA"
+    }
+  ],
+  "naturaleza": "Muestra académica sintética y contexto oficial"
+}

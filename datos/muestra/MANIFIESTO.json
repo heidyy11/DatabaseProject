@@ -1,0 +1,17 @@
+{
+  "naturaleza": "SINTETICA",
+  "semilla": 8103,
+  "version": "1.0",
+  "archivo": "datos/muestra/muestra_academica.json",
+  "sha256": "0386f94f8f17f9f70d7c020c50a632c77a3fa77f8489ecddfbae959988057c04",
+  "filas": {
+    "predios": 15,
+    "construcciones": 8,
+    "avaluos": 15,
+    "usos": 4
+  },
+  "vigencia": 2026,
+  "sql_carga_sha256": "c8a88125335250a9d9db2cbcb95c9a51c76e0ef774df548018ff33a659e6def1",
+  "fecha_preparacion": "2026-12-01",
+  "advertencia": "Datos ficticios académicos. No representan inmuebles ni avalúos oficiales de La Merced."
+}

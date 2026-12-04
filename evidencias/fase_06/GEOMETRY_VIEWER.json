@@ -1,0 +1,23 @@
+{
+  "fecha_utc": "2026-12-01T15:12:18.655844+00:00",
+  "entorno": "pgAdmin 4 nativo Windows, Query Tool nuevo, copia la-merced-reproduccion-06",
+  "host": "127.0.0.1",
+  "puerto": 55434,
+  "base": "la_merced",
+  "consulta": "SELECT 'La Merced' AS barrio, COUNT(*) AS objetos_incluidos, ST_Collect(geom) AS mapa_completo FROM cartografia.v_objetos_mapa;",
+  "consulta_ejecutada": true,
+  "filas_resultado": 1,
+  "objetos_coleccion": 651,
+  "conteos_por_tipo": {
+    "barrio": 1,
+    "manzana": 9,
+    "lote": 125,
+    "huella": 516
+  },
+  "observacion_visual": "Todo el sector resaltado en azul, con lotes y huellas, después de abrir icono geométrico, ampliar visor y pulsar Home. Fondo OpenStreetMap contextual. Sin rectángulo aislado.",
+  "captura": "evidencias/fase_06/01_geometry_viewer_reproduccion.jpg",
+  "sha256": "36c4fb3e2e46768c9a3a6e3bab267be128802d177e24ada624c2fa6fd2ffcd5f",
+  "pestañas_anteriores_conservadas": true,
+  "servidor_prueba_importado_sin_reemplazo": true,
+  "publicacion_externa": false
+}

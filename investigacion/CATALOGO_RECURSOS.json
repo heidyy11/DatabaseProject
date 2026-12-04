@@ -1,0 +1,610 @@
+[
+  {
+    "id_evidencia": "ckan_sector",
+    "titulo": "Sector Catastral. Bogotá D.C",
+    "entidad": "Unidad Administrativa Especial de Catastro Distrital - UAECD",
+    "url_ficha": "https://datosabiertos.bogota.gov.co/dataset/sector-catastral",
+    "fecha_consulta": "2026-11-29",
+    "fecha_dato_declarada": "2026-10-25",
+    "metadatos_modificados": "2026-11-05T15:42:17.889943",
+    "frecuencia_declarada": "Trimestral",
+    "crs_declarado": "EPSG 4686 MAGNA-SIRGAS geographic 2D - 4686",
+    "licencia_id": "CC-BY-4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "recursos_publicados": [
+      {
+        "id": "aa514ace-3bfa-4f54-be5b-8d7d44e1565c",
+        "name": "Servicio REST",
+        "format": "Esri REST",
+        "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/sectorcatastral/MapServer/0",
+        "size": null,
+        "last_modified": null
+      },
+      {
+        "id": "133d3ae0-1612-45ee-9994-0f84bf7aabe7",
+        "name": "Web Map Service (WMS)",
+        "format": "WMS",
+        "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/catastro/sectorcatastral/MapServer/WMSServer?request=GetCapabilities&service=WMS",
+        "size": null,
+        "last_modified": null
+      },
+      {
+        "id": "a0ce0b3b-a875-47d9-9baf-be7d4a02755a",
+        "name": "Web Feature Service (WFS)",
+        "format": "WFS",
+        "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/catastro/sectorcatastral/MapServer/WFSServer?request=GetCapabilities&service=WFS",
+        "size": null,
+        "last_modified": null
+      },
+      {
+        "id": "1db75abb-ed0d-4a65-86eb-676a6cbda0d3",
+        "name": "Mapas Bogotá",
+        "format": "HTML",
+        "url": "https://mapas.bogota.gov.co/?l=654&e=-74.1863908628869,4.563431330695553,-74.02159594101212,4.639403318876315,4686&b=7256&p=-74.10193346542607,4.615791272873822,4686",
+        "size": null,
+        "last_modified": null
+      },
+      {
+        "id": "aebb0d9c-a475-407c-abb6-ac2fd978f31c",
+        "name": "GeoPackage (GPKG)",
+        "format": "GPKG",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/6f5031cf-07d0-42c3-ba5c-4436eba0a2d9/resource/aebb0d9c-a475-407c-abb6-ac2fd978f31c/download/sector.gpkg.10.26.zip",
+        "size": 5063459,
+        "last_modified": "2026-11-05T15:40:04.297684"
+      },
+      {
+        "id": "428a5f4e-b9d4-4d91-88a7-28fb404a08ab",
+        "name": "Geo JavaScript Object Notation (GeoJSON)",
+        "format": "GeoJSON",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/6f5031cf-07d0-42c3-ba5c-4436eba0a2d9/resource/428a5f4e-b9d4-4d91-88a7-28fb404a08ab/download/sector.geojson.10.26.zip",
+        "size": 5055752,
+        "last_modified": "2026-11-05T15:40:30.729414"
+      },
+      {
+        "id": "9444b4b2-657b-44d7-b1d5-c8e075b367b7",
+        "name": "Drawing Exchange Format (DXF)",
+        "format": "DXF",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/6f5031cf-07d0-42c3-ba5c-4436eba0a2d9/resource/9444b4b2-657b-44d7-b1d5-c8e075b367b7/download/sector.dxf.10.26.zip",
+        "size": 4406867,
+        "last_modified": "2026-11-05T15:41:33.200956"
+      },
+      {
+        "id": "e2949e86-cbfe-4373-9002-16010a98b2d2",
+        "name": "Shapefile (SHP) Versión Actual",
+        "format": "SHP",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/6f5031cf-07d0-42c3-ba5c-4436eba0a2d9/resource/e2949e86-cbfe-4373-9002-16010a98b2d2/download/sector.shp.10.26.zip",
+        "size": 4999635,
+        "last_modified": "2026-11-05T15:35:20.226523"
+      },
+      {
+        "id": "510b37bb-ff80-4f4b-bb85-1dbc26d626e3",
+        "name": "Shapefile (SHP) Versión 09.26",
+        "format": "SHP",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/6f5031cf-07d0-42c3-ba5c-4436eba0a2d9/resource/510b37bb-ff80-4f4b-bb85-1dbc26d626e3/download/sector.shp.09.26.zip",
+        "size": 4998520,
+        "last_modified": "2026-10-15T17:17:22.336892"
+      }
+    ],
+    "nota": "Los recursos se identificaron en catálogo; solo se descargaron las evidencias descritas en el registro. El CRS de cada archivo debe comprobarse antes de importar."
+  },
+  {
+    "id_evidencia": "ckan_manzana",
+    "titulo": "Manzana. Bogotá D.C",
+    "entidad": "Unidad Administrativa Especial de Catastro Distrital - UAECD",
+    "url_ficha": "https://datosabiertos.bogota.gov.co/dataset/manzana",
+    "fecha_consulta": "2026-11-29",
+    "fecha_dato_declarada": "2026-10-25",
+    "metadatos_modificados": "2026-11-05T14:43:40.242409",
+    "frecuencia_declarada": "Trimestral",
+    "crs_declarado": "EPSG 4686 MAGNA-SIRGAS geographic 2D - 4686",
+    "licencia_id": "CC-BY-4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "recursos_publicados": [
+      {
+        "id": "d11cdde1-3bdf-4610-9417-71539bc23670",
+        "name": "Servicio REST",
+        "format": "Esri REST",
+        "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/manzana/MapServer/0",
+        "size": null,
+        "last_modified": null
+      },
+      {
+        "id": "9e6c8d1d-ab08-4da8-85a6-4427a96ae1ca",
+        "name": "Web Map Service (WMS)",
+        "format": "WMS",
+        "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/catastro/manzana/MapServer/WMSServer?request=GetCapabilities&service=WMS",
+        "size": null,
+        "last_modified": null
+      },
+      {
+        "id": "4aa7029f-08cc-4924-9f81-31927a4a8269",
+        "name": "Web Feature Service (WFS)",
+        "format": "WFS",
+        "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/catastro/manzana/MapServer/WFSServer?request=GetCapabilities&service=WFS",
+        "size": null,
+        "last_modified": null
+      },
+      {
+        "id": "4d7a0257-ff6e-4e22-8c25-fbb89bd99ed1",
+        "name": "Mapas Bogotá",
+        "format": "",
+        "url": "https://mapas.bogota.gov.co/?l=653&e=-74.11195752736586,4.600177803464899,-74.07075879689602,4.619170581346981,4686&b=7256&p=-74.09112212773763,4.612604441912676,4686",
+        "size": null,
+        "last_modified": null
+      },
+      {
+        "id": "7d0be66a-2281-4d07-8769-d0662603b08b",
+        "name": "GeoPackage (GPKG)",
+        "format": "GPKG",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/7d0be66a-2281-4d07-8769-d0662603b08b/download/manz.gpkg.10.26.zip",
+        "size": 35774821,
+        "last_modified": "2026-11-05T14:32:38.100864"
+      },
+      {
+        "id": "7aed66ac-86a0-4d75-ab68-9a26f1a1bf2a",
+        "name": "Geo JavaScript Object Notation (GeoJSON)",
+        "format": "GeoJSON",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/7aed66ac-86a0-4d75-ab68-9a26f1a1bf2a/download/manz.geojson.10.26.zip",
+        "size": 33718681,
+        "last_modified": "2026-11-05T14:37:47.483819"
+      },
+      {
+        "id": "7a167afa-6924-4c96-ba88-9152c9653647",
+        "name": "Drawing Exchange Format (DXF) ",
+        "format": "DXF",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/7a167afa-6924-4c96-ba88-9152c9653647/download/manz.dxf.10.26.zip",
+        "size": 28750622,
+        "last_modified": "2026-11-05T14:41:41.340979"
+      },
+      {
+        "id": "13f66fd3-ad65-442d-a046-bcf857592d66",
+        "name": "Shapefile (SHP) Versión Actual",
+        "format": "SHP",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/13f66fd3-ad65-442d-a046-bcf857592d66/download/manz.shp.10.26.zip",
+        "size": 34379343,
+        "last_modified": "2026-11-05T13:11:53.714306"
+      },
+      {
+        "id": "626a53de-096c-44a4-886e-530f72facf6c",
+        "name": "Shapefile (SHP) Versión 09.26",
+        "format": "SHP",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/21c8667c-3a46-454e-bf79-58c824cabf63/resource/626a53de-096c-44a4-886e-530f72facf6c/download/manz.shp.09.26.zip",
+        "size": 34372796,
+        "last_modified": "2026-10-15T17:00:32.648322"
+      }
+    ],
+    "nota": "Los recursos se identificaron en catálogo; solo se descargaron las evidencias descritas en el registro. El CRS de cada archivo debe comprobarse antes de importar."
+  },
+  {
+    "id_evidencia": "ckan_lote",
+    "titulo": "Lote. Bogotá D.C.",
+    "entidad": "Unidad Administrativa Especial de Catastro Distrital - UAECD",
+    "url_ficha": "https://datosabiertos.bogota.gov.co/dataset/lote",
+    "fecha_consulta": "2026-11-29",
+    "fecha_dato_declarada": "2026-10-25",
+    "metadatos_modificados": "2026-11-04T21:24:30.663335",
+    "frecuencia_declarada": "Trimestral",
+    "crs_declarado": "EPSG 4686 MAGNA-SIRGAS geographic 2D - 4686",
+    "licencia_id": "CC-BY-4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "recursos_publicados": [
+      {
+        "id": "117a92cc-1a0c-469b-962f-fac11a391805",
+        "name": "Servicio REST",
+        "format": "Esri REST",
+        "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer/0",
+        "size": null,
+        "last_modified": null
+      },
+      {
+        "id": "489597b3-dc4c-4f06-994c-0af7516554a6",
+        "name": "Web Map Service (WMS)",
+        "format": "WMS",
+        "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/catastro/lote/MapServer/WMSServer?request=GetCapabilities&service=WMS",
+        "size": null,
+        "last_modified": null
+      },
+      {
+        "id": "01ea245d-f767-4ad9-b010-0174089c80f2",
+        "name": "Web Feature Service (WFS)",
+        "format": "WFS",
+        "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/catastro/lote/MapServer/WFSServer?request=GetCapabilities&service=WFS",
+        "size": null,
+        "last_modified": null
+      },
+      {
+        "id": "14920a18-241b-4c2a-b68a-2fe8314dfaaf",
+        "name": "Mapas Bogotá",
+        "format": "HTML",
+        "url": "https://mapas.bogota.gov.co/?l=652&e=-74.09461833416381,4.609474161373622,-74.0740189689289,4.619494494938202,4686&b=7256&p=-74.08773042141338,4.614425528507679,4686",
+        "size": null,
+        "last_modified": null
+      },
+      {
+        "id": "3c3ca2b9-f23e-4932-bf40-db11b8c260df",
+        "name": "GeoPackage (GPKG)",
+        "format": "GPKG",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/f615a894-3460-4a86-ae9e-fa6e6bf35e77/resource/3c3ca2b9-f23e-4932-bf40-db11b8c260df/download/lote.gpkg.10.26.zip",
+        "size": 231462920,
+        "last_modified": "2026-11-04T20:50:41.670566"
+      },
+      {
+        "id": "1bcd3890-c4f8-4859-ba71-a84667a4ee0f",
+        "name": "Geo JavaScript Object Notation (GeoJSON)",
+        "format": "GeoJSON",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/f615a894-3460-4a86-ae9e-fa6e6bf35e77/resource/1bcd3890-c4f8-4859-ba71-a84667a4ee0f/download/lote.geojson.1026.zip",
+        "size": 199432587,
+        "last_modified": "2026-11-04T20:57:09.769207"
+      },
+      {
+        "id": "d1d8b434-164d-49b9-9a30-8b75153b5bc0",
+        "name": "Drawing Exchange Format (DXF)",
+        "format": "DXF",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/f615a894-3460-4a86-ae9e-fa6e6bf35e77/resource/d1d8b434-164d-49b9-9a30-8b75153b5bc0/download/lote.dxf.10.26.zip",
+        "size": 156573968,
+        "last_modified": "2026-11-04T21:03:19.404493"
+      },
+      {
+        "id": "fee30a3a-81da-4f04-9af8-7cd4067276e7",
+        "name": "Shapefile (SHP) Versión Actual",
+        "format": "SHP",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/f615a894-3460-4a86-ae9e-fa6e6bf35e77/resource/fee30a3a-81da-4f04-9af8-7cd4067276e7/download/lote.shp.10.26.zip",
+        "size": 209245733,
+        "last_modified": "2026-11-04T20:39:15.925968"
+      },
+      {
+        "id": "1425cf32-392d-4642-a9d2-3dc682e068b7",
+        "name": "Shapefile (SHP) Versión 09.26",
+        "format": "SHP",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/f615a894-3460-4a86-ae9e-fa6e6bf35e77/resource/1425cf32-392d-4642-a9d2-3dc682e068b7/download/lote.shp.09.26.zip",
+        "size": 208982333,
+        "last_modified": "2026-10-15T13:49:06.389943"
+      }
+    ],
+    "nota": "Los recursos se identificaron en catálogo; solo se descargaron las evidencias descritas en el registro. El CRS de cada archivo debe comprobarse antes de importar."
+  },
+  {
+    "id_evidencia": "ckan_construccion",
+    "titulo": "Construcción. Bogotá D.C",
+    "entidad": "Unidad Administrativa Especial de Catastro Distrital - UAECD",
+    "url_ficha": "https://datosabiertos.bogota.gov.co/dataset/construccion",
+    "fecha_consulta": "2026-11-29",
+    "fecha_dato_declarada": "2026-10-25",
+    "metadatos_modificados": "2026-11-04T20:25:47.299278",
+    "frecuencia_declarada": "Trimestral",
+    "crs_declarado": "EPSG 4686 MAGNA-SIRGAS geographic 2D - 4686",
+    "licencia_id": "CC-BY-4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "recursos_publicados": [
+      {
+        "id": "350c6b8e-831e-4c21-ab96-9860f132879f",
+        "name": "Servicio REST",
+        "format": "Esri REST",
+        "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/construccion/MapServer/0",
+        "size": null,
+        "last_modified": null
+      },
+      {
+        "id": "38abe28d-9d53-4fa8-bdc8-2f277043ebd4",
+        "name": "Web Map Service (WMS)",
+        "format": "WMS",
+        "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/catastro/construccion/MapServer/WMSServer?request=GetCapabilities&service=WMS",
+        "size": null,
+        "last_modified": null
+      },
+      {
+        "id": "7e8df17a-c616-443a-84f1-7a28a9c58f51",
+        "name": "Web Feature Service (WFS)",
+        "format": "WFS",
+        "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/catastro/construccion/MapServer/WFSServer?request=GetCapabilities&service=WFS",
+        "size": null,
+        "last_modified": null
+      },
+      {
+        "id": "c9c2d2b8-d02f-4191-81d0-8d98b0a4cc3f",
+        "name": "Mapas Bogotá",
+        "format": "HTML",
+        "url": "https://mapas.bogota.gov.co/?l=651&e=-74.10914324325766,4.599044209465738,-74.09884356064134,4.603792459070882,4686&b=7256&p=-74.10407923263797,4.602626788114666,4686",
+        "size": null,
+        "last_modified": null
+      },
+      {
+        "id": "2e619105-f07a-45c9-944b-ecc8ee206ef1",
+        "name": "GeoPackage (GPKG)",
+        "format": "GPKG",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/397ccbd8-e2c5-4700-b90e-b68d101ab0c5/resource/2e619105-f07a-45c9-944b-ecc8ee206ef1/download/const.gpkg.10.26.zip",
+        "size": 392718847,
+        "last_modified": "2026-11-04T16:39:00.391442"
+      },
+      {
+        "id": "7e426e92-c168-4a99-ab67-25b16f070a68",
+        "name": "Geo JavaScript Object Notation (GeoJSON)",
+        "format": "GeoJSON",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/397ccbd8-e2c5-4700-b90e-b68d101ab0c5/resource/7e426e92-c168-4a99-ab67-25b16f070a68/download/const.geojson..10.26.zip",
+        "size": 312958783,
+        "last_modified": "2026-11-04T16:47:22.078486"
+      },
+      {
+        "id": "698f9841-c01f-4ed8-ba7b-e5d3d3dd41f6",
+        "name": "Drawing Exchange Format (DXF)",
+        "format": "DXF",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/397ccbd8-e2c5-4700-b90e-b68d101ab0c5/resource/698f9841-c01f-4ed8-ba7b-e5d3d3dd41f6/download/const.dxf.10.26.zip",
+        "size": 219343040,
+        "last_modified": "2026-11-04T16:53:11.980237"
+      },
+      {
+        "id": "78d867d2-eee7-4769-8873-583daf8f81be",
+        "name": "Shapefile (SHP) Versión Actual",
+        "format": "SHP",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/397ccbd8-e2c5-4700-b90e-b68d101ab0c5/resource/78d867d2-eee7-4769-8873-583daf8f81be/download/const.shp.10.26.zip",
+        "size": 339184738,
+        "last_modified": "2026-11-04T16:15:58.014462"
+      },
+      {
+        "id": "995d952b-1db5-4945-ad1e-806ea13947dd",
+        "name": "Shapefile (SHP) Versión 09.26",
+        "format": "SHP",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/397ccbd8-e2c5-4700-b90e-b68d101ab0c5/resource/995d952b-1db5-4945-ad1e-806ea13947dd/download/const.shp.09.26.zip",
+        "size": 338812842,
+        "last_modified": "2026-10-09T14:01:04.352752"
+      }
+    ],
+    "nota": "Los recursos se identificaron en catálogo; solo se descargaron las evidencias descritas en el registro. El CRS de cada archivo debe comprobarse antes de importar."
+  },
+  {
+    "id_evidencia": "ckan_placa",
+    "titulo": "Placa Domiciliaria. Bogotá D.C",
+    "entidad": "Unidad Administrativa Especial de Catastro Distrital - UAECD",
+    "url_ficha": "https://datosabiertos.bogota.gov.co/dataset/placa-domiciliaria",
+    "fecha_consulta": "2026-11-29",
+    "fecha_dato_declarada": "2026-10-25",
+    "metadatos_modificados": "2026-11-05T15:54:02.225104",
+    "frecuencia_declarada": "Mensual",
+    "crs_declarado": "EPSG 4686 MAGNA-SIRGAS geographic 2D - 4686",
+    "licencia_id": "CC-BY-4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "recursos_publicados": [
+      {
+        "id": "0a151f35-83a5-47c3-83fa-a8130f5ff78b",
+        "name": "Servicio REST",
+        "format": "Esri REST",
+        "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/placadomiciliaria/MapServer/0",
+        "size": null,
+        "last_modified": null
+      },
+      {
+        "id": "d5ecfe56-7a08-4296-a608-59e856527982",
+        "name": "Web Map Service (WMS)",
+        "format": "WMS",
+        "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/catastro/placadomiciliaria/MapServer/WMSServer?request=GetCapabilities&service=WMS",
+        "size": null,
+        "last_modified": null
+      },
+      {
+        "id": "7c701c98-8fa5-47bb-819d-e6e7c8e51374",
+        "name": "Web Feature Service (WFS)",
+        "format": "WFS",
+        "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/catastro/placadomiciliaria/MapServer/WFSServer?request=GetCapabilities&service=WFS",
+        "size": null,
+        "last_modified": null
+      },
+      {
+        "id": "3b7e1a6d-fb6b-4cbe-b6b5-e79bca973ccc",
+        "name": "Mapas Bogotá",
+        "format": "HTML",
+        "url": "https://mapas.bogota.gov.co/?l=503&e=-74.10656832260415,4.600231274835576,-74.10141848129486,4.602605399639178,4686&b=7256&p=-74.10319946808099,4.60154399572249,4686",
+        "size": null,
+        "last_modified": null
+      },
+      {
+        "id": "d612e92f-1815-4db8-9756-23f877918c5f",
+        "name": "GeoPackage (GPKG)",
+        "format": "GPKG",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/d4a31443-789c-478a-9db2-ff967e1d9a50/resource/d612e92f-1815-4db8-9756-23f877918c5f/download/pdom.gpkg.10.26.zip",
+        "size": 108787762,
+        "last_modified": "2026-11-05T15:50:10.202521"
+      },
+      {
+        "id": "12e0fd4d-33b6-4beb-b9df-5b7e1adc5b40",
+        "name": "Geo JavaScript Object Notation (GeoJSON)",
+        "format": "GeoJSON",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/d4a31443-789c-478a-9db2-ff967e1d9a50/resource/12e0fd4d-33b6-4beb-b9df-5b7e1adc5b40/download/pdom.geojson.10.26.zip",
+        "size": 69563203,
+        "last_modified": "2026-11-05T15:51:57.657094"
+      },
+      {
+        "id": "c523d5a1-5dcd-4bb5-99fd-fa0d9085fa60",
+        "name": "Drawing Exchange Format (DXF)",
+        "format": "DXF",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/d4a31443-789c-478a-9db2-ff967e1d9a50/resource/c523d5a1-5dcd-4bb5-99fd-fa0d9085fa60/download/pdom.dxf.10.26.zip",
+        "size": 26716295,
+        "last_modified": "2026-11-05T15:53:10.493056"
+      },
+      {
+        "id": "d6ad454f-0106-40cc-9f92-a0e9d9c1b54f",
+        "name": "Shapefile (SHP) Versión Actual",
+        "format": "SHP",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/d4a31443-789c-478a-9db2-ff967e1d9a50/resource/d6ad454f-0106-40cc-9f92-a0e9d9c1b54f/download/pdom.shp.1026.zip",
+        "size": 76068120,
+        "last_modified": "2026-11-05T15:46:01.382042"
+      },
+      {
+        "id": "1a696c89-2825-4077-be12-c36d5a9561b5",
+        "name": "Shapefile (SHP) Versión 09.26",
+        "format": "SHP",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/d4a31443-789c-478a-9db2-ff967e1d9a50/resource/1a696c89-2825-4077-be12-c36d5a9561b5/download/pdom.shp.09.26.zip",
+        "size": 75541043,
+        "last_modified": "2026-10-15T19:30:13.111174"
+      }
+    ],
+    "nota": "Los recursos se identificaron en catálogo; solo se descargaron las evidencias descritas en el registro. El CRS de cada archivo debe comprobarse antes de importar."
+  },
+  {
+    "id_evidencia": "ckan_base",
+    "titulo": "Base de Datos Catastral para Bogotá D.C.",
+    "entidad": "Unidad Administrativa Especial de Catastro Distrital - UAECD",
+    "url_ficha": "https://datosabiertos.bogota.gov.co/dataset/base-de-datos-catastral-para-bogota-d-c",
+    "fecha_consulta": "2026-11-29",
+    "fecha_dato_declarada": "2026-02-17",
+    "metadatos_modificados": "2026-02-27T23:14:17.559786",
+    "frecuencia_declarada": "Anual",
+    "crs_declarado": "EPSG 102771 MAGNA-SIRGAS Cartesianas Origen Bogotá - 102771",
+    "licencia_id": "CC-BY-4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "recursos_publicados": [
+      {
+        "id": "7ce244d9-f643-4a9b-94dc-2d0b9ed87b1e",
+        "name": "GeoDataBase Versión Actual",
+        "format": "GDB",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/e4f2dba4-d0a1-4ddc-a47b-a1adc6ef8b48/resource/7ce244d9-f643-4a9b-94dc-2d0b9ed87b1e/download/bd_uaecd_2026.gdb.zip",
+        "size": 891410776,
+        "last_modified": "2026-02-17T17:17:08.197540"
+      },
+      {
+        "id": "66567ce6-bb0d-4a69-b1a8-674669dff05c",
+        "name": "GeoPackage (GPKG) Versión Actual",
+        "format": "GPKG",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/e4f2dba4-d0a1-4ddc-a47b-a1adc6ef8b48/resource/66567ce6-bb0d-4a69-b1a8-674669dff05c/download/bd_uaecd_2026.gpkg",
+        "size": 858304512,
+        "last_modified": "2026-02-17T17:25:13.272947"
+      },
+      {
+        "id": "451fa399-0c2c-4f60-8f2c-90ad1ac2f9e4",
+        "name": "PostgreSQL Versión Actual",
+        "format": "",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/e4f2dba4-d0a1-4ddc-a47b-a1adc6ef8b48/resource/451fa399-0c2c-4f60-8f2c-90ad1ac2f9e4/download/bd_uaecd_2026.backup",
+        "size": 868922794,
+        "last_modified": "2026-02-27T23:05:49.085340"
+      },
+      {
+        "id": "27fa44a1-ae32-4158-a6d8-411dbadbbc5e",
+        "name": "GeoDataBase Versión 2025",
+        "format": "GDB",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/e4f2dba4-d0a1-4ddc-a47b-a1adc6ef8b48/resource/27fa44a1-ae32-4158-a6d8-411dbadbbc5e/download/gdb_bd_uaecd_2025.zip",
+        "size": 800837658,
+        "last_modified": "2025-03-04T21:40:21.433289"
+      },
+      {
+        "id": "b1cbfecd-d723-4565-ba9c-91e4cc6540bb",
+        "name": "GeoPackage (GPKG) Versión 2025",
+        "format": "GPKG",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/e4f2dba4-d0a1-4ddc-a47b-a1adc6ef8b48/resource/b1cbfecd-d723-4565-ba9c-91e4cc6540bb/download/gpkg_bd_uaecd_2025.zip",
+        "size": 1027905567,
+        "last_modified": "2025-03-04T21:43:56.839617"
+      },
+      {
+        "id": "991e0e9a-de94-4442-85c0-ef6ab803776c",
+        "name": "PostgreSQL Versión 2025",
+        "format": "PostgreSQL",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/e4f2dba4-d0a1-4ddc-a47b-a1adc6ef8b48/resource/991e0e9a-de94-4442-85c0-ef6ab803776c/download/postgis_bd_uaecd_2015.backup",
+        "size": 962621863,
+        "last_modified": "2025-03-04T21:47:35.634676"
+      },
+      {
+        "id": "a4534196-1c33-49f2-973f-3267c9633779",
+        "name": "GeoDataBase Vigencia 2024",
+        "format": "GDB",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/e4f2dba4-d0a1-4ddc-a47b-a1adc6ef8b48/resource/a4534196-1c33-49f2-973f-3267c9633779/download/bd_uaecd.gdb.zip",
+        "size": 718011504,
+        "last_modified": "2024-05-14T21:13:12.149462"
+      },
+      {
+        "id": "f9fd9496-75fd-4f12-9284-3d7aea0a09f7",
+        "name": "GeoPackage (GPKG) Vigencia 2024",
+        "format": "GPKG",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/e4f2dba4-d0a1-4ddc-a47b-a1adc6ef8b48/resource/f9fd9496-75fd-4f12-9284-3d7aea0a09f7/download/bd_uaecd_gpkg.zip",
+        "size": 901909019,
+        "last_modified": "2024-05-17T12:51:26.681116"
+      },
+      {
+        "id": "046918ba-8fa1-4cec-b236-0c3853e70fdd",
+        "name": "PostgreSQL Vigencia 2024",
+        "format": "PostgreSQL",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/e4f2dba4-d0a1-4ddc-a47b-a1adc6ef8b48/resource/046918ba-8fa1-4cec-b236-0c3853e70fdd/download/bd_uaecd.backup",
+        "size": 836984130,
+        "last_modified": "2024-05-17T13:22:42.963993"
+      }
+    ],
+    "nota": "Los recursos se identificaron en catálogo; solo se descargaron las evidencias descritas en el registro. El CRS de cada archivo debe comprobarse antes de importar."
+  },
+  {
+    "id_evidencia": "ckan_localidad_oficial",
+    "titulo": "Localidad. Bogotá D.C",
+    "entidad": "Secretaría Distrital de Planeación - SDP",
+    "url_ficha": "https://datosabiertos.bogota.gov.co/dataset/localidad-bogota-d-c",
+    "fecha_consulta": "2026-11-29",
+    "fecha_dato_declarada": "2022-08-05",
+    "metadatos_modificados": "2023-02-28T23:22:39.471311",
+    "frecuencia_declarada": "Desconocida",
+    "crs_declarado": "EPSG 4686 MAGNA-SIRGAS geographic 2D - 4686",
+    "licencia_id": "CC-BY-4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "recursos_publicados": [
+      {
+        "id": "f1506a99-5ae5-466b-864a-832cd1015ef4",
+        "name": "Servicio REST",
+        "format": "ESRI REST",
+        "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/ordenamientoterritorial/localidad/MapServer",
+        "size": null,
+        "last_modified": null
+      },
+      {
+        "id": "116d5aeb-5668-40d8-a71b-2436087bb8c8",
+        "name": "Web Map Service (WMS) ",
+        "format": "WMS",
+        "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/ordenamientoterritorial/localidad/MapServer/WMSServer?request=GetCapabilities&service=WMS",
+        "size": null,
+        "last_modified": null
+      },
+      {
+        "id": "d2f0c618-fba9-49f8-88aa-5d1e20a235bd",
+        "name": "Web Feature Service (WFS) ",
+        "format": "WFS",
+        "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/services/ordenamientoterritorial/localidad/MapServer/WFSServer?request=GetCapabilities&service=WFS",
+        "size": null,
+        "last_modified": null
+      },
+      {
+        "id": "b6c3fbda-1281-4735-8063-260e75ad95f8",
+        "name": "GeoPackage (GPKG)",
+        "format": "GPKG",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/856cb657-8ca3-4ee8-857f-37211173b1f8/resource/b6c3fbda-1281-4735-8063-260e75ad95f8/download/loca.gpkg",
+        "size": 1069056,
+        "last_modified": "2022-08-05T21:40:04.099478"
+      },
+      {
+        "id": "497b8756-0927-4aee-8da9-ca4e32ca3a8a",
+        "name": "Geo JavaScript Object Notation (GEOJSON)",
+        "format": "GEOJSON",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/856cb657-8ca3-4ee8-857f-37211173b1f8/resource/497b8756-0927-4aee-8da9-ca4e32ca3a8a/download/loca.json",
+        "size": 2363493,
+        "last_modified": "2022-08-05T21:40:37.294529"
+      },
+      {
+        "id": "30916322-7509-4cb4-8241-6be2b5109248",
+        "name": "Shape File (SHP)",
+        "format": "SHP",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/856cb657-8ca3-4ee8-857f-37211173b1f8/resource/30916322-7509-4cb4-8241-6be2b5109248/download/loca.zip",
+        "size": 621571,
+        "last_modified": "2022-08-05T21:41:05.485884"
+      },
+      {
+        "id": "d3c407e7-8067-444c-962e-e2d5593c401a",
+        "name": "Keyhole Markup Zip (KMZ)",
+        "format": "KMZ",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/856cb657-8ca3-4ee8-857f-37211173b1f8/resource/d3c407e7-8067-444c-962e-e2d5593c401a/download/loca.kmz",
+        "size": 667947,
+        "last_modified": "2022-08-05T21:41:31.698447"
+      },
+      {
+        "id": "904d1974-662d-43ae-8c42-e1eab41b86d9",
+        "name": "Drawing Exchange Format (DXF)",
+        "format": "DXF",
+        "url": "https://datosabiertos.bogota.gov.co/dataset/856cb657-8ca3-4ee8-857f-37211173b1f8/resource/904d1974-662d-43ae-8c42-e1eab41b86d9/download/loca.zip",
+        "size": 564764,
+        "last_modified": "2022-08-05T21:42:01.987871"
+      }
+    ],
+    "nota": "Los recursos se identificaron en catálogo; solo se descargaron las evidencias descritas en el registro. El CRS de cada archivo debe comprobarse antes de importar."
+  }
+]

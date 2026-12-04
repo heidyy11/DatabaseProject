@@ -1,0 +1,18 @@
+{
+  "fecha_utc": "2026-12-01T11:44:07.104Z",
+  "resultado": "VALIDADO_POR_OBSERVACION_DIRECTA",
+  "aplicacion": "pgAdmin 4",
+  "base": "la_merced",
+  "usuario": "merced_admin",
+  "servidor": "127.0.0.1:55433",
+  "consulta": "base_datos/visualizacion/01_mapa_completo.sql",
+  "filas_observadas": 651,
+  "geometrias": "Barrio, manzanas, lotes y huellas oficiales sector 008103",
+  "mapa_base": "OpenStreetMap (capa contextual del visor, no almacenada en PostgreSQL)",
+  "captura": "01_mapa_pgadmin.jpg",
+  "sha256": "767995192e69481c4ae647009c87596ab012901a4977c7a216761a3da0387d99",
+  "screenshot_id": "screenshot-0",
+  "ventana": 721048,
+  "tratamiento_imagen": "Captura original sin retoque",
+  "formato_original": "JPEG, tal como lo entregó la captura de ventana"
+}

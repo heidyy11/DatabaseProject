@@ -1,0 +1,12 @@
+{
+  "fecha_utc": "2026-12-01T11:44:59.729369+00:00",
+  "resultado": "IDENTICO",
+  "origen": "Instantánea local 2b778c23ac1a; sin nueva descarga ni cambios en PostgreSQL",
+  "archivos": {
+    "base_datos/ddl/01_esquema.sql": "41fbb87973e63fd15dab2c009d39e3c165cc79c8685be94c9068aad7e4118ca7",
+    "base_datos/ddl/02_integridad.sql": "12c4dddb4312ec08117b1a70d917fc1d913144480295f3b865aecab0bc85a513",
+    "base_datos/carga/03_cargar_datos.sql": "c8a88125335250a9d9db2cbcb95c9a51c76e0ef774df548018ff33a659e6def1",
+    "datos/muestra/muestra_academica.json": "0386f94f8f17f9f70d7c020c50a632c77a3fa77f8489ecddfbae959988057c04",
+    "datos/muestra/MANIFIESTO.json": "8cae9f6a75a7451b95f68e17a847a3074b47e5e44acba54496ee9a5054b21bd3"
+  }
+}

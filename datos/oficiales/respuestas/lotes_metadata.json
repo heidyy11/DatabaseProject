@@ -1,0 +1,326 @@
+{
+ "currentVersion": 11.3,
+ "cimVersion": "3.3.0",
+ "id": 0,
+ "name": "Lote",
+ "type": "Feature Layer",
+ "description": "Mínima unidad geográfica donde se ubica uno o más predios ya sean urbanos o rurales.  Información actualizada con corte al ultimo domingo de cada mes.",
+ "geometryType": "esriGeometryPolygon",
+ "sourceSpatialReference": {
+  "wkid": 4326,
+  "latestWkid": 4326,
+  "xyTolerance": 8.98315284119521E-9,
+  "zTolerance": 0.001,
+  "mTolerance": 0.001,
+  "falseX": -400,
+  "falseY": -400,
+  "xyUnits": 9.999999999999999E8,
+  "falseZ": 0,
+  "zUnits": 1,
+  "falseM": 0,
+  "mUnits": 1
+ },
+ "copyrightText": "Unidad Administrativa Especial de Catastro Distrital - UAECD",
+ "parentLayer": null,
+ "subLayers": [],
+ "minScale": 10000,
+ "maxScale": 0,
+ "drawingInfo": {
+  "renderer": {
+   "type": "simple",
+   "symbol": {
+    "type": "esriSFS",
+    "style": "esriSFSSolid",
+    "color": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "outline": {
+     "type": "esriSLS",
+     "style": "esriSLSSolid",
+     "color": [
+      217,
+      208,
+      176,
+      255
+     ],
+     "width": 0.7999354080000001
+    }
+   }
+  },
+  "scaleSymbols": false,
+  "transparency": 0,
+  "labelingInfo": null
+ },
+ "defaultVisibility": true,
+ "extent": {
+  "xmin": -74.450724163,
+  "ymin": 3.73067253300002,
+  "xmax": -73.989018105,
+  "ymax": 4.83695168200001,
+  "spatialReference": {
+   "wkid": 4326,
+   "latestWkid": 4326,
+   "xyTolerance": 8.983152841195215E-9,
+   "zTolerance": 0.001,
+   "mTolerance": 0.001,
+   "falseX": -400,
+   "falseY": -400,
+   "xyUnits": 9.999999999999999E8,
+   "falseZ": -100000,
+   "zUnits": 10000,
+   "falseM": -100000,
+   "mUnits": 10000
+  }
+ },
+ "hasAttachments": false,
+ "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+ "displayField": "LOTCODIGO",
+ "typeIdField": null,
+ "subtypeFieldName": null,
+ "subtypeField": null,
+ "defaultSubtypeCode": null,
+ "fields": [
+  {
+   "name": "OBJECTID",
+   "type": "esriFieldTypeOID",
+   "alias": "OBJECTID",
+   "domain": null
+  },
+  {
+   "name": "LOTCODIGO",
+   "type": "esriFieldTypeString",
+   "alias": "Identificador unico del lote",
+   "length": 12,
+   "domain": null
+  },
+  {
+   "name": "LOTDISPERS",
+   "type": "esriFieldTypeString",
+   "alias": "Disperso",
+   "length": 1,
+   "domain": {
+    "type": "codedValue",
+    "name": "D_LotDispers",
+    "description": "Dominio de Disperso",
+    "codedValues": [
+     {
+      "name": "Matriz",
+      "code": "M"
+     },
+     {
+      "name": "Disperso",
+      "code": "D"
+     },
+     {
+      "name": "No",
+      "code": "N"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "splitPolicy": "esriSPTDefaultValue"
+   }
+  },
+  {
+   "name": "LOTILDISPE",
+   "type": "esriFieldTypeString",
+   "alias": "Identificador del lote disperso",
+   "length": 12,
+   "domain": null
+  },
+  {
+   "name": "LOTUPREDIA",
+   "type": "esriFieldTypeInteger",
+   "alias": "Unidad predial",
+   "domain": null
+  },
+  {
+   "name": "MANZCODIGO",
+   "type": "esriFieldTypeString",
+   "alias": "Codigo Manzana",
+   "length": 9,
+   "domain": null
+  },
+  {
+   "name": "LOTDISTRIT",
+   "type": "esriFieldTypeInteger",
+   "alias": "Distrito",
+   "domain": {
+    "type": "codedValue",
+    "name": "D_LotDistrit",
+    "description": "Dominio lote distrito",
+    "codedValues": [
+     {
+      "name": "Si",
+      "code": 1
+     },
+     {
+      "name": "No",
+      "code": 0
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "splitPolicy": "esriSPTDefaultValue"
+   }
+  },
+  {
+   "name": "SHAPE",
+   "type": "esriFieldTypeGeometry",
+   "alias": "SHAPE",
+   "domain": null
+  },
+  {
+   "name": "SHAPE.AREA",
+   "type": "esriFieldTypeDouble",
+   "alias": "SHAPE.AREA",
+   "domain": null
+  },
+  {
+   "name": "SHAPE.LEN",
+   "type": "esriFieldTypeDouble",
+   "alias": "SHAPE.LEN",
+   "domain": null
+  }
+ ],
+ "geometryField": {
+  "name": "SHAPE",
+  "type": "esriFieldTypeGeometry",
+  "alias": "SHAPE"
+ },
+ "indexes": [
+  {
+   "name": "G2589LOTCODIGO",
+   "fields": "LOTCODIGO",
+   "isAscending": true,
+   "isUnique": false,
+   "description": ""
+  },
+  {
+   "name": "G2589MANZCODIGO",
+   "fields": "MANZCODIGO",
+   "isAscending": true,
+   "isUnique": false,
+   "description": ""
+  },
+  {
+   "name": "R899_SDE_ROWID_UK",
+   "fields": "OBJECTID",
+   "isAscending": true,
+   "isUnique": true,
+   "description": ""
+  },
+  {
+   "name": "A813_IX1",
+   "fields": "SHAPE",
+   "isAscending": true,
+   "isUnique": true,
+   "description": ""
+  }
+ ],
+ "subtypes": [],
+ "relationships": [
+  {
+   "id": 0,
+   "name": "Tiene el uso",
+   "relatedTableId": 2,
+   "role": "esriRelRoleOrigin",
+   "keyField": "LOTCODIGO",
+   "cardinality": "esriRelCardinalityOneToMany",
+   "composite": false,
+   "catalogID": "{EC6CBF73-68E8-44C4-9312-773542B4DA57}"
+  },
+  {
+   "id": 1,
+   "name": "Tiene el estrato",
+   "relatedTableId": 1,
+   "role": "esriRelRoleOrigin",
+   "keyField": "LOTCODIGO",
+   "cardinality": "esriRelCardinalityOneToMany",
+   "composite": false,
+   "catalogID": "{8C645A78-A3F1-402C-A1D3-E6977D1245C4}"
+  },
+  {
+   "id": 2,
+   "name": "Contiene",
+   "relatedTableId": 3,
+   "role": "esriRelRoleOrigin",
+   "keyField": "LOTCODIGO",
+   "cardinality": "esriRelCardinalityOneToMany",
+   "composite": false,
+   "catalogID": "{61526DAC-0C9D-4254-9065-D670E068BA44}"
+  }
+ ],
+ "canModifyLayer": true,
+ "canScaleSymbols": false,
+ "hasLabels": false,
+ "capabilities": "Map,Query,Data",
+ "maxRecordCount": 2000,
+ "supportsStatistics": true,
+ "supportsExceedsLimitStatistics": true,
+ "supportsAdvancedQueries": true,
+ "supportedQueryFormats": "JSON, geoJSON, PBF",
+ "isDataVersioned": false,
+ "ownershipBasedAccessControlForFeatures": {"allowOthersToQuery": true},
+ "useStandardizedQueries": true,
+ "supportedSpatialRelationships": [
+  "esriSpatialRelIntersects",
+  "esriSpatialRelContains",
+  "esriSpatialRelCrosses",
+  "esriSpatialRelEnvelopeIntersects",
+  "esriSpatialRelIndexIntersects",
+  "esriSpatialRelOverlaps",
+  "esriSpatialRelTouches",
+  "esriSpatialRelWithin",
+  "esriSpatialRelRelation"
+ ],
+ "advancedQueryCapabilities": {
+  "useStandardizedQueries": true,
+  "supportsStatistics": true,
+  "supportsPercentileStatistics": true,
+  "supportsHavingClause": true,
+  "supportsOrderBy": true,
+  "supportsDistinct": true,
+  "supportsCountDistinct": true,
+  "supportsAdvancedQueryRelated": true,
+  "supportsQueryRelatedPagination": true,
+  "supportsPagination": true,
+  "supportsLod": false,
+  "supportsQueryWithLodSR": false,
+  "supportsTrueCurve": true,
+  "supportsQueryWithDatumTransformation": true,
+  "supportsReturningQueryExtent": true,
+  "supportsQueryWithDistance": true,
+  "supportsSqlExpression": true,
+  "supportsTimeRelation": true,
+  "supportsSqlFormat": false,
+  "supportsQueryAnalytic": true,
+  "supportsCurrentUserQueries": true
+ },
+ "supportsDatumTransformation": true,
+ "advancedQueryAnalyticCapabilities": {
+  "supportsLinearRegression": true,
+  "supportsAsync": false,
+  "supportsPercentileAnalytic": true
+ },
+ "dateFieldsTimeReference": null,
+ "preferredTimeReference": null,
+ "datesInUnknownTimezone": false,
+ "hasGeometryProperties": true,
+ "geometryProperties": {
+  "shapeAreaFieldName": "SHAPE.AREA",
+  "shapeLengthFieldName": "SHAPE.LEN",
+  "units": "esriDecimalDegrees",
+  "mapUnits": {"uwkid": 9102}
+ },
+ "hasMetadata": true,
+ "isDataArchived": false,
+ "archivingInfo": {
+  "supportsQueryWithHistoricMoment": false,
+  "startArchivingMoment": -1
+ },
+ "supportsCoordinatesQuantization": true,
+ "supportsDynamicLegends": true,
+ "serviceItemId": "6197002b937847219585ff731458a7ee"
+}

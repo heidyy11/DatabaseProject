@@ -1,0 +1,245 @@
+{
+  "fecha_consulta": "2026-12-01",
+  "zona_horaria": "America/Bogota",
+  "captura_id": "2b778c23ac1a",
+  "ambito": "008103 LA MERCED, Santa Fe",
+  "naturaleza": "OFICIAL",
+  "tratamiento": "Extracción por atributos con salida 4326; en carga Polygon se promueve a MultiPolygon. No se fusionan huellas ni se reparan geometrías silenciosamente.",
+  "capas": {
+    "sector": {
+      "servicio": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/sectorcatastral/MapServer/0",
+      "filtro": "SCACODIGO='008103'",
+      "campos": [
+        "OBJECTID",
+        "SCACODIGO",
+        "SCANOMBRE",
+        "SCATIPO"
+      ],
+      "srid_salida": 4326,
+      "filas": 1,
+      "archivo": "datos/oficiales/sector.geojson",
+      "sha256": "3c68c8e9cd80f2be3fc331d259abce3abbbff1e95748e90d61eb0cd6d1b640ef",
+      "fecha_dato_declarada": "2026-10-25",
+      "fecha_metadatos": "2026-11-05T15:42:17.889943",
+      "licencia_catalogo": "CC-BY-4.0",
+      "respuestas": [
+        {
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/sectorcatastral/MapServer/0?f=pjson",
+          "http": 200,
+          "archivo": "datos/oficiales/respuestas/sector_metadata.json",
+          "bytes": 13035,
+          "sha256": "c37a881f44c0d10e74fe2c2f4e81ee50fc72217d043e58be93ed4cf074206e44",
+          "consulta_utc": "2026-12-01T11:31:23.239708+00:00"
+        },
+        {
+          "url": "https://datosabiertos.bogota.gov.co/api/3/action/package_show?id=sector-catastral",
+          "http": 200,
+          "archivo": "datos/oficiales/respuestas/sector_catalogo.json",
+          "bytes": 43404,
+          "sha256": "e7f465e21a0e5df21bb4dfcbc92997fdf6e9742f1c3bd870e8a2376cfbea111b",
+          "consulta_utc": "2026-12-01T11:31:28.566787+00:00"
+        },
+        {
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/sectorcatastral/MapServer/0/query?where=SCACODIGO%3D%27008103%27&returnCountOnly=true&f=json",
+          "http": 200,
+          "archivo": "datos/oficiales/respuestas/sector_conteo_antes.json",
+          "bytes": 11,
+          "sha256": "6aea6dfe6561984cdc5c54ead84d47d2cf29e48253ae282aef237404adad4661",
+          "consulta_utc": "2026-12-01T11:31:28.915152+00:00"
+        },
+        {
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/sectorcatastral/MapServer/0/query?where=SCACODIGO%3D%27008103%27&outFields=OBJECTID%2CSCACODIGO%2CSCANOMBRE%2CSCATIPO&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=1000&f=geojson",
+          "http": 200,
+          "archivo": "datos/oficiales/respuestas/sector_000000.geojson",
+          "bytes": 7307,
+          "sha256": "4ccfa73fee4ab0109fdd8c4b0cc6187c87913c523f9af3f1fa6d677fce27dfee",
+          "consulta_utc": "2026-12-01T11:31:29.300650+00:00"
+        },
+        {
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/sectorcatastral/MapServer/0/query?where=SCACODIGO%3D%27008103%27&returnCountOnly=true&f=json",
+          "http": 200,
+          "archivo": "datos/oficiales/respuestas/sector_conteo_despues.json",
+          "bytes": 11,
+          "sha256": "6aea6dfe6561984cdc5c54ead84d47d2cf29e48253ae282aef237404adad4661",
+          "consulta_utc": "2026-12-01T11:31:29.631045+00:00"
+        }
+      ]
+    },
+    "manzanas": {
+      "servicio": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/manzana/MapServer/0",
+      "filtro": "SECCODIGO='008103'",
+      "campos": [
+        "OBJECTID",
+        "MANCODIGO",
+        "SECCODIGO"
+      ],
+      "srid_salida": 4326,
+      "filas": 9,
+      "archivo": "datos/oficiales/manzanas.geojson",
+      "sha256": "deec5b669763a380df65a5df9afddd751905c9a744e6ef81bd2f363054617c61",
+      "fecha_dato_declarada": "2026-10-25",
+      "fecha_metadatos": "2026-11-05T14:43:40.242409",
+      "licencia_catalogo": "CC-BY-4.0",
+      "respuestas": [
+        {
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/manzana/MapServer/0?f=pjson",
+          "http": 200,
+          "archivo": "datos/oficiales/respuestas/manzanas_metadata.json",
+          "bytes": 5383,
+          "sha256": "fc80bc15b76491e604684fd1c0b7f27be8f505531fdec0c8572c8c8fc6447382",
+          "consulta_utc": "2026-12-01T11:31:23.182185+00:00"
+        },
+        {
+          "url": "https://datosabiertos.bogota.gov.co/api/3/action/package_show?id=manzana",
+          "http": 200,
+          "archivo": "datos/oficiales/respuestas/manzanas_catalogo.json",
+          "bytes": 42813,
+          "sha256": "e53026a41cb47b661aed6cb2af050fc4295da897990b7ddcf3952642a332ce86",
+          "consulta_utc": "2026-12-01T11:31:28.300486+00:00"
+        },
+        {
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/manzana/MapServer/0/query?where=SECCODIGO%3D%27008103%27&returnCountOnly=true&f=json",
+          "http": 200,
+          "archivo": "datos/oficiales/respuestas/manzanas_conteo_antes.json",
+          "bytes": 11,
+          "sha256": "77225c1b889e1a23d33f5e7724a89deba869a0b481aff9fe90736b56532d0542",
+          "consulta_utc": "2026-12-01T11:31:28.639063+00:00"
+        },
+        {
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/manzana/MapServer/0/query?where=SECCODIGO%3D%27008103%27&outFields=OBJECTID%2CMANCODIGO%2CSECCODIGO&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=1000&f=geojson",
+          "http": 200,
+          "archivo": "datos/oficiales/respuestas/manzanas_000000.geojson",
+          "bytes": 78628,
+          "sha256": "52e6ce83bf2e5f72e650720b551713b595c7d69580becb57f9ef7fe045028b2b",
+          "consulta_utc": "2026-12-01T11:31:29.157910+00:00"
+        },
+        {
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/manzana/MapServer/0/query?where=SECCODIGO%3D%27008103%27&returnCountOnly=true&f=json",
+          "http": 200,
+          "archivo": "datos/oficiales/respuestas/manzanas_conteo_despues.json",
+          "bytes": 11,
+          "sha256": "77225c1b889e1a23d33f5e7724a89deba869a0b481aff9fe90736b56532d0542",
+          "consulta_utc": "2026-12-01T11:31:29.470716+00:00"
+        }
+      ]
+    },
+    "lotes": {
+      "servicio": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer/0",
+      "filtro": "MANZCODIGO LIKE '008103%'",
+      "campos": [
+        "OBJECTID",
+        "LOTCODIGO",
+        "MANZCODIGO"
+      ],
+      "srid_salida": 4326,
+      "filas": 125,
+      "archivo": "datos/oficiales/lotes.geojson",
+      "sha256": "cfdfc782daa96dc6c5b0b15e660211bd815a8f9bf2e01e321ca8379b4dbb12f8",
+      "fecha_dato_declarada": "2026-10-25",
+      "fecha_metadatos": "2026-11-04T21:24:30.663335",
+      "licencia_catalogo": "CC-BY-4.0",
+      "respuestas": [
+        {
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer/0?f=pjson",
+          "http": 200,
+          "archivo": "datos/oficiales/respuestas/lotes_metadata.json",
+          "bytes": 7472,
+          "sha256": "2b4c7d79782badbc749d6ad0406a7315bc2906df06d6092ac82a41437865e9af",
+          "consulta_utc": "2026-12-01T11:31:23.190637+00:00"
+        },
+        {
+          "url": "https://datosabiertos.bogota.gov.co/api/3/action/package_show?id=lote",
+          "http": 200,
+          "archivo": "datos/oficiales/respuestas/lotes_catalogo.json",
+          "bytes": 41818,
+          "sha256": "71b74e470d15638eb11a9c105fdd7bfc474be9cad5719c8908bb361f8a54cc0b",
+          "consulta_utc": "2026-12-01T11:31:28.808423+00:00"
+        },
+        {
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer/0/query?where=MANZCODIGO+LIKE+%27008103%25%27&returnCountOnly=true&f=json",
+          "http": 200,
+          "archivo": "datos/oficiales/respuestas/lotes_conteo_antes.json",
+          "bytes": 13,
+          "sha256": "e8972a95fd9acfd6bf5ca2fe607dff6840a66e0af1bb4f27e7fea77d31e1cd32",
+          "consulta_utc": "2026-12-01T11:31:29.287872+00:00"
+        },
+        {
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer/0/query?where=MANZCODIGO+LIKE+%27008103%25%27&outFields=OBJECTID%2CLOTCODIGO%2CMANZCODIGO&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=1000&f=geojson",
+          "http": 200,
+          "archivo": "datos/oficiales/respuestas/lotes_000000.geojson",
+          "bytes": 178322,
+          "sha256": "f71af2fbb81449d5b35c75bc66e17e222284552fb9fe1c42bf5253e99250096c",
+          "consulta_utc": "2026-12-01T11:31:30.175805+00:00"
+        },
+        {
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/lote/MapServer/0/query?where=MANZCODIGO+LIKE+%27008103%25%27&returnCountOnly=true&f=json",
+          "http": 200,
+          "archivo": "datos/oficiales/respuestas/lotes_conteo_despues.json",
+          "bytes": 13,
+          "sha256": "e8972a95fd9acfd6bf5ca2fe607dff6840a66e0af1bb4f27e7fea77d31e1cd32",
+          "consulta_utc": "2026-12-01T11:31:30.628841+00:00"
+        }
+      ]
+    },
+    "huellas": {
+      "servicio": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/construccion/MapServer/0",
+      "filtro": "LOTECODIGO LIKE '008103%'",
+      "campos": [
+        "OBJECTID",
+        "CONCODIGO",
+        "LOTECODIGO",
+        "CONNPISOS",
+        "CONALTURA"
+      ],
+      "srid_salida": 4326,
+      "filas": 516,
+      "archivo": "datos/oficiales/huellas.geojson",
+      "sha256": "4f0229b0ccbee65c919d6907858c94354fc536cb51202f0be5fb0da9d1e7ddb8",
+      "fecha_dato_declarada": "2026-10-25",
+      "fecha_metadatos": "2026-11-04T20:25:47.299278",
+      "licencia_catalogo": "CC-BY-4.0",
+      "respuestas": [
+        {
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/construccion/MapServer/0?f=pjson",
+          "http": 200,
+          "archivo": "datos/oficiales/respuestas/huellas_metadata.json",
+          "bytes": 12207,
+          "sha256": "fe80f43184d74c050b675ce0d1a3bd654a665891a23b9b3aacdf54f1638f538f",
+          "consulta_utc": "2026-12-01T11:31:23.238968+00:00"
+        },
+        {
+          "url": "https://datosabiertos.bogota.gov.co/api/3/action/package_show?id=construccion",
+          "http": 200,
+          "archivo": "datos/oficiales/respuestas/huellas_catalogo.json",
+          "bytes": 42080,
+          "sha256": "a056a440690bd0c71a888fbfe08be547e2792bf1299a5851b3be3cd4920bbb8b",
+          "consulta_utc": "2026-12-01T11:31:28.848361+00:00"
+        },
+        {
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/construccion/MapServer/0/query?where=LOTECODIGO+LIKE+%27008103%25%27&returnCountOnly=true&f=json",
+          "http": 200,
+          "archivo": "datos/oficiales/respuestas/huellas_conteo_antes.json",
+          "bytes": 13,
+          "sha256": "67e28de17bf6003d8314e1873654b77fa1a38d693190382bb11d5970678bf2af",
+          "consulta_utc": "2026-12-01T11:31:29.233739+00:00"
+        },
+        {
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/construccion/MapServer/0/query?where=LOTECODIGO+LIKE+%27008103%25%27&outFields=OBJECTID%2CCONCODIGO%2CLOTECODIGO%2CCONNPISOS%2CCONALTURA&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=1000&f=geojson",
+          "http": 200,
+          "archivo": "datos/oficiales/respuestas/huellas_000000.geojson",
+          "bytes": 347862,
+          "sha256": "5c9bac9460b8240aa1f3ac206bff4bdf16a9e89b232d97f2d1e5495ef6a2dc5f",
+          "consulta_utc": "2026-12-01T11:31:30.288321+00:00"
+        },
+        {
+          "url": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/catastro/construccion/MapServer/0/query?where=LOTECODIGO+LIKE+%27008103%25%27&returnCountOnly=true&f=json",
+          "http": 200,
+          "archivo": "datos/oficiales/respuestas/huellas_conteo_despues.json",
+          "bytes": 13,
+          "sha256": "67e28de17bf6003d8314e1873654b77fa1a38d693190382bb11d5970678bf2af",
+          "consulta_utc": "2026-12-01T11:31:30.695916+00:00"
+        }
+      ]
+    }
+  }
+}

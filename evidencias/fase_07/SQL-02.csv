@@ -1,0 +1,2 @@
+﻿predio_id,codigo_predio,direccion,area_terreno_m2,codigo_manzana,codigo_sector,barrio,codigo_fuente,naturaleza
+1,ACAD-P-0001,DIRECCIÓN ACADÉMICA M001-P01 (FICTICIA),301.79,008103001,008103,LA MERCED,ACAD_GENERADOR_V1_8103,SINTETICA

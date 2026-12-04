@@ -1,0 +1,411 @@
+{
+  "fecha_utc": "2026-12-01T13:37:26.848567+00:00",
+  "metodo": "Flask test_client con WSGI real y PostgreSQL real bajo merced_web; pruebas iniciales de fase 05",
+  "persistencia": {
+    "commit_real": true,
+    "comprobado_desde_conexion_independiente": true,
+    "predio_ensayo": [
+      36,
+      "ACAD-P-990005001",
+      "DIRECCIÓN ACADÉMICA PRUEBA <script>alert(1)</script> O'Brien %_ (FICTICIA)",
+      "75.25",
+      "008103001",
+      "ACAD_REGISTRO_MANUAL_V1",
+      "SINTETICA"
+    ],
+    "retirado_al_final": true
+  },
+  "errores_operacion": "Excepciones inyectadas explícitamente en la conexión/escritura; PostgreSQL no se detuvo",
+  "versiones": {
+    "Flask": "3.1.3",
+    "psycopg": "3.2.13",
+    "waitress": "3.0.2"
+  },
+  "esquema_sha256": "b2b7ab9c54fd70ab2f56e9c7b4dd1343146cd9134f8c1f69f530e4cfdca992e5",
+  "contenidos_finales": {
+    "predial.fuente_informacion": {
+      "filas": 6,
+      "sha256": "1ed4eb26ff71085adbfe36d834331a577e5d0414da7070c6c43e81d606417258"
+    },
+    "predial.barrio": {
+      "filas": 1,
+      "sha256": "39590b9dd5db160878218a43306f45adc3f2f6b757429abe412b93b7f4c7616b"
+    },
+    "predial.manzana": {
+      "filas": 9,
+      "sha256": "84265de24d0ed2be562ad51131eeeb2e5dcde6a623a977338e81776fe7387f4d"
+    },
+    "cartografia.lote": {
+      "filas": 125,
+      "sha256": "a6cc355548d571b27371af718871661e47f773ffe14c62d28c5ef833800c98d1"
+    },
+    "cartografia.construccion_cartografica": {
+      "filas": 123,
+      "sha256": "028f72a9cacf27b9468909ba8071d275133057a0b64d3bf04169c86e388c2ca6"
+    },
+    "cartografia.huella_construccion": {
+      "filas": 516,
+      "sha256": "51cc1c161c1ffcf42fb4fc59bcb3a15d35800d5a9dcb365038aeda294fc22037"
+    },
+    "predial.uso": {
+      "filas": 4,
+      "sha256": "7003bf81c916804409b122dbe62e1a55df309a672ad656d6d48465eda738a696"
+    },
+    "predial.predio": {
+      "filas": 15,
+      "sha256": "58d6958d0076e3bdaa7b84fc8ac3ac74c3504eea85c62e4c15362a3e4c9a08a7"
+    },
+    "predial.construccion": {
+      "filas": 8,
+      "sha256": "58bc76b98872a1c30d2622ceba8981b131c4fb4488f03d54c7cc4ce6b71b6d68"
+    },
+    "predial.avaluo_predial": {
+      "filas": 15,
+      "sha256": "98e4c6f07d741cad87caf9506acc79937f79a5b8fe9153490d2f80e7b0cdae6e"
+    }
+  },
+  "casos": [
+    {
+      "id": "WEB-01-LISTADO-REAL",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-02-ROTULO-SINTETICO",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-03-CABECERAS",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-BUSCAR-CODIGO",
+      "resultado": "APROBADO",
+      "detalle": {
+        "filas_html": 1,
+        "http": 200
+      }
+    },
+    {
+      "id": "WEB-BUSCAR-CODIGO-NORMALIZADO",
+      "resultado": "APROBADO",
+      "detalle": {
+        "filas_html": 1,
+        "http": 200
+      }
+    },
+    {
+      "id": "WEB-BUSCAR-DIRECCION",
+      "resultado": "APROBADO",
+      "detalle": {
+        "filas_html": 5,
+        "http": 200
+      }
+    },
+    {
+      "id": "WEB-BUSCAR-SIN-RESULTADO",
+      "resultado": "APROBADO",
+      "detalle": {
+        "filas_html": 0,
+        "http": 200
+      }
+    },
+    {
+      "id": "WEB-BUSCAR-INYECCION",
+      "resultado": "APROBADO",
+      "detalle": {
+        "filas_html": 0,
+        "http": 200
+      }
+    },
+    {
+      "id": "WEB-BUSCAR-PORCENTAJE-LITERAL",
+      "resultado": "APROBADO",
+      "detalle": {
+        "filas_html": 0,
+        "http": 200
+      }
+    },
+    {
+      "id": "WEB-BUSCAR-XSS-ESCAPADO",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-BUSCAR-INVALIDO-VACIO",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-BUSCAR-INVALIDO-CRITERIO",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-BUSCAR-INVALIDO-LONGITUD",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-BUSCAR-INVALIDO-PARAMETRO-AJENO",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-FORMULARIO-NUEVE-MANZANAS",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-FORMULARIO-FUENTE-NO-ELEGIBLE",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-COOKIE-SESION",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-CSRF-AUSENTE",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-CSRF-INCORRECTO",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-REGISTRO-INVALIDO-CODIGO",
+      "resultado": "APROBADO",
+      "detalle": {
+        "http": 422
+      }
+    },
+    {
+      "id": "WEB-REGISTRO-INVALIDO-CODIGO-VACIO",
+      "resultado": "APROBADO",
+      "detalle": {
+        "http": 422
+      }
+    },
+    {
+      "id": "WEB-REGISTRO-INVALIDO-CODIGO-LARGO",
+      "resultado": "APROBADO",
+      "detalle": {
+        "http": 422
+      }
+    },
+    {
+      "id": "WEB-REGISTRO-INVALIDO-DIRECCION-SIN-ROTULO",
+      "resultado": "APROBADO",
+      "detalle": {
+        "http": 422
+      }
+    },
+    {
+      "id": "WEB-REGISTRO-INVALIDO-DIRECCION-SOLO-PREFIJO",
+      "resultado": "APROBADO",
+      "detalle": {
+        "http": 422
+      }
+    },
+    {
+      "id": "WEB-REGISTRO-INVALIDO-DIRECCION-LARGA",
+      "resultado": "APROBADO",
+      "detalle": {
+        "http": 422
+      }
+    },
+    {
+      "id": "WEB-REGISTRO-INVALIDO-DIRECCION-CONTROL",
+      "resultado": "APROBADO",
+      "detalle": {
+        "http": 422
+      }
+    },
+    {
+      "id": "WEB-REGISTRO-INVALIDO-AREA-CERO",
+      "resultado": "APROBADO",
+      "detalle": {
+        "http": 422
+      }
+    },
+    {
+      "id": "WEB-REGISTRO-INVALIDO-AREA-NEGATIVA",
+      "resultado": "APROBADO",
+      "detalle": {
+        "http": 422
+      }
+    },
+    {
+      "id": "WEB-REGISTRO-INVALIDO-AREA-NAN",
+      "resultado": "APROBADO",
+      "detalle": {
+        "http": 422
+      }
+    },
+    {
+      "id": "WEB-REGISTRO-INVALIDO-AREA-INFINITO",
+      "resultado": "APROBADO",
+      "detalle": {
+        "http": 422
+      }
+    },
+    {
+      "id": "WEB-REGISTRO-INVALIDO-AREA-EXPONENTE",
+      "resultado": "APROBADO",
+      "detalle": {
+        "http": 422
+      }
+    },
+    {
+      "id": "WEB-REGISTRO-INVALIDO-AREA-TRES-DECIMALES",
+      "resultado": "APROBADO",
+      "detalle": {
+        "http": 422
+      }
+    },
+    {
+      "id": "WEB-REGISTRO-INVALIDO-AREA-DESBORDE",
+      "resultado": "APROBADO",
+      "detalle": {
+        "http": 422
+      }
+    },
+    {
+      "id": "WEB-REGISTRO-INVALIDO-MANZANA-VACIA",
+      "resultado": "APROBADO",
+      "detalle": {
+        "http": 422
+      }
+    },
+    {
+      "id": "WEB-REGISTRO-INVALIDO-MANZANA-NEGATIVA",
+      "resultado": "APROBADO",
+      "detalle": {
+        "http": 422
+      }
+    },
+    {
+      "id": "WEB-REGISTRO-INVALIDO-MANZANA-INEXISTENTE",
+      "resultado": "APROBADO",
+      "detalle": {
+        "http": 422
+      }
+    },
+    {
+      "id": "WEB-REGISTRO-INVALIDO-FUENTE-SUPLANTADA",
+      "resultado": "APROBADO",
+      "detalle": {
+        "http": 422
+      }
+    },
+    {
+      "id": "WEB-REGISTRO-PARAMETRO-DUPLICADO",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-REGISTRO-DUPLICADO",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-USUARIO-RESTRINGIDO",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-REGISTRO-POST-REDIRECT-GET",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-PERSISTENCIA-OTRA-CONEXION",
+      "resultado": "APROBADO",
+      "detalle": [
+        36,
+        "ACAD-P-990005001",
+        "DIRECCIÓN ACADÉMICA PRUEBA <script>alert(1)</script> O'Brien %_ (FICTICIA)",
+        "75.25",
+        "008103001",
+        "ACAD_REGISTRO_MANUAL_V1",
+        "SINTETICA"
+      ]
+    },
+    {
+      "id": "WEB-REGISTRO-RESULTADO-VISIBLE",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-REGISTRO-XSS-COMILLAS-COMO-TEXTO",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-REGISTRO-SIN-HIJOS",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-BUSCAR-REGISTRO-NUEVO-LITERAL",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-FALLO-INYECTADO-LISTADO",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-FALLO-INYECTADO-BUSQUEDA",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-FALLO-INYECTADO-FORMULARIO",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-FALLO-INYECTADO-REGISTRO",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-ERROR-404",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-METODO-405",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-LIMITE-CUERPO-413",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-CSS-SERVIDO",
+      "resultado": "APROBADO",
+      "detalle": null
+    },
+    {
+      "id": "WEB-FINAL-FILAS-ESQUEMA-CONSERVADOS",
+      "resultado": "APROBADO",
+      "detalle": "Retirado solo el predio confirmado de ensayo; secuencias pueden consumir números."
+    }
+  ],
+  "todos_aprobados": true,
+  "resumen": {
+    "APROBADO": 55,
+    "FALLIDO": 0
+  }
+}

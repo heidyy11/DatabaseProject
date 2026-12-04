@@ -1,0 +1,15 @@
+{
+  "fecha_utc": "2026-12-01T13:42:47.930735+00:00",
+  "direccion_local": "http://127.0.0.1:5055/",
+  "servidor": "Waitress 3.0.2 en loopback; sin depurador",
+  "rutas_http_comprobadas": [
+    "/",
+    "/predios/nuevo",
+    "/static/estilos.css"
+  ],
+  "respuestas_comprobadas": 200,
+  "servidor_preview_activo_al_cierre": false,
+  "publicacion_externa": false,
+  "inicio_usuario": ".\\.venv\\Scripts\\python.exe -m aplicacion",
+  "version_python": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]"
+}

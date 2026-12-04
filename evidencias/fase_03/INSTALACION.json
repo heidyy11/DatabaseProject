@@ -1,0 +1,1859 @@
+{
+  "estado": "INSTALADO",
+  "fecha_utc": "2026-12-01T11:33:02.290199+00:00",
+  "archivos": {
+    "base_datos/ddl/01_esquema.sql": "41fbb87973e63fd15dab2c009d39e3c165cc79c8685be94c9068aad7e4118ca7",
+    "base_datos/ddl/02_integridad.sql": "12c4dddb4312ec08117b1a70d917fc1d913144480295f3b865aecab0bc85a513",
+    "base_datos/ddl/03_vistas_cartograficas.sql": "be746559f08493289ea939e99c8fb32c3131ef3b6490ac45e5f4039644a9deef",
+    "base_datos/carga/03_cargar_datos.sql": "c8a88125335250a9d9db2cbcb95c9a51c76e0ef774df548018ff33a659e6def1"
+  },
+  "versiones": {
+    "base": "la_merced",
+    "usuario": "merced_admin",
+    "postgresql": "PostgreSQL 18.7 (Debian 18.7-1.pgdg13+5) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+    "postgis": "POSTGIS=\"3.7.0 1fdbb1c\" [EXTENSION] PGSQL=\"180\" GEOS=\"3.15.1-CAPI-1.21.2\" PROJ=\"9.9.0 NETWORK_ENABLED=OFF URL_ENDPOINT=https://cdn.proj.org USER_WRITABLE_DIRECTORY=/var/lib/postgresql/.local/share/proj DATABASE_PATH=/usr/share/proj/proj.db\" (compiled against PROJ 9.9.0) LIBXML=\"2.9.14\" LIBJSON=\"0.18\" LIBPROTOBUF=\"1.5.1\" WAGYU=\"0.5.0 (Internal)\" TOPOLOGY"
+  },
+  "contenidos": {
+    "predial.fuente_informacion": {
+      "filas": 6,
+      "sha256": "1ed4eb26ff71085adbfe36d834331a577e5d0414da7070c6c43e81d606417258"
+    },
+    "predial.barrio": {
+      "filas": 1,
+      "sha256": "39590b9dd5db160878218a43306f45adc3f2f6b757429abe412b93b7f4c7616b"
+    },
+    "predial.manzana": {
+      "filas": 9,
+      "sha256": "84265de24d0ed2be562ad51131eeeb2e5dcde6a623a977338e81776fe7387f4d"
+    },
+    "cartografia.lote": {
+      "filas": 125,
+      "sha256": "a6cc355548d571b27371af718871661e47f773ffe14c62d28c5ef833800c98d1"
+    },
+    "cartografia.construccion_cartografica": {
+      "filas": 123,
+      "sha256": "028f72a9cacf27b9468909ba8071d275133057a0b64d3bf04169c86e388c2ca6"
+    },
+    "cartografia.huella_construccion": {
+      "filas": 516,
+      "sha256": "51cc1c161c1ffcf42fb4fc59bcb3a15d35800d5a9dcb365038aeda294fc22037"
+    },
+    "predial.uso": {
+      "filas": 4,
+      "sha256": "7003bf81c916804409b122dbe62e1a55df309a672ad656d6d48465eda738a696"
+    },
+    "predial.predio": {
+      "filas": 15,
+      "sha256": "58d6958d0076e3bdaa7b84fc8ac3ac74c3504eea85c62e4c15362a3e4c9a08a7"
+    },
+    "predial.construccion": {
+      "filas": 8,
+      "sha256": "58bc76b98872a1c30d2622ceba8981b131c4fb4488f03d54c7cc4ce6b71b6d68"
+    },
+    "predial.avaluo_predial": {
+      "filas": 15,
+      "sha256": "98e4c6f07d741cad87caf9506acc79937f79a5b8fe9153490d2f80e7b0cdae6e"
+    }
+  },
+  "esquema_sha256": "b2b7ab9c54fd70ab2f56e9c7b4dd1343146cd9134f8c1f69f530e4cfdca992e5",
+  "estructura": {
+    "columnas": [
+      [
+        "cartografia",
+        "construccion_cartografica",
+        "codigo_construccion_origen",
+        "character varying(25)",
+        true,
+        ""
+      ],
+      [
+        "cartografia",
+        "construccion_cartografica",
+        "lote_id",
+        "bigint",
+        true,
+        ""
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "huella_id",
+        "bigint",
+        true,
+        "a"
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "codigo_construccion_origen",
+        "character varying(25)",
+        true,
+        ""
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "fuente_id",
+        "bigint",
+        true,
+        ""
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "objectid_origen",
+        "bigint",
+        true,
+        ""
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "pisos_origen",
+        "smallint",
+        false,
+        ""
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "altura_origen",
+        "double precision",
+        false,
+        ""
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "geom",
+        "geometry(MultiPolygon,4326)",
+        true,
+        ""
+      ],
+      [
+        "cartografia",
+        "lote",
+        "lote_id",
+        "bigint",
+        true,
+        "a"
+      ],
+      [
+        "cartografia",
+        "lote",
+        "manzana_id",
+        "bigint",
+        true,
+        ""
+      ],
+      [
+        "cartografia",
+        "lote",
+        "codigo_lote",
+        "character varying(12)",
+        true,
+        ""
+      ],
+      [
+        "cartografia",
+        "lote",
+        "geom",
+        "geometry(MultiPolygon,4326)",
+        true,
+        ""
+      ],
+      [
+        "cartografia",
+        "lote",
+        "fuente_id",
+        "bigint",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "avaluo_predial",
+        "avaluo_id",
+        "bigint",
+        true,
+        "a"
+      ],
+      [
+        "predial",
+        "avaluo_predial",
+        "predio_id",
+        "bigint",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "avaluo_predial",
+        "vigencia",
+        "smallint",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "avaluo_predial",
+        "valor_cop",
+        "numeric(16,2)",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "avaluo_predial",
+        "fuente_id",
+        "bigint",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "barrio",
+        "barrio_id",
+        "bigint",
+        true,
+        "a"
+      ],
+      [
+        "predial",
+        "barrio",
+        "codigo_sector",
+        "character varying(6)",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "barrio",
+        "nombre",
+        "character varying(100)",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "barrio",
+        "geom",
+        "geometry(MultiPolygon,4326)",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "barrio",
+        "fuente_id",
+        "bigint",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "construccion",
+        "construccion_id",
+        "bigint",
+        true,
+        "a"
+      ],
+      [
+        "predial",
+        "construccion",
+        "codigo_construccion",
+        "character varying(32)",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "construccion",
+        "predio_id",
+        "bigint",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "construccion",
+        "uso_id",
+        "smallint",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "construccion",
+        "area_construida_m2",
+        "numeric(12,2)",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "construccion",
+        "fuente_id",
+        "bigint",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "fuente_id",
+        "bigint",
+        true,
+        "a"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "codigo",
+        "character varying(60)",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "nombre",
+        "character varying(180)",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "entidad_responsable",
+        "character varying(180)",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "url",
+        "text",
+        false,
+        ""
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "fecha_consulta",
+        "date",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "fecha_datos",
+        "date",
+        false,
+        ""
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "version_datos",
+        "character varying(100)",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "naturaleza",
+        "character varying(9)",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "licencia_codigo",
+        "character varying(40)",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "condiciones_uso",
+        "text",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "metodo_obtencion",
+        "text",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "manzana",
+        "manzana_id",
+        "bigint",
+        true,
+        "a"
+      ],
+      [
+        "predial",
+        "manzana",
+        "barrio_id",
+        "bigint",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "manzana",
+        "codigo_manzana",
+        "character varying(9)",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "manzana",
+        "geom",
+        "geometry(MultiPolygon,4326)",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "manzana",
+        "fuente_id",
+        "bigint",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "predio",
+        "predio_id",
+        "bigint",
+        true,
+        "a"
+      ],
+      [
+        "predial",
+        "predio",
+        "codigo_predio",
+        "character varying(32)",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "predio",
+        "direccion",
+        "character varying(160)",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "predio",
+        "manzana_id",
+        "bigint",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "predio",
+        "area_terreno_m2",
+        "numeric(12,2)",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "predio",
+        "fuente_id",
+        "bigint",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "uso",
+        "uso_id",
+        "smallint",
+        true,
+        "a"
+      ],
+      [
+        "predial",
+        "uso",
+        "codigo",
+        "character varying(30)",
+        true,
+        ""
+      ],
+      [
+        "predial",
+        "uso",
+        "nombre",
+        "character varying(80)",
+        true,
+        ""
+      ]
+    ],
+    "restricciones": [
+      [
+        "cartografia",
+        "construccion_cartografica",
+        "ck_grupo_codigo",
+        "c",
+        "CHECK (((codigo_construccion_origen)::text ~ '^[0-9]{25}$'::text))"
+      ],
+      [
+        "cartografia",
+        "construccion_cartografica",
+        "ck_texto_codigo_construccion_origen",
+        "c",
+        "CHECK ((((codigo_construccion_origen)::text = btrim((codigo_construccion_origen)::text)) AND ((codigo_construccion_origen)::text <> ''::text)))"
+      ],
+      [
+        "cartografia",
+        "construccion_cartografica",
+        "construccion_cartografica_codigo_construccion_origen_not_null",
+        "n",
+        "NOT NULL codigo_construccion_origen"
+      ],
+      [
+        "cartografia",
+        "construccion_cartografica",
+        "construccion_cartografica_lote_id_not_null",
+        "n",
+        "NOT NULL lote_id"
+      ],
+      [
+        "cartografia",
+        "construccion_cartografica",
+        "fk_rel_03",
+        "f",
+        "FOREIGN KEY (lote_id) REFERENCES cartografia.lote(lote_id) ON UPDATE RESTRICT ON DELETE RESTRICT"
+      ],
+      [
+        "cartografia",
+        "construccion_cartografica",
+        "pk_construccion_cartografica",
+        "p",
+        "PRIMARY KEY (codigo_construccion_origen)"
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "ck_altura_finita",
+        "c",
+        "CHECK ((altura_origen <> ALL (ARRAY['NaN'::double precision, 'Infinity'::double precision, '-Infinity'::double precision])))"
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "ck_geometria",
+        "c",
+        "CHECK (((NOT st_isempty(geom)) AND st_isvalid(geom) AND (st_ndims(geom) = 2)))"
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "ck_id_huella_id",
+        "c",
+        "CHECK ((huella_id > 0))"
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "ck_objectid_positivo",
+        "c",
+        "CHECK ((objectid_origen > 0))"
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "ck_texto_codigo_construccion_origen",
+        "c",
+        "CHECK ((((codigo_construccion_origen)::text = btrim((codigo_construccion_origen)::text)) AND ((codigo_construccion_origen)::text <> ''::text)))"
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "fk_rel_04",
+        "f",
+        "FOREIGN KEY (codigo_construccion_origen) REFERENCES cartografia.construccion_cartografica(codigo_construccion_origen) ON UPDATE RESTRICT ON DELETE RESTRICT"
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "fk_rel_12",
+        "f",
+        "FOREIGN KEY (fuente_id) REFERENCES predial.fuente_informacion(fuente_id) ON UPDATE RESTRICT ON DELETE RESTRICT"
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "huella_construccion_codigo_construccion_origen_not_null",
+        "n",
+        "NOT NULL codigo_construccion_origen"
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "huella_construccion_fuente_id_not_null",
+        "n",
+        "NOT NULL fuente_id"
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "huella_construccion_geom_not_null",
+        "n",
+        "NOT NULL geom"
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "huella_construccion_huella_id_not_null",
+        "n",
+        "NOT NULL huella_id"
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "huella_construccion_objectid_origen_not_null",
+        "n",
+        "NOT NULL objectid_origen"
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "pk_huella_construccion",
+        "p",
+        "PRIMARY KEY (huella_id)"
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "uq_huella_construccion_01",
+        "u",
+        "UNIQUE (fuente_id, objectid_origen)"
+      ],
+      [
+        "cartografia",
+        "lote",
+        "ck_geometria",
+        "c",
+        "CHECK (((NOT st_isempty(geom)) AND st_isvalid(geom) AND (st_ndims(geom) = 2)))"
+      ],
+      [
+        "cartografia",
+        "lote",
+        "ck_id_lote_id",
+        "c",
+        "CHECK ((lote_id > 0))"
+      ],
+      [
+        "cartografia",
+        "lote",
+        "ck_lote_codigo",
+        "c",
+        "CHECK (((codigo_lote)::text ~ '^[0-9]{12}$'::text))"
+      ],
+      [
+        "cartografia",
+        "lote",
+        "ck_texto_codigo_lote",
+        "c",
+        "CHECK ((((codigo_lote)::text = btrim((codigo_lote)::text)) AND ((codigo_lote)::text <> ''::text)))"
+      ],
+      [
+        "cartografia",
+        "lote",
+        "fk_rel_02",
+        "f",
+        "FOREIGN KEY (manzana_id) REFERENCES predial.manzana(manzana_id) ON UPDATE RESTRICT ON DELETE RESTRICT"
+      ],
+      [
+        "cartografia",
+        "lote",
+        "fk_rel_11",
+        "f",
+        "FOREIGN KEY (fuente_id) REFERENCES predial.fuente_informacion(fuente_id) ON UPDATE RESTRICT ON DELETE RESTRICT"
+      ],
+      [
+        "cartografia",
+        "lote",
+        "lote_codigo_lote_not_null",
+        "n",
+        "NOT NULL codigo_lote"
+      ],
+      [
+        "cartografia",
+        "lote",
+        "lote_fuente_id_not_null",
+        "n",
+        "NOT NULL fuente_id"
+      ],
+      [
+        "cartografia",
+        "lote",
+        "lote_geom_not_null",
+        "n",
+        "NOT NULL geom"
+      ],
+      [
+        "cartografia",
+        "lote",
+        "lote_lote_id_not_null",
+        "n",
+        "NOT NULL lote_id"
+      ],
+      [
+        "cartografia",
+        "lote",
+        "lote_manzana_id_not_null",
+        "n",
+        "NOT NULL manzana_id"
+      ],
+      [
+        "cartografia",
+        "lote",
+        "pk_lote",
+        "p",
+        "PRIMARY KEY (lote_id)"
+      ],
+      [
+        "cartografia",
+        "lote",
+        "uq_lote_01",
+        "u",
+        "UNIQUE (codigo_lote)"
+      ],
+      [
+        "predial",
+        "avaluo_predial",
+        "avaluo_predial_avaluo_id_not_null",
+        "n",
+        "NOT NULL avaluo_id"
+      ],
+      [
+        "predial",
+        "avaluo_predial",
+        "avaluo_predial_fuente_id_not_null",
+        "n",
+        "NOT NULL fuente_id"
+      ],
+      [
+        "predial",
+        "avaluo_predial",
+        "avaluo_predial_predio_id_not_null",
+        "n",
+        "NOT NULL predio_id"
+      ],
+      [
+        "predial",
+        "avaluo_predial",
+        "avaluo_predial_valor_cop_not_null",
+        "n",
+        "NOT NULL valor_cop"
+      ],
+      [
+        "predial",
+        "avaluo_predial",
+        "avaluo_predial_vigencia_not_null",
+        "n",
+        "NOT NULL vigencia"
+      ],
+      [
+        "predial",
+        "avaluo_predial",
+        "ck_id_avaluo_id",
+        "c",
+        "CHECK ((avaluo_id > 0))"
+      ],
+      [
+        "predial",
+        "avaluo_predial",
+        "ck_valor_cop",
+        "c",
+        "CHECK (((valor_cop > (0)::numeric) AND (valor_cop <> ALL (ARRAY['NaN'::numeric, 'Infinity'::numeric]))))"
+      ],
+      [
+        "predial",
+        "avaluo_predial",
+        "ck_vigencia",
+        "c",
+        "CHECK (((vigencia >= 1900) AND (vigencia <= 9999)))"
+      ],
+      [
+        "predial",
+        "avaluo_predial",
+        "fk_rel_07",
+        "f",
+        "FOREIGN KEY (predio_id) REFERENCES predial.predio(predio_id) ON UPDATE RESTRICT ON DELETE RESTRICT"
+      ],
+      [
+        "predial",
+        "avaluo_predial",
+        "fk_rel_15",
+        "f",
+        "FOREIGN KEY (fuente_id) REFERENCES predial.fuente_informacion(fuente_id) ON UPDATE RESTRICT ON DELETE RESTRICT"
+      ],
+      [
+        "predial",
+        "avaluo_predial",
+        "pk_avaluo_predial",
+        "p",
+        "PRIMARY KEY (avaluo_id)"
+      ],
+      [
+        "predial",
+        "avaluo_predial",
+        "uq_avaluo_predial_01",
+        "u",
+        "UNIQUE (predio_id, vigencia)"
+      ],
+      [
+        "predial",
+        "barrio",
+        "barrio_barrio_id_not_null",
+        "n",
+        "NOT NULL barrio_id"
+      ],
+      [
+        "predial",
+        "barrio",
+        "barrio_codigo_sector_not_null",
+        "n",
+        "NOT NULL codigo_sector"
+      ],
+      [
+        "predial",
+        "barrio",
+        "barrio_fuente_id_not_null",
+        "n",
+        "NOT NULL fuente_id"
+      ],
+      [
+        "predial",
+        "barrio",
+        "barrio_geom_not_null",
+        "n",
+        "NOT NULL geom"
+      ],
+      [
+        "predial",
+        "barrio",
+        "barrio_nombre_not_null",
+        "n",
+        "NOT NULL nombre"
+      ],
+      [
+        "predial",
+        "barrio",
+        "ck_geometria",
+        "c",
+        "CHECK (((NOT st_isempty(geom)) AND st_isvalid(geom) AND (st_ndims(geom) = 2)))"
+      ],
+      [
+        "predial",
+        "barrio",
+        "ck_id_barrio_id",
+        "c",
+        "CHECK ((barrio_id > 0))"
+      ],
+      [
+        "predial",
+        "barrio",
+        "ck_sector_codigo",
+        "c",
+        "CHECK (((codigo_sector)::text ~ '^[0-9]{6}$'::text))"
+      ],
+      [
+        "predial",
+        "barrio",
+        "ck_texto_codigo_sector",
+        "c",
+        "CHECK ((((codigo_sector)::text = btrim((codigo_sector)::text)) AND ((codigo_sector)::text <> ''::text)))"
+      ],
+      [
+        "predial",
+        "barrio",
+        "ck_texto_nombre",
+        "c",
+        "CHECK ((((nombre)::text = btrim((nombre)::text)) AND ((nombre)::text <> ''::text)))"
+      ],
+      [
+        "predial",
+        "barrio",
+        "fk_rel_09",
+        "f",
+        "FOREIGN KEY (fuente_id) REFERENCES predial.fuente_informacion(fuente_id) ON UPDATE RESTRICT ON DELETE RESTRICT"
+      ],
+      [
+        "predial",
+        "barrio",
+        "pk_barrio",
+        "p",
+        "PRIMARY KEY (barrio_id)"
+      ],
+      [
+        "predial",
+        "barrio",
+        "uq_barrio_01",
+        "u",
+        "UNIQUE (codigo_sector)"
+      ],
+      [
+        "predial",
+        "construccion",
+        "ck_area_construida",
+        "c",
+        "CHECK (((area_construida_m2 > (0)::numeric) AND (area_construida_m2 <> ALL (ARRAY['NaN'::numeric, 'Infinity'::numeric]))))"
+      ],
+      [
+        "predial",
+        "construccion",
+        "ck_construccion_codigo",
+        "c",
+        "CHECK (((codigo_construccion)::text ~ '^ACAD-C-[0-9]{4,25}$'::text))"
+      ],
+      [
+        "predial",
+        "construccion",
+        "ck_id_construccion_id",
+        "c",
+        "CHECK ((construccion_id > 0))"
+      ],
+      [
+        "predial",
+        "construccion",
+        "ck_texto_codigo_construccion",
+        "c",
+        "CHECK ((((codigo_construccion)::text = btrim((codigo_construccion)::text)) AND ((codigo_construccion)::text <> ''::text)))"
+      ],
+      [
+        "predial",
+        "construccion",
+        "construccion_area_construida_m2_not_null",
+        "n",
+        "NOT NULL area_construida_m2"
+      ],
+      [
+        "predial",
+        "construccion",
+        "construccion_codigo_construccion_not_null",
+        "n",
+        "NOT NULL codigo_construccion"
+      ],
+      [
+        "predial",
+        "construccion",
+        "construccion_construccion_id_not_null",
+        "n",
+        "NOT NULL construccion_id"
+      ],
+      [
+        "predial",
+        "construccion",
+        "construccion_fuente_id_not_null",
+        "n",
+        "NOT NULL fuente_id"
+      ],
+      [
+        "predial",
+        "construccion",
+        "construccion_predio_id_not_null",
+        "n",
+        "NOT NULL predio_id"
+      ],
+      [
+        "predial",
+        "construccion",
+        "construccion_uso_id_not_null",
+        "n",
+        "NOT NULL uso_id"
+      ],
+      [
+        "predial",
+        "construccion",
+        "fk_rel_06",
+        "f",
+        "FOREIGN KEY (predio_id) REFERENCES predial.predio(predio_id) ON UPDATE RESTRICT ON DELETE RESTRICT"
+      ],
+      [
+        "predial",
+        "construccion",
+        "fk_rel_08",
+        "f",
+        "FOREIGN KEY (uso_id) REFERENCES predial.uso(uso_id) ON UPDATE RESTRICT ON DELETE RESTRICT"
+      ],
+      [
+        "predial",
+        "construccion",
+        "fk_rel_14",
+        "f",
+        "FOREIGN KEY (fuente_id) REFERENCES predial.fuente_informacion(fuente_id) ON UPDATE RESTRICT ON DELETE RESTRICT"
+      ],
+      [
+        "predial",
+        "construccion",
+        "pk_construccion",
+        "p",
+        "PRIMARY KEY (construccion_id)"
+      ],
+      [
+        "predial",
+        "construccion",
+        "uq_construccion_01",
+        "u",
+        "UNIQUE (codigo_construccion)"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "ck_fuente_codigo",
+        "c",
+        "CHECK (((codigo)::text ~ '^[A-Z0-9][A-Z0-9_-]*$'::text))"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "ck_fuente_naturaleza",
+        "c",
+        "CHECK (((naturaleza)::text = ANY ((ARRAY['OFICIAL'::character varying, 'SINTETICA'::character varying])::text[])))"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "ck_fuente_url",
+        "c",
+        "CHECK (((url IS NULL) OR (url ~ '^https?://[^[:space:]]+$'::text)))"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "ck_fuente_url_oficial",
+        "c",
+        "CHECK ((((naturaleza)::text <> 'OFICIAL'::text) OR (url IS NOT NULL)))"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "ck_id_fuente_id",
+        "c",
+        "CHECK ((fuente_id > 0))"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "ck_texto_codigo",
+        "c",
+        "CHECK ((((codigo)::text = btrim((codigo)::text)) AND ((codigo)::text <> ''::text)))"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "ck_texto_condiciones_uso",
+        "c",
+        "CHECK (((condiciones_uso = btrim(condiciones_uso)) AND (condiciones_uso <> ''::text)))"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "ck_texto_entidad_responsable",
+        "c",
+        "CHECK ((((entidad_responsable)::text = btrim((entidad_responsable)::text)) AND ((entidad_responsable)::text <> ''::text)))"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "ck_texto_licencia_codigo",
+        "c",
+        "CHECK ((((licencia_codigo)::text = btrim((licencia_codigo)::text)) AND ((licencia_codigo)::text <> ''::text)))"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "ck_texto_metodo_obtencion",
+        "c",
+        "CHECK (((metodo_obtencion = btrim(metodo_obtencion)) AND (metodo_obtencion <> ''::text)))"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "ck_texto_naturaleza",
+        "c",
+        "CHECK ((((naturaleza)::text = btrim((naturaleza)::text)) AND ((naturaleza)::text <> ''::text)))"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "ck_texto_nombre",
+        "c",
+        "CHECK ((((nombre)::text = btrim((nombre)::text)) AND ((nombre)::text <> ''::text)))"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "ck_texto_url",
+        "c",
+        "CHECK (((url = btrim(url)) AND (url <> ''::text)))"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "ck_texto_version_datos",
+        "c",
+        "CHECK ((((version_datos)::text = btrim((version_datos)::text)) AND ((version_datos)::text <> ''::text)))"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "fuente_informacion_codigo_not_null",
+        "n",
+        "NOT NULL codigo"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "fuente_informacion_condiciones_uso_not_null",
+        "n",
+        "NOT NULL condiciones_uso"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "fuente_informacion_entidad_responsable_not_null",
+        "n",
+        "NOT NULL entidad_responsable"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "fuente_informacion_fecha_consulta_not_null",
+        "n",
+        "NOT NULL fecha_consulta"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "fuente_informacion_fuente_id_not_null",
+        "n",
+        "NOT NULL fuente_id"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "fuente_informacion_licencia_codigo_not_null",
+        "n",
+        "NOT NULL licencia_codigo"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "fuente_informacion_metodo_obtencion_not_null",
+        "n",
+        "NOT NULL metodo_obtencion"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "fuente_informacion_naturaleza_not_null",
+        "n",
+        "NOT NULL naturaleza"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "fuente_informacion_nombre_not_null",
+        "n",
+        "NOT NULL nombre"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "fuente_informacion_version_datos_not_null",
+        "n",
+        "NOT NULL version_datos"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "pk_fuente_informacion",
+        "p",
+        "PRIMARY KEY (fuente_id)"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "uq_fuente_informacion_01",
+        "u",
+        "UNIQUE (codigo)"
+      ],
+      [
+        "predial",
+        "manzana",
+        "ck_geometria",
+        "c",
+        "CHECK (((NOT st_isempty(geom)) AND st_isvalid(geom) AND (st_ndims(geom) = 2)))"
+      ],
+      [
+        "predial",
+        "manzana",
+        "ck_id_manzana_id",
+        "c",
+        "CHECK ((manzana_id > 0))"
+      ],
+      [
+        "predial",
+        "manzana",
+        "ck_manzana_codigo",
+        "c",
+        "CHECK (((codigo_manzana)::text ~ '^[0-9]{9}$'::text))"
+      ],
+      [
+        "predial",
+        "manzana",
+        "ck_texto_codigo_manzana",
+        "c",
+        "CHECK ((((codigo_manzana)::text = btrim((codigo_manzana)::text)) AND ((codigo_manzana)::text <> ''::text)))"
+      ],
+      [
+        "predial",
+        "manzana",
+        "fk_rel_01",
+        "f",
+        "FOREIGN KEY (barrio_id) REFERENCES predial.barrio(barrio_id) ON UPDATE RESTRICT ON DELETE RESTRICT"
+      ],
+      [
+        "predial",
+        "manzana",
+        "fk_rel_10",
+        "f",
+        "FOREIGN KEY (fuente_id) REFERENCES predial.fuente_informacion(fuente_id) ON UPDATE RESTRICT ON DELETE RESTRICT"
+      ],
+      [
+        "predial",
+        "manzana",
+        "manzana_barrio_id_not_null",
+        "n",
+        "NOT NULL barrio_id"
+      ],
+      [
+        "predial",
+        "manzana",
+        "manzana_codigo_manzana_not_null",
+        "n",
+        "NOT NULL codigo_manzana"
+      ],
+      [
+        "predial",
+        "manzana",
+        "manzana_fuente_id_not_null",
+        "n",
+        "NOT NULL fuente_id"
+      ],
+      [
+        "predial",
+        "manzana",
+        "manzana_geom_not_null",
+        "n",
+        "NOT NULL geom"
+      ],
+      [
+        "predial",
+        "manzana",
+        "manzana_manzana_id_not_null",
+        "n",
+        "NOT NULL manzana_id"
+      ],
+      [
+        "predial",
+        "manzana",
+        "pk_manzana",
+        "p",
+        "PRIMARY KEY (manzana_id)"
+      ],
+      [
+        "predial",
+        "manzana",
+        "uq_manzana_01",
+        "u",
+        "UNIQUE (codigo_manzana)"
+      ],
+      [
+        "predial",
+        "predio",
+        "ck_area_terreno",
+        "c",
+        "CHECK (((area_terreno_m2 > (0)::numeric) AND (area_terreno_m2 <> ALL (ARRAY['NaN'::numeric, 'Infinity'::numeric]))))"
+      ],
+      [
+        "predial",
+        "predio",
+        "ck_id_predio_id",
+        "c",
+        "CHECK ((predio_id > 0))"
+      ],
+      [
+        "predial",
+        "predio",
+        "ck_predio_codigo",
+        "c",
+        "CHECK (((codigo_predio)::text ~ '^ACAD-P-[0-9]{4,25}$'::text))"
+      ],
+      [
+        "predial",
+        "predio",
+        "ck_predio_direccion",
+        "c",
+        "CHECK (((direccion)::text ~~ 'DIRECCIÓN ACADÉMICA %'::text))"
+      ],
+      [
+        "predial",
+        "predio",
+        "ck_texto_codigo_predio",
+        "c",
+        "CHECK ((((codigo_predio)::text = btrim((codigo_predio)::text)) AND ((codigo_predio)::text <> ''::text)))"
+      ],
+      [
+        "predial",
+        "predio",
+        "ck_texto_direccion",
+        "c",
+        "CHECK ((((direccion)::text = btrim((direccion)::text)) AND ((direccion)::text <> ''::text)))"
+      ],
+      [
+        "predial",
+        "predio",
+        "fk_rel_05",
+        "f",
+        "FOREIGN KEY (manzana_id) REFERENCES predial.manzana(manzana_id) ON UPDATE RESTRICT ON DELETE RESTRICT"
+      ],
+      [
+        "predial",
+        "predio",
+        "fk_rel_13",
+        "f",
+        "FOREIGN KEY (fuente_id) REFERENCES predial.fuente_informacion(fuente_id) ON UPDATE RESTRICT ON DELETE RESTRICT"
+      ],
+      [
+        "predial",
+        "predio",
+        "pk_predio",
+        "p",
+        "PRIMARY KEY (predio_id)"
+      ],
+      [
+        "predial",
+        "predio",
+        "predio_area_terreno_m2_not_null",
+        "n",
+        "NOT NULL area_terreno_m2"
+      ],
+      [
+        "predial",
+        "predio",
+        "predio_codigo_predio_not_null",
+        "n",
+        "NOT NULL codigo_predio"
+      ],
+      [
+        "predial",
+        "predio",
+        "predio_direccion_not_null",
+        "n",
+        "NOT NULL direccion"
+      ],
+      [
+        "predial",
+        "predio",
+        "predio_fuente_id_not_null",
+        "n",
+        "NOT NULL fuente_id"
+      ],
+      [
+        "predial",
+        "predio",
+        "predio_manzana_id_not_null",
+        "n",
+        "NOT NULL manzana_id"
+      ],
+      [
+        "predial",
+        "predio",
+        "predio_predio_id_not_null",
+        "n",
+        "NOT NULL predio_id"
+      ],
+      [
+        "predial",
+        "predio",
+        "uq_predio_01",
+        "u",
+        "UNIQUE (codigo_predio)"
+      ],
+      [
+        "predial",
+        "uso",
+        "ck_id_uso_id",
+        "c",
+        "CHECK ((uso_id > 0))"
+      ],
+      [
+        "predial",
+        "uso",
+        "ck_texto_codigo",
+        "c",
+        "CHECK ((((codigo)::text = btrim((codigo)::text)) AND ((codigo)::text <> ''::text)))"
+      ],
+      [
+        "predial",
+        "uso",
+        "ck_texto_nombre",
+        "c",
+        "CHECK ((((nombre)::text = btrim((nombre)::text)) AND ((nombre)::text <> ''::text)))"
+      ],
+      [
+        "predial",
+        "uso",
+        "ck_uso_codigo",
+        "c",
+        "CHECK (((codigo)::text ~ '^[A-Z][A-Z_]*$'::text))"
+      ],
+      [
+        "predial",
+        "uso",
+        "pk_uso",
+        "p",
+        "PRIMARY KEY (uso_id)"
+      ],
+      [
+        "predial",
+        "uso",
+        "uq_uso_01",
+        "u",
+        "UNIQUE (codigo)"
+      ],
+      [
+        "predial",
+        "uso",
+        "uq_uso_02",
+        "u",
+        "UNIQUE (nombre)"
+      ],
+      [
+        "predial",
+        "uso",
+        "uso_codigo_not_null",
+        "n",
+        "NOT NULL codigo"
+      ],
+      [
+        "predial",
+        "uso",
+        "uso_nombre_not_null",
+        "n",
+        "NOT NULL nombre"
+      ],
+      [
+        "predial",
+        "uso",
+        "uso_uso_id_not_null",
+        "n",
+        "NOT NULL uso_id"
+      ]
+    ],
+    "indices": [
+      [
+        "cartografia",
+        "construccion_cartografica",
+        "ix_rel_03",
+        "CREATE INDEX ix_rel_03 ON cartografia.construccion_cartografica USING btree (lote_id)"
+      ],
+      [
+        "cartografia",
+        "construccion_cartografica",
+        "pk_construccion_cartografica",
+        "CREATE UNIQUE INDEX pk_construccion_cartografica ON cartografia.construccion_cartografica USING btree (codigo_construccion_origen)"
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "ix_huella_construccion_geom",
+        "CREATE INDEX ix_huella_construccion_geom ON cartografia.huella_construccion USING gist (geom)"
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "ix_rel_04",
+        "CREATE INDEX ix_rel_04 ON cartografia.huella_construccion USING btree (codigo_construccion_origen)"
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "pk_huella_construccion",
+        "CREATE UNIQUE INDEX pk_huella_construccion ON cartografia.huella_construccion USING btree (huella_id)"
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "uq_huella_construccion_01",
+        "CREATE UNIQUE INDEX uq_huella_construccion_01 ON cartografia.huella_construccion USING btree (fuente_id, objectid_origen)"
+      ],
+      [
+        "cartografia",
+        "lote",
+        "ix_lote_geom",
+        "CREATE INDEX ix_lote_geom ON cartografia.lote USING gist (geom)"
+      ],
+      [
+        "cartografia",
+        "lote",
+        "ix_rel_02",
+        "CREATE INDEX ix_rel_02 ON cartografia.lote USING btree (manzana_id)"
+      ],
+      [
+        "cartografia",
+        "lote",
+        "ix_rel_11",
+        "CREATE INDEX ix_rel_11 ON cartografia.lote USING btree (fuente_id)"
+      ],
+      [
+        "cartografia",
+        "lote",
+        "pk_lote",
+        "CREATE UNIQUE INDEX pk_lote ON cartografia.lote USING btree (lote_id)"
+      ],
+      [
+        "cartografia",
+        "lote",
+        "uq_lote_01",
+        "CREATE UNIQUE INDEX uq_lote_01 ON cartografia.lote USING btree (codigo_lote)"
+      ],
+      [
+        "predial",
+        "avaluo_predial",
+        "ix_rel_15",
+        "CREATE INDEX ix_rel_15 ON predial.avaluo_predial USING btree (fuente_id)"
+      ],
+      [
+        "predial",
+        "avaluo_predial",
+        "pk_avaluo_predial",
+        "CREATE UNIQUE INDEX pk_avaluo_predial ON predial.avaluo_predial USING btree (avaluo_id)"
+      ],
+      [
+        "predial",
+        "avaluo_predial",
+        "uq_avaluo_predial_01",
+        "CREATE UNIQUE INDEX uq_avaluo_predial_01 ON predial.avaluo_predial USING btree (predio_id, vigencia)"
+      ],
+      [
+        "predial",
+        "barrio",
+        "ix_barrio_geom",
+        "CREATE INDEX ix_barrio_geom ON predial.barrio USING gist (geom)"
+      ],
+      [
+        "predial",
+        "barrio",
+        "ix_rel_09",
+        "CREATE INDEX ix_rel_09 ON predial.barrio USING btree (fuente_id)"
+      ],
+      [
+        "predial",
+        "barrio",
+        "pk_barrio",
+        "CREATE UNIQUE INDEX pk_barrio ON predial.barrio USING btree (barrio_id)"
+      ],
+      [
+        "predial",
+        "barrio",
+        "uq_barrio_01",
+        "CREATE UNIQUE INDEX uq_barrio_01 ON predial.barrio USING btree (codigo_sector)"
+      ],
+      [
+        "predial",
+        "construccion",
+        "ix_rel_06",
+        "CREATE INDEX ix_rel_06 ON predial.construccion USING btree (predio_id)"
+      ],
+      [
+        "predial",
+        "construccion",
+        "ix_rel_08",
+        "CREATE INDEX ix_rel_08 ON predial.construccion USING btree (uso_id)"
+      ],
+      [
+        "predial",
+        "construccion",
+        "ix_rel_14",
+        "CREATE INDEX ix_rel_14 ON predial.construccion USING btree (fuente_id)"
+      ],
+      [
+        "predial",
+        "construccion",
+        "pk_construccion",
+        "CREATE UNIQUE INDEX pk_construccion ON predial.construccion USING btree (construccion_id)"
+      ],
+      [
+        "predial",
+        "construccion",
+        "uq_construccion_01",
+        "CREATE UNIQUE INDEX uq_construccion_01 ON predial.construccion USING btree (codigo_construccion)"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "pk_fuente_informacion",
+        "CREATE UNIQUE INDEX pk_fuente_informacion ON predial.fuente_informacion USING btree (fuente_id)"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "uq_fuente_informacion_01",
+        "CREATE UNIQUE INDEX uq_fuente_informacion_01 ON predial.fuente_informacion USING btree (codigo)"
+      ],
+      [
+        "predial",
+        "manzana",
+        "ix_manzana_geom",
+        "CREATE INDEX ix_manzana_geom ON predial.manzana USING gist (geom)"
+      ],
+      [
+        "predial",
+        "manzana",
+        "ix_rel_01",
+        "CREATE INDEX ix_rel_01 ON predial.manzana USING btree (barrio_id)"
+      ],
+      [
+        "predial",
+        "manzana",
+        "ix_rel_10",
+        "CREATE INDEX ix_rel_10 ON predial.manzana USING btree (fuente_id)"
+      ],
+      [
+        "predial",
+        "manzana",
+        "pk_manzana",
+        "CREATE UNIQUE INDEX pk_manzana ON predial.manzana USING btree (manzana_id)"
+      ],
+      [
+        "predial",
+        "manzana",
+        "uq_manzana_01",
+        "CREATE UNIQUE INDEX uq_manzana_01 ON predial.manzana USING btree (codigo_manzana)"
+      ],
+      [
+        "predial",
+        "predio",
+        "ix_rel_05",
+        "CREATE INDEX ix_rel_05 ON predial.predio USING btree (manzana_id)"
+      ],
+      [
+        "predial",
+        "predio",
+        "ix_rel_13",
+        "CREATE INDEX ix_rel_13 ON predial.predio USING btree (fuente_id)"
+      ],
+      [
+        "predial",
+        "predio",
+        "pk_predio",
+        "CREATE UNIQUE INDEX pk_predio ON predial.predio USING btree (predio_id)"
+      ],
+      [
+        "predial",
+        "predio",
+        "uq_predio_01",
+        "CREATE UNIQUE INDEX uq_predio_01 ON predial.predio USING btree (codigo_predio)"
+      ],
+      [
+        "predial",
+        "uso",
+        "pk_uso",
+        "CREATE UNIQUE INDEX pk_uso ON predial.uso USING btree (uso_id)"
+      ],
+      [
+        "predial",
+        "uso",
+        "uq_uso_01",
+        "CREATE UNIQUE INDEX uq_uso_01 ON predial.uso USING btree (codigo)"
+      ],
+      [
+        "predial",
+        "uso",
+        "uq_uso_02",
+        "CREATE UNIQUE INDEX uq_uso_02 ON predial.uso USING btree (nombre)"
+      ]
+    ],
+    "disparadores": [
+      [
+        "cartografia",
+        "construccion_cartografica",
+        "tr_20_pertenencia",
+        "CREATE TRIGGER tr_20_pertenencia BEFORE INSERT OR UPDATE ON cartografia.construccion_cartografica FOR EACH ROW EXECUTE FUNCTION predial.validar_pertenencia_codigo()"
+      ],
+      [
+        "cartografia",
+        "construccion_cartografica",
+        "tr_30_claves",
+        "CREATE TRIGGER tr_30_claves BEFORE UPDATE ON cartografia.construccion_cartografica FOR EACH ROW EXECUTE FUNCTION predial.claves_inmutables('codigo_construccion_origen')"
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "tr_10_fuente",
+        "CREATE TRIGGER tr_10_fuente BEFORE INSERT OR UPDATE ON cartografia.huella_construccion FOR EACH ROW EXECUTE FUNCTION predial.validar_fuente('OFICIAL')"
+      ],
+      [
+        "cartografia",
+        "huella_construccion",
+        "tr_30_claves",
+        "CREATE TRIGGER tr_30_claves BEFORE UPDATE ON cartografia.huella_construccion FOR EACH ROW EXECUTE FUNCTION predial.claves_inmutables('huella_id', 'fuente_id', 'objectid_origen')"
+      ],
+      [
+        "cartografia",
+        "lote",
+        "tr_10_fuente",
+        "CREATE TRIGGER tr_10_fuente BEFORE INSERT OR UPDATE ON cartografia.lote FOR EACH ROW EXECUTE FUNCTION predial.validar_fuente('OFICIAL')"
+      ],
+      [
+        "cartografia",
+        "lote",
+        "tr_20_pertenencia",
+        "CREATE TRIGGER tr_20_pertenencia BEFORE INSERT OR UPDATE ON cartografia.lote FOR EACH ROW EXECUTE FUNCTION predial.validar_pertenencia_codigo()"
+      ],
+      [
+        "cartografia",
+        "lote",
+        "tr_30_claves",
+        "CREATE TRIGGER tr_30_claves BEFORE UPDATE ON cartografia.lote FOR EACH ROW EXECUTE FUNCTION predial.claves_inmutables('lote_id', 'codigo_lote')"
+      ],
+      [
+        "predial",
+        "avaluo_predial",
+        "tr_10_fuente",
+        "CREATE TRIGGER tr_10_fuente BEFORE INSERT OR UPDATE ON predial.avaluo_predial FOR EACH ROW EXECUTE FUNCTION predial.validar_fuente('SINTETICA')"
+      ],
+      [
+        "predial",
+        "avaluo_predial",
+        "tr_30_claves",
+        "CREATE TRIGGER tr_30_claves BEFORE UPDATE ON predial.avaluo_predial FOR EACH ROW EXECUTE FUNCTION predial.claves_inmutables('avaluo_id', 'predio_id', 'vigencia')"
+      ],
+      [
+        "predial",
+        "barrio",
+        "tr_10_fuente",
+        "CREATE TRIGGER tr_10_fuente BEFORE INSERT OR UPDATE ON predial.barrio FOR EACH ROW EXECUTE FUNCTION predial.validar_fuente('OFICIAL')"
+      ],
+      [
+        "predial",
+        "barrio",
+        "tr_30_claves",
+        "CREATE TRIGGER tr_30_claves BEFORE UPDATE ON predial.barrio FOR EACH ROW EXECUTE FUNCTION predial.claves_inmutables('barrio_id', 'codigo_sector')"
+      ],
+      [
+        "predial",
+        "construccion",
+        "tr_10_fuente",
+        "CREATE TRIGGER tr_10_fuente BEFORE INSERT OR UPDATE ON predial.construccion FOR EACH ROW EXECUTE FUNCTION predial.validar_fuente('SINTETICA')"
+      ],
+      [
+        "predial",
+        "construccion",
+        "tr_30_claves",
+        "CREATE TRIGGER tr_30_claves BEFORE UPDATE ON predial.construccion FOR EACH ROW EXECUTE FUNCTION predial.claves_inmutables('construccion_id', 'codigo_construccion')"
+      ],
+      [
+        "predial",
+        "fuente_informacion",
+        "tr_05_fuente_inmutable",
+        "CREATE TRIGGER tr_05_fuente_inmutable BEFORE UPDATE ON predial.fuente_informacion FOR EACH ROW EXECUTE FUNCTION predial.fuente_inmutable()"
+      ],
+      [
+        "predial",
+        "manzana",
+        "tr_10_fuente",
+        "CREATE TRIGGER tr_10_fuente BEFORE INSERT OR UPDATE ON predial.manzana FOR EACH ROW EXECUTE FUNCTION predial.validar_fuente('OFICIAL')"
+      ],
+      [
+        "predial",
+        "manzana",
+        "tr_20_pertenencia",
+        "CREATE TRIGGER tr_20_pertenencia BEFORE INSERT OR UPDATE ON predial.manzana FOR EACH ROW EXECUTE FUNCTION predial.validar_pertenencia_codigo()"
+      ],
+      [
+        "predial",
+        "manzana",
+        "tr_30_claves",
+        "CREATE TRIGGER tr_30_claves BEFORE UPDATE ON predial.manzana FOR EACH ROW EXECUTE FUNCTION predial.claves_inmutables('manzana_id', 'codigo_manzana')"
+      ],
+      [
+        "predial",
+        "predio",
+        "tr_10_fuente",
+        "CREATE TRIGGER tr_10_fuente BEFORE INSERT OR UPDATE ON predial.predio FOR EACH ROW EXECUTE FUNCTION predial.validar_fuente('SINTETICA')"
+      ],
+      [
+        "predial",
+        "predio",
+        "tr_30_claves",
+        "CREATE TRIGGER tr_30_claves BEFORE UPDATE ON predial.predio FOR EACH ROW EXECUTE FUNCTION predial.claves_inmutables('predio_id', 'codigo_predio')"
+      ],
+      [
+        "predial",
+        "uso",
+        "tr_30_claves",
+        "CREATE TRIGGER tr_30_claves BEFORE UPDATE ON predial.uso FOR EACH ROW EXECUTE FUNCTION predial.claves_inmutables('uso_id', 'codigo', 'nombre')"
+      ]
+    ],
+    "funciones": [
+      [
+        "predial",
+        "claves_inmutables",
+        "CREATE OR REPLACE FUNCTION predial.claves_inmutables()\n RETURNS trigger\n LANGUAGE plpgsql\n SET search_path TO 'pg_catalog'\nAS $function$\nDECLARE clave text;\nBEGIN\n FOREACH clave IN ARRAY TG_ARGV LOOP\n  IF to_jsonb(NEW)->clave IS DISTINCT FROM to_jsonb(OLD)->clave THEN\n   RAISE EXCEPTION 'Clave inmutable: %.%', TG_TABLE_NAME,clave USING ERRCODE='23514', CONSTRAINT='ck_clave_inmutable';\n  END IF;\n END LOOP;\n RETURN NEW;\nEND $function$\n"
+      ],
+      [
+        "predial",
+        "fuente_inmutable",
+        "CREATE OR REPLACE FUNCTION predial.fuente_inmutable()\n RETURNS trigger\n LANGUAGE plpgsql\n SET search_path TO 'pg_catalog'\nAS $function$\nBEGIN\n IF NEW IS DISTINCT FROM OLD THEN\n  RAISE EXCEPTION 'Fuente inmutable: cree una nueva captura/corrección documentada' USING ERRCODE='23514', CONSTRAINT='ck_fuente_inmutable';\n END IF;\n RETURN NEW;\nEND $function$\n"
+      ],
+      [
+        "predial",
+        "validar_fuente",
+        "CREATE OR REPLACE FUNCTION predial.validar_fuente()\n RETURNS trigger\n LANGUAGE plpgsql\n SET search_path TO 'pg_catalog', 'predial'\nAS $function$\nDECLARE clase text;\nBEGIN\n SELECT naturaleza INTO clase FROM predial.fuente_informacion WHERE fuente_id=NEW.fuente_id;\n IF NOT FOUND THEN\n  RAISE EXCEPTION 'Fuente inexistente' USING ERRCODE='23503', CONSTRAINT='fk_fuente_existente';\n END IF;\n IF clase<>TG_ARGV[0] THEN\n  RAISE EXCEPTION 'Naturaleza de fuente incompatible con %', TG_TABLE_NAME USING ERRCODE='23514', CONSTRAINT='ck_naturaleza_fuente';\n END IF;\n RETURN NEW;\nEND $function$\n"
+      ],
+      [
+        "predial",
+        "validar_pertenencia_codigo",
+        "CREATE OR REPLACE FUNCTION predial.validar_pertenencia_codigo()\n RETURNS trigger\n LANGUAGE plpgsql\n SET search_path TO 'pg_catalog', 'predial', 'cartografia'\nAS $function$\nDECLARE padre text; hijo text; longitud integer;\nBEGIN\n IF TG_TABLE_NAME='manzana' THEN\n  SELECT codigo_sector INTO padre FROM predial.barrio WHERE barrio_id=NEW.barrio_id;\n  hijo:=NEW.codigo_manzana; longitud:=6;\n ELSIF TG_TABLE_NAME='lote' THEN\n  SELECT codigo_manzana INTO padre FROM predial.manzana WHERE manzana_id=NEW.manzana_id;\n  hijo:=NEW.codigo_lote; longitud:=9;\n ELSIF TG_TABLE_NAME='construccion_cartografica' THEN\n  SELECT codigo_lote INTO padre FROM cartografia.lote WHERE lote_id=NEW.lote_id;\n  hijo:=NEW.codigo_construccion_origen; longitud:=12;\n END IF;\n IF padre IS NOT NULL AND left(hijo,longitud)<>padre THEN\n  RAISE EXCEPTION 'Código incompatible con su padre en %',TG_TABLE_NAME USING ERRCODE='23514', CONSTRAINT='ck_pertenencia_codigo';\n END IF;\n RETURN NEW;\nEND $function$\n"
+      ]
+    ],
+    "vistas": [
+      [
+        "cartografia",
+        "v_conteos_cartograficos",
+        " SELECT v_objetos_mapa.tipo_objeto,\n    count(*) AS registros\n   FROM cartografia.v_objetos_mapa\n  GROUP BY v_objetos_mapa.tipo_objeto\nUNION ALL\n SELECT 'GRUPO_CODIGO'::text AS tipo_objeto,\n    count(*) AS registros\n   FROM (((cartografia.construccion_cartografica c\n     JOIN cartografia.lote l USING (lote_id))\n     JOIN predial.manzana m USING (manzana_id))\n     JOIN predial.barrio b USING (barrio_id))\n  WHERE ((b.codigo_sector)::text = '008103'::text);"
+      ],
+      [
+        "cartografia",
+        "v_objetos_mapa",
+        " SELECT 'BARRIO'::text AS tipo_objeto,\n    ('B:'::text || b.barrio_id) AS identificador,\n    (b.codigo_sector)::text AS codigo_origen,\n    NULL::text AS codigo_manzana,\n    (f.codigo)::text AS codigo_fuente,\n    b.geom\n   FROM (predial.barrio b\n     JOIN predial.fuente_informacion f USING (fuente_id))\n  WHERE ((b.codigo_sector)::text = '008103'::text)\nUNION ALL\n SELECT 'MANZANA'::text AS tipo_objeto,\n    ('M:'::text || m.manzana_id) AS identificador,\n    m.codigo_manzana AS codigo_origen,\n    m.codigo_manzana,\n    f.codigo AS codigo_fuente,\n    m.geom\n   FROM ((predial.manzana m\n     JOIN predial.barrio b USING (barrio_id))\n     JOIN predial.fuente_informacion f ON ((f.fuente_id = m.fuente_id)))\n  WHERE ((b.codigo_sector)::text = '008103'::text)\nUNION ALL\n SELECT 'LOTE'::text AS tipo_objeto,\n    ('L:'::text || l.lote_id) AS identificador,\n    l.codigo_lote AS codigo_origen,\n    m.codigo_manzana,\n    f.codigo AS codigo_fuente,\n    l.geom\n   FROM (((cartografia.lote l\n     JOIN predial.manzana m USING (manzana_id))\n     JOIN predial.barrio b USING (barrio_id))\n     JOIN predial.fuente_informacion f ON ((f.fuente_id = l.fuente_id)))\n  WHERE ((b.codigo_sector)::text = '008103'::text)\nUNION ALL\n SELECT 'HUELLA'::text AS tipo_objeto,\n    ('H:'::text || h.huella_id) AS identificador,\n    h.codigo_construccion_origen AS codigo_origen,\n    m.codigo_manzana,\n    f.codigo AS codigo_fuente,\n    h.geom\n   FROM (((((cartografia.huella_construccion h\n     JOIN cartografia.construccion_cartografica c USING (codigo_construccion_origen))\n     JOIN cartografia.lote l USING (lote_id))\n     JOIN predial.manzana m USING (manzana_id))\n     JOIN predial.barrio b USING (barrio_id))\n     JOIN predial.fuente_informacion f ON ((f.fuente_id = h.fuente_id)))\n  WHERE ((b.codigo_sector)::text = '008103'::text);"
+      ]
+    ]
+  }
+}

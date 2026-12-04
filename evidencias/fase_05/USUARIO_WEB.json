@@ -1,0 +1,19 @@
+{
+  "fecha_utc": "2026-12-01T13:35:29.640701+00:00",
+  "rol": "merced_web",
+  "login_limitado_comprobado": true,
+  "privilegios": {
+    "leer_contexto_fuentes_predios": true,
+    "insertar_columnas_predio": true,
+    "actualizar_predio": false,
+    "borrar_predio": false,
+    "crear_fuentes": false
+  },
+  "archivo_permisos_sha256": "af1229748048b66add013d18bb83ae201ec059bdfa6ff4ae2153ff1a874f55d9",
+  "secretos": ".env.web.local excluido de Git/entrega",
+  "fuente_registro": [
+    "ACAD_REGISTRO_MANUAL_V1",
+    "SINTETICA"
+  ],
+  "tablas_datos_modificados": false
+}
